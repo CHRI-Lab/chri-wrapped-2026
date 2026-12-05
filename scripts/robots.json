@@ -1,0 +1,56 @@
+{
+  "_comment": "Aliases matched case-insensitively as whole words against 2026 lab paper titles and abstracts.",
+  "robots": [
+    {
+      "name": "Tiago",
+      "aliases": [
+        "TIAGo",
+        "Tiago",
+        "TIAGo++",
+        "PAL Robotics TIAGo"
+      ]
+    },
+    {
+      "name": "Franka",
+      "aliases": [
+        "Franka",
+        "Franka Emika",
+        "Panda",
+        "FR3",
+        "Franka Research 3"
+      ]
+    },
+    {
+      "name": "Furhat",
+      "aliases": [
+        "Furhat"
+      ]
+    },
+    {
+      "name": "Pepper",
+      "aliases": [
+        "Pepper"
+      ]
+    },
+    {
+      "name": "NAO",
+      "aliases": [
+        "NAO"
+      ]
+    },
+    {
+      "name": "UR5",
+      "aliases": [
+        "UR5",
+        "UR5e",
+        "Universal Robots"
+      ]
+    },
+    {
+      "name": "Spot",
+      "aliases": [
+        "Boston Dynamics Spot"
+      ]
+    }
+  ]
+}

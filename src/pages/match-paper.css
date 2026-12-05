@@ -1,0 +1,28 @@
+.mp-board { display: grid; gap: 18px; }
+@media (min-width: 800px) { .mp-board { grid-template-columns: 1.6fr 1fr; align-items: start; } }
+.mp-col { display: grid; gap: 8px; }
+.mp-h { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0; font-weight: 400; }
+.mp-title { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; padding: 10px 14px; min-height: 56px; border: 1.5px solid var(--rule); border-radius: var(--radius); background: var(--card); cursor: pointer; }
+.mp-t { font-family: var(--serif); font-size: clamp(16px, 1.3vw, 21px); line-height: 1.25; }
+.mp-slot { font-size: 13px; color: var(--accent-ink); }
+.mp-title[aria-pressed="true"] { border-color: var(--text); box-shadow: inset 4px 0 0 var(--highlight); }
+.mp-title.paired { border-color: var(--accent-ink); }
+.mp-title.drop { background: var(--accent-tint); border-style: dashed; }
+.mp-title.right { border-color: var(--green-ink); background: var(--green-tint); }
+.mp-title.wrong { border-color: var(--highlight-ink); }
+.mp-title.wrong .mp-slot { color: var(--highlight-ink); }
+.mp-title.answer .mp-slot, .mp-title.right .mp-slot { color: var(--green-ink); font-weight: 600; }
+.mp-title:disabled { cursor: default; color: var(--text); }
+.mp-authors { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); align-content: start; }
+.mp-authors .mp-h { grid-column: 1 / -1; }
+.mp-author { min-height: 48px; padding: 8px 14px; border-radius: 99px; border: 1.5px solid var(--text); background: var(--card); font-family: var(--mono); font-size: 14px; cursor: grab; touch-action: none; }
+.mp-author.used { background: var(--paper-2); border-style: dashed; color: var(--muted); }
+.mp-author.dragging { opacity: .4; }
+.mp-author:disabled { cursor: default; }
+.mp-ghost { position: fixed; z-index: 100; pointer-events: none; transform: translate(-50%, -120%); background: var(--text); color: var(--paper); padding: 6px 12px; border-radius: 99px; font-size: 14px; }
+.mp-live { font-family: var(--mono); font-size: 14px; min-height: 1.5em; margin: 14px 0 0; }
+@media (max-width: 799px) {
+  .mp-authors { position: sticky; bottom: 66px; z-index: 3; background: var(--paper); padding: 8px 0; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 6px; border-top: 1px solid var(--rule); }
+  .mp-author { min-height: 44px; font-size: 13px; padding: 6px 8px; }
+}
+.mp-sub { display: block; font-size: 11px; letter-spacing: .04em; color: var(--muted); margin-top: 4px; }

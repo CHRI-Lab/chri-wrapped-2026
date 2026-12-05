@@ -1,0 +1,29 @@
+.arch-bars text { font-size: 12px; }
+.arch-bars { max-width: 680px; color: var(--muted); }
+.arch-bars .grid { stroke: var(--rule); stroke-width: 1; }
+.arch-bars rect.old, .arch-legend .sw.old { fill: var(--accent-2); background: var(--accent-2); }
+.arch-bars rect.new, .arch-legend .sw.new { fill: var(--accent); background: var(--accent); }
+.arch-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; margin-top: 6px; color: var(--muted); }
+.arch-legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; }
+.arch-legend .sw.new { margin-left: 10px; }
+.arch-map { margin-top: 26px; }
+.worldmap { max-width: 860px; --wm-empty: #E9E2D4; --wm-label: #5E6472; }
+.arch-map-cap { font-size: 12px; margin-top: 6px; }
+.arch-countries { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 2px 18px; list-style-position: inside; padding: 0; margin: 10px 0 0; font-size: .92em; }
+
+.fig-title { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); margin: 24px 0 10px; font-weight: 600; }
+.cross-list { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.cross { display: flex; flex-direction: column; gap: 6px; }
+.cross-t { font-family: var(--serif); font-size: 1.15em; line-height: 1.2; }
+.cross-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.cross-o { font-size: .88em; }
+.cross .tag { align-self: flex-start; }
+.ledger-wrap { overflow-x: auto; max-width: 100%; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
+.ledger { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .9em; }
+.ledger th { text-align: left; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: var(--ink); color: var(--on-ink); padding: 8px 12px; font-weight: 600; }
+.ledger td { padding: 8px 12px; border-top: 1px solid var(--rule); vertical-align: top; }
+.ledger tbody tr:nth-child(even) { background: var(--paper); }
+
+.arch-grid { display: grid; gap: 10px 40px; }
+@media (min-width: 1200px) { .arch-grid { grid-template-columns: 1fr 1.1fr; align-items: start; } .arch-grid .arch-map { margin-top: 0; } }
+.arch-legend .lg { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; margin-right: 14px; }

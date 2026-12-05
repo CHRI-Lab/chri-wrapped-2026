@@ -1,0 +1,11 @@
+{
+  "_comment": "Ordered rules: the first matching pattern (case-insensitive substring of the affiliation) wins. Universities and research-only academic institutes are excluded before these rules run.",
+  "exclude": ["university", "universit", "college", "école", "ecole", "institute of technology", "polytechnic", "school of", "academy of sciences", "eth ", "epfl", "kth", "inria", "cnrs", "max planck"],
+  "rules": [
+    { "sector": "Health", "patterns": ["hospital", "health", "clinic", "medical", "nhs", "pharma"] },
+    { "sector": "Industry", "patterns": ["inc", "ltd", "gmbh", "corp", "llc", "pty", "google", "microsoft", "meta", "amazon", "toyota", "honda", "sony", "samsung", "nvidia", "ibm", "intel", "bosch", "siemens", "disney", "huawei", "apple", "abb", "kuka"] },
+    { "sector": "Government", "patterns": ["csiro", "ministry", "department of", "government", "nasa", "national laboratory", "defence", "defense", "council"] },
+    { "sector": "Non-profit", "patterns": ["foundation", "trust", "society", "association", "museum"] },
+    { "sector": "Research institute", "patterns": ["institute", "laboratory", "research center", "research centre", "idiap", "riken", "aist", "fraunhofer", "dlr"] }
+  ]
+}

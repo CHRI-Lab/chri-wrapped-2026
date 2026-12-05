@@ -1,0 +1,9 @@
+.vocab-chart { max-width: 760px; color: var(--on-ink); }
+.vocab-list { padding: 0; margin: 0; list-style: none; counter-reset: v; display: grid; gap: 10px; }
+@media (min-width: 900px) { .vocab-list { grid-template-columns: 1fr 1fr; column-gap: 28px; } }
+.vocab-list > li { border-top: 1px solid #3A4050; padding-top: 8px; counter-increment: v; }
+.vl-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.vl-head strong { font-family: var(--serif); font-size: 22px; font-weight: 500; }
+.vl-head strong::before { content: counter(v, decimal-leading-zero) "  "; font-family: var(--mono); font-size: 12px; color: var(--accent); }
+.vl-head .mono { font-size: 12px; color: var(--on-ink-muted); white-space: nowrap; }
+.vl-papers { margin: 4px 0 0; padding-left: 18px; font-size: 14px; color: var(--on-ink-muted); }

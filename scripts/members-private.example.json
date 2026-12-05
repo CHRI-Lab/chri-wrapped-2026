@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to scripts/members-private.json (gitignored). Map each member id to their Slack email, or to their Slack user ID (U…).",
+  "wafa": "name@example.edu"
+}

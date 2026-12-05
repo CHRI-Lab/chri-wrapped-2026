@@ -1,0 +1,987 @@
+{
+ "O15": [
+  {
+   "paperId": "C1",
+   "title": "Citing paper 1",
+   "year": 2016,
+   "authors": [
+    {
+     "authorId": "o2016",
+     "name": "Outsider 2016"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C2",
+   "title": "Citing paper 2",
+   "year": 2017,
+   "authors": [
+    {
+     "authorId": "o2017",
+     "name": "Outsider 2017"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C3",
+   "title": "Citing paper 3",
+   "year": 2018,
+   "authors": [
+    {
+     "authorId": "o2018",
+     "name": "Outsider 2018"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C4",
+   "title": "Citing paper 4",
+   "year": 2019,
+   "authors": [
+    {
+     "authorId": "o2019",
+     "name": "Outsider 2019"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C5",
+   "title": "Citing paper 5",
+   "year": 2020,
+   "authors": [
+    {
+     "authorId": "o2020",
+     "name": "Outsider 2020"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C6",
+   "title": "Citing paper 6",
+   "year": 2021,
+   "authors": [
+    {
+     "authorId": "o2021",
+     "name": "Outsider 2021"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C7",
+   "title": "Citing paper 7",
+   "year": 2022,
+   "authors": [
+    {
+     "authorId": "o2022",
+     "name": "Outsider 2022"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C8",
+   "title": "Citing paper 8",
+   "year": 2023,
+   "authors": [
+    {
+     "authorId": "o2023",
+     "name": "Outsider 2023"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C9",
+   "title": "Citing paper 9",
+   "year": 2024,
+   "authors": [
+    {
+     "authorId": "o2024",
+     "name": "Outsider 2024"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C10",
+   "title": "Citing paper 10",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "o2025",
+     "name": "Outsider 2025"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C11",
+   "title": "Citing paper 11",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "o2026",
+     "name": "Outsider 2026"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C12",
+   "title": "A self-citation (must be ignored)",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C63",
+   "title": "Children learning with robots",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "psy1",
+     "name": "Psych Researcher"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Psychology"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "O14": [
+  {
+   "paperId": "C13",
+   "title": "Citing paper 13",
+   "year": 2020,
+   "authors": [
+    {
+     "authorId": "o1",
+     "name": "Old Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C14",
+   "title": "Citing paper 14",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "o2",
+     "name": "Deep Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "O16": [
+  {
+   "paperId": "C15",
+   "title": "Citing paper 15",
+   "year": 2024,
+   "authors": [
+    {
+     "authorId": "s2024",
+     "name": "Steady Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C16",
+   "title": "Citing paper 16",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "s2025",
+     "name": "Steady Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C17",
+   "title": "Citing paper 17",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "s2026",
+     "name": "Steady Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "O22": [
+  {
+   "paperId": "C18",
+   "title": "Citing paper 18",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "b1",
+     "name": "Breakout Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C19",
+   "title": "Citing paper 19",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "b1",
+     "name": "Breakout Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C20",
+   "title": "Citing paper 20",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b0",
+     "name": "Breakout Fan 0"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C21",
+   "title": "Citing paper 21",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b1",
+     "name": "Breakout Fan 1"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C22",
+   "title": "Citing paper 22",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b2",
+     "name": "Breakout Fan 2"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C23",
+   "title": "Citing paper 23",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b3",
+     "name": "Breakout Fan 3"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C24",
+   "title": "Citing paper 24",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b4",
+     "name": "Breakout Fan 4"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C25",
+   "title": "Citing paper 25",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b5",
+     "name": "Breakout Fan 5"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C26",
+   "title": "Citing paper 26",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b6",
+     "name": "Breakout Fan 6"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C27",
+   "title": "Citing paper 27",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b7",
+     "name": "Breakout Fan 7"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C28",
+   "title": "Citing paper 28",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b8",
+     "name": "Breakout Fan 8"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C29",
+   "title": "Citing paper 29",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b9",
+     "name": "Breakout Fan 9"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C30",
+   "title": "Citing paper 30",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b10",
+     "name": "Breakout Fan 10"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C31",
+   "title": "Citing paper 31",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "b11",
+     "name": "Breakout Fan 11"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "O23": [
+  {
+   "paperId": "C32",
+   "title": "Citing paper 32",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C33",
+   "title": "Citing paper 33",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C34",
+   "title": "Citing paper 34",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C35",
+   "title": "Citing paper 35",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C36",
+   "title": "Citing paper 36",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C37",
+   "title": "Citing paper 37",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r0",
+     "name": "Rising Fan 0"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C38",
+   "title": "Citing paper 38",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r1",
+     "name": "Rising Fan 1"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C39",
+   "title": "Citing paper 39",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r2",
+     "name": "Rising Fan 2"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C40",
+   "title": "Citing paper 40",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r3",
+     "name": "Rising Fan 3"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C41",
+   "title": "Citing paper 41",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r4",
+     "name": "Rising Fan 4"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C42",
+   "title": "Citing paper 42",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r5",
+     "name": "Rising Fan 5"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C43",
+   "title": "Citing paper 43",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r6",
+     "name": "Rising Fan 6"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C44",
+   "title": "Citing paper 44",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r7",
+     "name": "Rising Fan 7"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C45",
+   "title": "Citing paper 45",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r8",
+     "name": "Rising Fan 8"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C46",
+   "title": "Citing paper 46",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r9",
+     "name": "Rising Fan 9"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C47",
+   "title": "Citing paper 47",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "r10",
+     "name": "Rising Fan 10"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "O18": [
+  {
+   "paperId": "C48",
+   "title": "Citing paper 48",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "h1",
+     "name": "Handwriting Fan"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "L26a": [
+  {
+   "paperId": "C49",
+   "title": "Twin cites failure",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "t1",
+     "name": "Student T1"
+    },
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C50",
+   "title": "Fourth cites us A",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C62",
+   "title": "Robots on the ward",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "hos1",
+     "name": "Clinician Researcher"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Medicine"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "L26b": [
+  {
+   "paperId": "C51",
+   "title": "Twin cites redundancy",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "t2",
+     "name": "Student T2"
+    },
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C52",
+   "title": "Second cites us A",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "t5",
+     "name": "Student T5"
+    },
+    {
+     "authorId": "g2",
+     "name": "Prof Second"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C53",
+   "title": "Fourth cites us B",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C61",
+   "title": "Industrial cobot programming in practice",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "ind1",
+     "name": "Industry Researcher"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "L26e": [
+  {
+   "paperId": "C54",
+   "title": "Twin cites grounding",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "t3",
+     "name": "Student T3"
+    },
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C55",
+   "title": "Second cites us B",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g2",
+     "name": "Prof Second"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C56",
+   "title": "Third cites us A",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "t9",
+     "name": "Student T9"
+    },
+    {
+     "authorId": "g3",
+     "name": "Prof Third"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C57",
+   "title": "Fourth cites us C",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C58",
+   "title": "Fourth cites us D",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ],
+ "L26d": [
+  {
+   "paperId": "C59",
+   "title": "Third cites us B",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "g3",
+     "name": "Prof Third"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  },
+  {
+   "paperId": "C60",
+   "title": "Recent co-author cites us (ignored for twin)",
+   "year": 2026,
+   "authors": [
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "fieldsOfStudy": [
+    "Computer Science"
+   ],
+   "externalIds": {}
+  }
+ ]
+}

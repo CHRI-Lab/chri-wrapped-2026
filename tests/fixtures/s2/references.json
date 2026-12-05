@@ -1,0 +1,200 @@
+{
+ "L26a": [
+  {
+   "paperId": "F54",
+   "title": "The information capacity of the human motor system",
+   "year": 1954,
+   "authors": [
+    {
+     "authorId": "f1",
+     "name": "P. M. Fitts"
+    }
+   ],
+   "citationCount": 9000,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T1a",
+   "title": "Twin paper one",
+   "year": 2024,
+   "authors": [
+    {
+     "authorId": "u1",
+     "name": "Someone"
+    },
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "citationCount": 40,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T2a",
+   "title": "Second paper one",
+   "year": 2023,
+   "authors": [
+    {
+     "authorId": "g2",
+     "name": "Prof Second"
+    }
+   ],
+   "citationCount": 12,
+   "externalIds": {}
+  }
+ ],
+ "L26b": [
+  {
+   "paperId": "T1b",
+   "title": "Twin paper two",
+   "year": 2025,
+   "authors": [
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "citationCount": 9,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T2b",
+   "title": "Second paper two",
+   "year": 2022,
+   "authors": [
+    {
+     "authorId": "g2",
+     "name": "Prof Second"
+    }
+   ],
+   "citationCount": 5,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T3a",
+   "title": "Third paper one",
+   "year": 2021,
+   "authors": [
+    {
+     "authorId": "g3",
+     "name": "Prof Third"
+    }
+   ],
+   "citationCount": 7,
+   "externalIds": {}
+  }
+ ],
+ "L26d": [
+  {
+   "paperId": "F54",
+   "title": "The information capacity of the human motor system",
+   "year": 1954,
+   "authors": [
+    {
+     "authorId": "f1",
+     "name": "P. M. Fitts"
+    }
+   ],
+   "citationCount": 9000,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T1a",
+   "title": "Twin paper one",
+   "year": 2024,
+   "authors": [
+    {
+     "authorId": "u1",
+     "name": "Someone"
+    },
+    {
+     "authorId": "g1",
+     "name": "Prof Twin"
+    }
+   ],
+   "citationCount": 40,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T3b",
+   "title": "Third paper two",
+   "year": 2020,
+   "authors": [
+    {
+     "authorId": "g3",
+     "name": "Prof Third"
+    }
+   ],
+   "citationCount": 3,
+   "externalIds": {}
+  }
+ ],
+ "L26e": [
+  {
+   "paperId": "RAR",
+   "title": "An obscure workshop note",
+   "year": 2003,
+   "authors": [
+    {
+     "authorId": "ob",
+     "name": "Obscure Author"
+    }
+   ],
+   "citationCount": 1,
+   "externalIds": {}
+  },
+  {
+   "paperId": "Z0",
+   "title": "Never cited",
+   "year": 2010,
+   "authors": [
+    {
+     "authorId": "z",
+     "name": "Z"
+    }
+   ],
+   "citationCount": 0,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T4a",
+   "title": "Fourth paper one",
+   "year": 2019,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "citationCount": 20,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T4b",
+   "title": "Fourth paper two",
+   "year": 2018,
+   "authors": [
+    {
+     "authorId": "g4",
+     "name": "Prof Fourth"
+    }
+   ],
+   "citationCount": 30,
+   "externalIds": {}
+  },
+  {
+   "paperId": "T2c",
+   "title": "Second paper three",
+   "year": 2024,
+   "authors": [
+    {
+     "authorId": "g2",
+     "name": "Prof Second"
+    }
+   ],
+   "citationCount": 2,
+   "externalIds": {}
+  }
+ ]
+}

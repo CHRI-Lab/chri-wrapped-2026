@@ -1,0 +1,96 @@
+{
+ "members": [
+  {
+   "id": "wafa",
+   "name": "Wafa Johal",
+   "s2Ids": [
+    "1"
+   ],
+   "role": "",
+   "joined": null,
+   "lead": true,
+   "excludeFromChat": true
+  },
+  {
+   "id": "ramtin",
+   "name": "Ramtin Tabatabaei",
+   "s2Ids": [
+    "2"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "bilal",
+   "name": "Muhammad Bilal",
+   "s2Ids": [
+    "3"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "tharaka",
+   "name": "Tharaka Ratnayake",
+   "s2Ids": [
+    "4"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "yan",
+   "name": "Yan Zhang",
+   "s2Ids": [
+    "5"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "sarah",
+   "name": "Sarah Schömbs",
+   "s2Ids": [
+    "6"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "nguyen",
+   "name": "Nguyen Le",
+   "s2Ids": [
+    "7"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "andrew",
+   "name": "Andrew Razjigaev",
+   "s2Ids": [
+    "8"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "jian",
+   "name": "Jian Zhang",
+   "s2Ids": [
+    "9"
+   ],
+   "role": "",
+   "joined": null
+  },
+  {
+   "id": "melanie",
+   "name": "Melanie Baumgartner",
+   "s2Ids": [
+    "10"
+   ],
+   "role": "",
+   "joined": null
+  }
+ ]
+}

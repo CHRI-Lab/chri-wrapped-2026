@@ -1,0 +1,38 @@
+.pp-game { max-width: 720px; }
+.pp-out { display: block; font-family: var(--serif); font-size: clamp(56px, 8vw, 120px); line-height: 1; font-weight: 500; color: var(--accent-ink); }
+.pp-row { display: flex; align-items: center; gap: 10px; margin: 12px 0 4px; }
+.pp-row input[type=range] { flex: 1; min-width: 0; height: 44px; accent-color: var(--accent-ink); cursor: pointer; }
+.pp-scale { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); padding: 0 60px; }
+.pp-hint { font-size: .9em; }
+.big-number { font-family: var(--serif); font-size: clamp(64px, 10vw, 150px); line-height: 1; font-weight: 500; color: var(--accent-ink); }
+
+.study-strip { display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 12px; scroll-snap-type: x mandatory; margin: 8px 0; }
+.study { flex: 0 0 min(220px, 70vw); scroll-snap-align: start; display: flex; flex-direction: column; gap: 4px; }
+.study-n { font-family: var(--serif); font-size: 40px; line-height: 1; }
+.study-l { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.study-t { font-weight: 600; margin: 6px 0; }
+.study .tag { align-self: flex-start; }
+
+/* robot leaderboard */
+.podium { display: flex; align-items: flex-end; justify-content: center; gap: 10px; margin: 18px auto 22px; max-width: 520px; }
+.podium-step { flex: 1; text-align: center; min-width: 0; }
+.podium-name { font-family: var(--serif); font-size: clamp(18px, 2vw, 28px); margin-bottom: 6px; overflow-wrap: anywhere; }
+.podium-block { background: var(--accent-tint); border: 1px solid var(--accent); border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; display: flex; align-items: flex-start; justify-content: center; padding-top: 8px; font-size: 22px; color: var(--accent-ink); }
+.podium-step.p1 .podium-block { height: 120px; background: #FFF3CD; border-color: #C9A227; color: #6B5003; }
+.podium-step.p2 .podium-block { height: 86px; }
+.podium-step.p3 .podium-block { height: 60px; }
+.robot-list { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.robot { display: flex; flex-direction: column; gap: 6px; }
+.robot-head { display: flex; gap: 10px; align-items: center; }
+.robot-ico { width: 40px; height: 40px; flex: none; }
+.robot-ico * { fill: none; stroke: var(--accent-ink); stroke-width: 2; }
+.robot-ico .eye { fill: var(--accent-ink); stroke: none; }
+.robot.rank-1 .robot-ico * { stroke: var(--highlight-ink); }
+.robot.rank-1 .robot-ico .eye { fill: var(--highlight-ink); }
+.robot-rank { font-size: 12px; color: var(--muted); }
+.robot-name { font-family: var(--serif); font-size: 26px; line-height: 1; }
+.robot .tag { align-self: flex-start; }
+.robot-total { font-family: var(--serif); font-size: 34px; }
+.robot-parts { font-size: 12px; color: var(--muted); }
+.robot-char { margin: 4px 0; font-style: italic; }
+.robot-apps, .robot-foot { font-size: .85em; margin: 0; }

@@ -1,0 +1,15 @@
+/* shared game styles for pages 3, 5, 7 */
+.gm-card { margin: 8px 0 14px; min-height: 110px; }
+.gm-event { font-family: var(--serif); font-size: clamp(22px, 2.6vw, 40px); line-height: 1.15; margin: 0; }
+.gm-progress { font-size: 13px; }
+.month-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 720px; }
+@media (min-width: 700px) { .month-grid { grid-template-columns: repeat(6, 1fr); } }
+.month-btn { min-height: 48px; border: 1.5px solid var(--rule); background: var(--card); border-radius: var(--radius); font-family: var(--mono); font-size: 15px; cursor: pointer; }
+.month-btn:hover:not(:disabled) { border-color: var(--text); }
+.month-btn:disabled { cursor: default; color: var(--muted); background: var(--paper); }
+.month-btn.is-answer { background: var(--green-ink); color: #fff; border-color: var(--green-ink); opacity: 1; }
+.month-btn.is-wrong { background: var(--highlight-ink); color: #fff; border-color: var(--highlight-ink); opacity: 1; }
+.gm-feedback { min-height: 1.6em; font-family: var(--mono); font-size: 15px; margin: 12px 0 0; }
+.gm-summary { padding: 0; list-style: none; display: grid; gap: 6px; margin: 0; }
+.gm-summary li { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; border-bottom: 1px solid var(--rule); padding: 6px 0; }
+.gm-ans { color: var(--accent-ink); min-width: 3ch; font-weight: 600; }

@@ -1,0 +1,48 @@
+/* Page 14 — The Sunday Mini */
+.xw-layout { align-items: start; }
+@media (min-width: 900px) { .xw-layout { grid-template-columns: minmax(320px, 440px) 1fr; } }
+.xw-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.xw-toolbar .spacer { flex: 1; }
+.xw-time { font-size: 18px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); min-width: 64px; text-align: center; }
+.xw-current { min-height: 2.8em; margin: 0 0 8px; padding: 8px 12px; background: var(--accent-tint); border-radius: var(--radius); font-size: 16px; line-height: 1.3; }
+.xw-current strong { margin-right: 6px; color: var(--accent-ink); }
+
+.xw-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+  width: min(100%, 440px); aspect-ratio: 1; border: 3px solid var(--text); background: var(--text);
+}
+.xw-cell { position: relative; background: var(--card); border: 1px solid #8C8676; min-width: 0; }
+.xw-cell.black { background: var(--text); }
+.xw-cell.in-word { background: #DCE6EE; }
+.xw-cell.active { background: #F6D47A; }
+.xw-cell.revealed .xw-input { color: var(--accent-ink); }
+.xw-cell.revealed::after { content: ""; position: absolute; top: 0; right: 0; border-style: solid; border-width: 0 10px 10px 0; border-color: transparent var(--highlight-ink) transparent transparent; }
+.xw-num { position: absolute; top: 2px; left: 4px; font-family: var(--mono); font-size: clamp(10px, 1.2vw, 13px); line-height: 1; color: var(--text); pointer-events: none; }
+.xw-input {
+  position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; padding: 10% 0 0;
+  text-align: center; font-family: var(--sans); font-weight: 600; font-size: clamp(26px, 7vw, 40px); text-transform: uppercase;
+  color: var(--text); caret-color: transparent; cursor: pointer; border-radius: 0;
+}
+.xw-input:focus { outline: none; }
+.xw-cell.active:focus-within { box-shadow: inset 0 0 0 3px var(--highlight-ink); }
+.xw-input.wrong { color: var(--highlight-ink); text-decoration: line-through; text-decoration-thickness: 2px; }
+.xw-grid.solved .xw-cell:not(.black) { background: #DDEBE2; }
+.xw-status { min-height: 1.4em; font-size: 14px; margin: 8px 0; }
+
+.xw-h { font-family: var(--mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 6px; border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
+.xw-cluecols { display: grid; gap: 16px; }
+@media (min-width: 600px) { .xw-cluecols { grid-template-columns: 1fr 1fr; } }
+.xw-clues { list-style: none; padding: 0; margin: 0; }
+.xw-clue { display: flex; gap: 10px; width: 100%; text-align: left; background: transparent; border: 0; padding: 8px 8px; border-radius: 6px; cursor: pointer; font-size: 16px; line-height: 1.3; }
+.xw-clue:hover { background: var(--accent-tint); }
+.xw-clues li.current .xw-clue { background: #DCE6EE; }
+.xw-clues.static li { display: flex; gap: 10px; padding: 6px 0; font-size: 15px; line-height: 1.35; }
+.xw-n { min-width: 1.4em; font-weight: 600; }
+.star { color: var(--highlight-ink); }
+.xw-theme { margin-top: 12px; }
+.xw-theme p { margin: 0; }
+.xw-star-note { font-size: 12px; margin-top: 6px !important; }
+.xw-help { font-size: 12px; margin-top: 16px; }
+.xw-key .xw-cell { display: grid; place-items: center; }
+.xw-key .xw-letter { font-family: var(--sans); font-weight: 600; font-size: clamp(22px, 6vw, 34px); padding-top: 8%; }
+.xw-note { font-size: 13px; margin-top: 16px; }

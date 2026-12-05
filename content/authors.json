@@ -1,0 +1,270 @@
+{
+  "_comment": "Fill s2Ids with Semantic Scholar author IDs (the number in semanticscholar.org/author/<name>/<ID>). People are never matched by name. 'joined' is the year they joined (null if unknown). Use [\"none\"] for members without a profile.",
+  "members": [
+    {
+      "id": "wafa",
+      "name": "Wafa Johal",
+      "s2Ids": [
+        "2963096"
+      ],
+      "role": "Lab director",
+      "joined": null,
+      "lead": true,
+      "excludeFromChat": true,
+      "excludeFromNetwork": true
+    },
+    {
+      "id": "ramtin",
+      "name": "Ramtin Tabatabaei",
+      "s2Ids": [
+        "2339271001"
+      ],
+      "role": "PhD",
+      "joined": null
+    },
+    {
+      "id": "bilal",
+      "name": "Muhammad Bilal",
+      "short": "M. Bilal",
+      "s2Ids": [
+        "2337109853"
+      ],
+      "role": "PhD, now Dr",
+      "joined": null
+    },
+    {
+      "id": "yan",
+      "name": "Yan Zhang",
+      "s2Ids": [
+        "2339555845",
+        "2265656014",
+        "2274264498"
+      ],
+      "role": "PhD",
+      "joined": null
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah Schömbs",
+      "s2Ids": [
+        "2284071469"
+      ],
+      "role": "Postdoc (ARC Future Fellowship)",
+      "joined": null
+    },
+    {
+      "id": "tharaka",
+      "name": "Tharaka Ratnayake",
+      "s2Ids": [
+        "2258549889"
+      ],
+      "role": "PhD",
+      "joined": null
+    },
+    {
+      "id": "jian",
+      "name": "Jian Zhang",
+      "s2Ids": [
+        "2354638233"
+      ],
+      "role": "PhD",
+      "joined": null
+    },
+    {
+      "id": "enjie",
+      "name": "Enjie Cao",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "PhD",
+      "joined": null
+    },
+    {
+      "id": "farshad",
+      "name": "Farshad Haque Daryakenari",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "PhD",
+      "joined": null,
+      "short": "Farshad"
+    },
+    {
+      "id": "andrew",
+      "name": "Andrew Razjigaev",
+      "s2Ids": [
+        "40796390"
+      ],
+      "role": "Postdoc (ARC Discovery Project)",
+      "joined": 2026
+    },
+    {
+      "id": "nguyen",
+      "name": "Nguyen Le",
+      "s2Ids": [
+        "2591153356"
+      ],
+      "role": "PhD",
+      "joined": 2026
+    },
+    {
+      "id": "melanie",
+      "name": "Melanie Baumgartner",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Visiting PhD (ETH Zürich)",
+      "joined": 2026
+    },
+    {
+      "id": "tejas",
+      "name": "Tejas Umesh",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "PhD",
+      "joined": 2026
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo Durieux",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Exchange (École Polytechnique)",
+      "joined": 2026
+    },
+    {
+      "id": "cyrus",
+      "name": "Cyrus Yau",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "PhD",
+      "joined": 2026
+    },
+    {
+      "id": "grace",
+      "name": "Grace Yang",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Student",
+      "joined": 2026
+    },
+    {
+      "id": "hao",
+      "name": "Hao Zhen",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Student",
+      "joined": 2026
+    },
+    {
+      "id": "minhe",
+      "name": "Minhe Chen",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Student",
+      "joined": 2026
+    },
+    {
+      "id": "shaun",
+      "name": "Shaun Murray",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Student",
+      "joined": 2026
+    },
+    {
+      "id": "jahzeiah",
+      "name": "Jahzeiah Paskah Tjandra",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Master's",
+      "joined": 2026
+    },
+    {
+      "id": "xuji",
+      "name": "Xu Ji",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Master's",
+      "joined": 2026
+    },
+    {
+      "id": "aseel",
+      "name": "Aseel Albeshri",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Master's",
+      "joined": 2026
+    },
+    {
+      "id": "fajri",
+      "name": "Fajri",
+      "s2Ids": [
+        "none"
+      ],
+      "role": "Master's",
+      "joined": 2026
+    },
+    {
+      "id": "carson",
+      "name": "Yu (Carson) Liu",
+      "s2Ids": [
+        "2155143593",
+        "2241471647"
+      ],
+      "role": "Alumni",
+      "joined": null,
+      "alumni": true
+    },
+    {
+      "id": "michael",
+      "name": "Jiahe (Michael) Pan",
+      "s2Ids": [
+        "2283516161"
+      ],
+      "role": "Alumni",
+      "joined": null,
+      "alumni": true
+    },
+    {
+      "id": "ulan",
+      "name": "Ulan Kelesbekov",
+      "s2Ids": [
+        "2332939596"
+      ],
+      "role": "Alumni",
+      "joined": null,
+      "alumni": true
+    },
+    {
+      "id": "lina",
+      "name": "Lina Phaijit",
+      "s2Ids": [
+        "2145395459"
+      ],
+      "role": "Alumni (Dr)",
+      "joined": null,
+      "alumni": true
+    },
+    {
+      "id": "audrey",
+      "name": "Audrey Balaska",
+      "s2Ids": [
+        "1581690480"
+      ],
+      "role": "Alumni (Dr)",
+      "joined": null,
+      "alumni": true
+    }
+  ]
+}

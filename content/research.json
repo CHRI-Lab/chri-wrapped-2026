@@ -1,0 +1,2583 @@
+{
+  "generatedAt": "2026-12-05T21:20:17.574Z",
+  "reviewed": true,
+  "year": 2026,
+  "totals": {
+    "papers": 11,
+    "citations": 219,
+    "stamps": 14,
+    "participants": 262
+  },
+  "papers": [
+    {
+      "id": "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+      "title": "CURE2026: Communicating Uncertainty to foster Realistic Expectations via Human-Centered Design",
+      "year": 2026,
+      "venueShort": "IUI '26",
+      "workshop": true,
+      "url": "https://doi.org/10.1145/3742414.3794961",
+      "authors": [
+        {
+          "name": "Jasmina Gajcin"
+        },
+        {
+          "name": "Jovan Jeromela"
+        },
+        {
+          "name": "Joel Wester"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "S. Kleanthous"
+        },
+        {
+          "name": "Karthikeyan Natesan Ramamurthy"
+        },
+        {
+          "name": "Hanna Hauptmann"
+        },
+        {
+          "name": "Rifat Mehreen Amin"
+        }
+      ]
+    },
+    {
+      "id": "f8a7f333364081b4b628e20e6abb17bee997944e",
+      "title": "Design and Evaluation of AR-Based Real-Time Feedback System for Kinesthetic Robot Teaching",
+      "year": 2026,
+      "venueShort": "DIS '26",
+      "url": "https://doi.org/10.1145/3800645.3812951",
+      "authors": [
+        {
+          "name": "Muhammad Bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "T. Ratnayake",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "D. Chacon"
+        },
+        {
+          "name": "N. Lipovetzky"
+        },
+        {
+          "name": "D. Oetomo"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+      "title": "Flattening Fitts'Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+      "year": 2026,
+      "venueShort": null,
+      "authors": [
+        {
+          "name": "A. Razjigaev",
+          "memberId": "andrew"
+        },
+        {
+          "name": "Le B. N. Nguyen",
+          "memberId": "nguyen"
+        },
+        {
+          "name": "J. Eden"
+        },
+        {
+          "name": "V. Crocher"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        },
+        {
+          "name": "D. Oetomo"
+        }
+      ]
+    },
+    {
+      "id": "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+      "title": "Ghost Arm: Aligning Human and Robot Kinematics through AR Overlays in MoCap-Based Teleoperation of Robot Arm",
+      "year": 2026,
+      "venueShort": "AHs '26",
+      "url": "https://doi.org/10.1145/3795011.3795014",
+      "authors": [
+        {
+          "name": "Qiushi Zhou"
+        },
+        {
+          "name": "D. Chacon"
+        },
+        {
+          "name": "Jiahe Pan",
+          "memberId": "michael"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+      "title": "Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies",
+      "year": 2026,
+      "venueShort": null,
+      "notCounted": true,
+      "authors": [
+        {
+          "name": "Yan Zhang",
+          "memberId": "yan"
+        },
+        {
+          "name": "J. Knibbe"
+        },
+        {
+          "name": "Jorge Gonçalves"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "20f835f840603b2a08958318aa88b70fd8f82423",
+      "title": "Grounding Mindfulness in Embodied Tangibles: A Scoping Review & Theoretical Framework for HCI Design",
+      "year": 2026,
+      "venueShort": null,
+      "notCounted": true,
+      "url": "https://doi.org/10.48550/arXiv.2608.19673",
+      "authors": [
+        {
+          "name": "T. Ratnayake",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "Samangi Wadinambiarachchi"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "J. Eden"
+        },
+        {
+          "name": "D. Oetomo"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "998d1620e17117a439b12184135be9dec65a231a",
+      "title": "How communicating an AI’s relational risk influences trust perceptions in AI-assisted decision-making",
+      "year": 2026,
+      "venueShort": "IJHCS",
+      "url": "https://doi.org/10.1016/j.ijhcs.2026.103971",
+      "authors": [
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Saumya Pareek"
+        },
+        {
+          "name": "Jorge Gonçalves"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "e85c691022e430444161652f61e590b3930ef2dc",
+      "title": "If It’s Safe, Don’t Ask: Decreasing Frustration through User Involvement for Risky Robot Behaviors",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "notCounted": true,
+      "url": "https://doi.org/10.1145/3757279.3785545",
+      "authors": [
+        {
+          "name": "Jan Leusmann"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Maximilian Diedrich"
+        },
+        {
+          "name": "Florian Müller"
+        }
+      ]
+    },
+    {
+      "id": "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+      "title": "Investigating Social Robot Proxies to Support Situationally Impaired Users in Hybrid Meetings",
+      "year": 2026,
+      "venueShort": "AHs '26",
+      "url": "https://doi.org/10.1145/3795011.3795038",
+      "authors": [
+        {
+          "name": "Audrey Balaska",
+          "memberId": "audrey"
+        },
+        {
+          "name": "Jens Emil Sloth Grønbæk"
+        },
+        {
+          "name": "Chu-Han Zhang"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+      "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "url": "https://doi.org/10.1145/3757279.3785606",
+      "authors": [
+        {
+          "name": "Muhammad Bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "D. Chacon"
+        },
+        {
+          "name": "N. Lipovetzky"
+        },
+        {
+          "name": "D. Oetomo"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "a531d186d62d49257f92beab38bb487c740410e0",
+      "title": "Modelling Visuo-Haptic Perception Change in Size Estimation Tasks",
+      "year": 2026,
+      "venueShort": "CHI '26",
+      "url": "https://doi.org/10.1145/3772318.3791140",
+      "authors": [
+        {
+          "name": "Jian Zhang",
+          "memberId": "jian"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        },
+        {
+          "name": "J. Knibbe"
+        }
+      ]
+    },
+    {
+      "id": "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+      "title": "Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-World Challenges for End Users",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "workshop": true,
+      "url": "https://doi.org/10.1145/3776734.3788825",
+      "authors": [
+        {
+          "name": "Yan Zhang",
+          "memberId": "yan"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Xiang Pan"
+        },
+        {
+          "name": "Jan Leusmann"
+        },
+        {
+          "name": "Sara Mongile"
+        },
+        {
+          "name": "Mohammad Obaid"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+      "title": "One Body, Many Minds: Exploring Design Frictions and Considerations for Multi-Agentic Systems in Human-Robot Interaction",
+      "year": 2026,
+      "venueShort": "CHI '26",
+      "url": "https://doi.org/10.1145/3772363.3799366",
+      "authors": [
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Yan Zhang",
+          "memberId": "yan"
+        },
+        {
+          "name": "Cang-Hai Wang"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "8041da114fc5630a99c6516b5b94d6cc5a0e844e",
+      "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+      "year": 2026,
+      "venueShort": "CHI '26",
+      "url": "https://doi.org/10.1145/3772318.3790336",
+      "authors": [
+        {
+          "name": "Ramtin Tabatabaei",
+          "memberId": "ramtin"
+        },
+        {
+          "name": "V. Kostakos"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+      "title": "Reclaiming Productivity: Critical Perspectives on Speculative Futures",
+      "year": 2026,
+      "venueShort": "CHIWORK",
+      "url": "https://doi.org/10.1145/3808045.3808064",
+      "authors": [
+        {
+          "name": "Emily Wong"
+        },
+        {
+          "name": "Tom Dillon"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        },
+        {
+          "name": "Eduardo Velloso"
+        },
+        {
+          "name": "J. Howe"
+        },
+        {
+          "name": "F. Vetere"
+        }
+      ]
+    },
+    {
+      "id": "951de76f4ba5d3cbb694681244121de553c76e08",
+      "title": "Responsible Outcomes and Operational Tools for Sustainability in HRI (ROOTS-HRI)",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "workshop": true,
+      "url": "https://doi.org/10.1145/3776734.3793850",
+      "authors": [
+        {
+          "name": "Maria Teresa Parreira"
+        },
+        {
+          "name": "I. Torre"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Erik Lagerstedt"
+        },
+        {
+          "name": "Laetitia Tanqueray"
+        },
+        {
+          "name": "Karla Bransky"
+        },
+        {
+          "name": "Ilaria Alfieri"
+        },
+        {
+          "name": "Maria Raffa"
+        },
+        {
+          "name": "Carolin Strassmann"
+        },
+        {
+          "name": "Benjamin Lebrun"
+        },
+        {
+          "name": "Samantha Stedtler"
+        }
+      ]
+    },
+    {
+      "id": "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79",
+      "title": "Systemic Futures: Integrating Critical Speculation and Systemic Design Pragmatism",
+      "year": 2026,
+      "venueShort": "DIS '26",
+      "url": "https://doi.org/10.1145/3800645.3812901",
+      "authors": [
+        {
+          "name": "Emily Wong"
+        },
+        {
+          "name": "F. Paxton"
+        },
+        {
+          "name": "Henry Pook"
+        },
+        {
+          "name": "J. Howe"
+        },
+        {
+          "name": "Jens Emil Sloth Grønbæk"
+        },
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        },
+        {
+          "name": "Eduardo Velloso"
+        },
+        {
+          "name": "F. Vetere"
+        }
+      ]
+    },
+    {
+      "id": "786db4676b45a01a20fd640fb4c89657fcdcb81d",
+      "title": "Where is the Interface for the AI Harness?",
+      "year": 2026,
+      "venueShort": null,
+      "notCounted": true,
+      "authors": [
+        {
+          "name": "W. Johal",
+          "memberId": "wafa"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        }
+      ]
+    }
+  ],
+  "vocabulary": {
+    "peerPapers": 1788,
+    "terms": [
+      {
+        "term": "kinematic",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0045,
+        "ratio": 47.08,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+        ]
+      },
+      {
+        "term": "agentic",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0084,
+        "ratio": 25.11,
+        "paperIds": [
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+          "786db4676b45a01a20fd640fb4c89657fcdcb81d"
+        ]
+      },
+      {
+        "term": "workload",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0224,
+        "ratio": 9.42,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "e85c691022e430444161652f61e590b3930ef2dc",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+        ]
+      },
+      {
+        "term": "constraint",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.038,
+        "ratio": 5.54,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+        ]
+      },
+      {
+        "term": "affect",
+        "labPapers": 5,
+        "labRate": 0.3158,
+        "peerRate": 0.0654,
+        "ratio": 4.83,
+        "paperIds": [
+          "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "e85c691022e430444161652f61e590b3930ef2dc",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+        ]
+      },
+      {
+        "term": "error",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0458,
+        "ratio": 4.59,
+        "paperIds": [
+          "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "e85c691022e430444161652f61e590b3930ef2dc"
+        ]
+      },
+      {
+        "term": "guideline",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0464,
+        "ratio": 4.54,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "951de76f4ba5d3cbb694681244121de553c76e08"
+        ]
+      },
+      {
+        "term": "particularly",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0492,
+        "ratio": 4.28,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+        ]
+      },
+      {
+        "term": "shared",
+        "labPapers": 5,
+        "labRate": 0.3158,
+        "peerRate": 0.076,
+        "ratio": 4.15,
+        "paperIds": [
+          "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+          "951de76f4ba5d3cbb694681244121de553c76e08"
+        ]
+      },
+      {
+        "term": "workshop",
+        "labPapers": 4,
+        "labRate": 0.2632,
+        "peerRate": 0.0643,
+        "ratio": 4.09,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+          "951de76f4ba5d3cbb694681244121de553c76e08"
+        ]
+      },
+      {
+        "term": "embodied",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0514,
+        "ratio": 4.09,
+        "paperIds": [
+          "20f835f840603b2a08958318aa88b70fd8f82423",
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441"
+        ]
+      },
+      {
+        "term": "capture",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.052,
+        "ratio": 4.05,
+        "paperIds": [
+          "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+        ]
+      },
+      {
+        "term": "multiple",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.057,
+        "ratio": 3.69,
+        "paperIds": [
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+          "a531d186d62d49257f92beab38bb487c740410e0",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5"
+        ]
+      },
+      {
+        "term": "robot",
+        "labPapers": 10,
+        "labRate": 0.5789,
+        "peerRate": 0.1593,
+        "ratio": 3.63,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+          "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "e85c691022e430444161652f61e590b3930ef2dc",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+        ]
+      },
+      {
+        "term": "collaborative",
+        "labPapers": 4,
+        "labRate": 0.2632,
+        "peerRate": 0.076,
+        "ratio": 3.46,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e",
+          "951de76f4ba5d3cbb694681244121de553c76e08"
+        ]
+      },
+      {
+        "term": "focus",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0615,
+        "ratio": 3.42,
+        "paperIds": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "951de76f4ba5d3cbb694681244121de553c76e08"
+        ]
+      },
+      {
+        "term": "awareness",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0643,
+        "ratio": 3.28,
+        "paperIds": [
+          "20f835f840603b2a08958318aa88b70fd8f82423",
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+        ]
+      },
+      {
+        "term": "communication",
+        "labPapers": 4,
+        "labRate": 0.2632,
+        "peerRate": 0.0811,
+        "ratio": 3.25,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "e85c691022e430444161652f61e590b3930ef2dc"
+        ]
+      },
+      {
+        "term": "researcher",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.066,
+        "ratio": 3.19,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "951de76f4ba5d3cbb694681244121de553c76e08",
+          "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+        ]
+      },
+      {
+        "term": "outcome",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0676,
+        "ratio": 3.11,
+        "paperIds": [
+          "20f835f840603b2a08958318aa88b70fd8f82423",
+          "951de76f4ba5d3cbb694681244121de553c76e08",
+          "786db4676b45a01a20fd640fb4c89657fcdcb81d"
+        ]
+      },
+      {
+        "term": "effective",
+        "labPapers": 5,
+        "labRate": 0.3158,
+        "peerRate": 0.1017,
+        "ratio": 3.1,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "f8a7f333364081b4b628e20e6abb17bee997944e",
+          "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+          "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+          "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+        ]
+      },
+      {
+        "term": "change",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0682,
+        "ratio": 3.09,
+        "paperIds": [
+          "20f835f840603b2a08958318aa88b70fd8f82423",
+          "a531d186d62d49257f92beab38bb487c740410e0",
+          "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+        ]
+      },
+      {
+        "term": "action",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0699,
+        "ratio": 3.01,
+        "paperIds": [
+          "20f835f840603b2a08958318aa88b70fd8f82423",
+          "951de76f4ba5d3cbb694681244121de553c76e08",
+          "786db4676b45a01a20fd640fb4c89657fcdcb81d"
+        ]
+      },
+      {
+        "term": "agent",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0838,
+        "ratio": 2.51,
+        "paperIds": [
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+          "786db4676b45a01a20fd640fb4c89657fcdcb81d"
+        ]
+      },
+      {
+        "term": "trust",
+        "labPapers": 3,
+        "labRate": 0.2105,
+        "peerRate": 0.0861,
+        "ratio": 2.45,
+        "paperIds": [
+          "3b2e41206be8c17b4423b1c97d68fef6777f25ce",
+          "998d1620e17117a439b12184135be9dec65a231a",
+          "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+        ]
+      }
+    ]
+  },
+  "venues": [
+    {
+      "short": "CHI '26",
+      "full": "International Conference on Human Factors in Computing Systems",
+      "year": 2026,
+      "paperIds": [
+        "a531d186d62d49257f92beab38bb487c740410e0",
+        "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+        "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+      ]
+    },
+    {
+      "short": "HRI '26",
+      "full": "IEEE/ACM International Conference on Human-Robot Interaction",
+      "year": 2026,
+      "paperIds": [
+        "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+        "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "short": "AHs '26",
+      "full": "Augmented Humans International Conference",
+      "year": 2026,
+      "paperIds": [
+        "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+        "69ee027c5b87669391bd2162d9f3a5ce0daf8692"
+      ]
+    },
+    {
+      "short": "DIS '26",
+      "full": "Symposium on Designing Interactive Systems",
+      "year": 2026,
+      "paperIds": [
+        "f8a7f333364081b4b628e20e6abb17bee997944e",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "short": "CHIWORK",
+      "full": "Symposium on Human-Computer Interaction for Work",
+      "year": 2026,
+      "paperIds": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441"
+      ]
+    },
+    {
+      "short": "IJHCS",
+      "full": "International Journal of Human-Computer Studies",
+      "year": 2026,
+      "paperIds": [
+        "998d1620e17117a439b12184135be9dec65a231a"
+      ]
+    },
+    {
+      "short": "IUI '26",
+      "full": "IUI Companion",
+      "year": 2026,
+      "paperIds": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    }
+  ],
+  "network": {
+    "window": [
+      2026,
+      2026
+    ],
+    "widened": false,
+    "nodes": [
+      {
+        "id": "ramtin",
+        "name": "Ramtin Tabatabaei",
+        "papers": 1,
+        "x": -0.996,
+        "y": -0.092,
+        "ring": true
+      },
+      {
+        "id": "bilal",
+        "name": "Muhammad Bilal",
+        "papers": 2,
+        "x": -0.391,
+        "y": -0.572,
+        "ring": false
+      },
+      {
+        "id": "yan",
+        "name": "Yan Zhang",
+        "papers": 3,
+        "x": -0.627,
+        "y": 0.354,
+        "ring": false
+      },
+      {
+        "id": "sarah",
+        "name": "Sarah Schömbs",
+        "papers": 9,
+        "x": -0.21,
+        "y": -0.112,
+        "ring": false
+      },
+      {
+        "id": "tharaka",
+        "name": "Tharaka Ratnayake",
+        "papers": 2,
+        "x": 0.265,
+        "y": -0.563,
+        "ring": false
+      },
+      {
+        "id": "jian",
+        "name": "Jian Zhang",
+        "papers": 1,
+        "x": -0.184,
+        "y": 0.983,
+        "ring": true
+      },
+      {
+        "id": "enjie",
+        "name": "Enjie Cao",
+        "papers": 0,
+        "x": 0.674,
+        "y": -0.739,
+        "ring": true
+      },
+      {
+        "id": "farshad",
+        "name": "Farshad Haque Daryakenari",
+        "papers": 0,
+        "x": 0.996,
+        "y": -0.092,
+        "ring": true
+      },
+      {
+        "id": "andrew",
+        "name": "Andrew Razjigaev",
+        "papers": 1,
+        "x": 0.554,
+        "y": -0.12,
+        "ring": false
+      },
+      {
+        "id": "nguyen",
+        "name": "Nguyen Le",
+        "papers": 1,
+        "x": 0.468,
+        "y": 0.502,
+        "ring": false
+      },
+      {
+        "id": "melanie",
+        "name": "Melanie Baumgartner",
+        "papers": 0,
+        "x": -0.526,
+        "y": 0.85,
+        "ring": true
+      },
+      {
+        "id": "tejas",
+        "name": "Tejas Umesh",
+        "papers": 0,
+        "x": -0.674,
+        "y": -0.739,
+        "ring": true
+      },
+      {
+        "id": "hugo",
+        "name": "Hugo Durieux",
+        "papers": 0,
+        "x": 0.526,
+        "y": 0.85,
+        "ring": true
+      },
+      {
+        "id": "cyrus",
+        "name": "Cyrus Yau",
+        "papers": 0,
+        "x": 0.361,
+        "y": -0.932,
+        "ring": true
+      },
+      {
+        "id": "grace",
+        "name": "Grace Yang",
+        "papers": 0,
+        "x": 0.962,
+        "y": 0.274,
+        "ring": true
+      },
+      {
+        "id": "hao",
+        "name": "Hao Zhen",
+        "papers": 0,
+        "x": 0.798,
+        "y": 0.603,
+        "ring": true
+      },
+      {
+        "id": "minhe",
+        "name": "Minhe Chen",
+        "papers": 0,
+        "x": -0.962,
+        "y": 0.274,
+        "ring": true
+      },
+      {
+        "id": "shaun",
+        "name": "Shaun Murray",
+        "papers": 0,
+        "x": -0.895,
+        "y": -0.446,
+        "ring": true
+      },
+      {
+        "id": "jahzeiah",
+        "name": "Jahzeiah Paskah Tjandra",
+        "papers": 0,
+        "x": 0.184,
+        "y": 0.983,
+        "ring": true
+      },
+      {
+        "id": "xuji",
+        "name": "Xu Ji",
+        "papers": 0,
+        "x": -0.361,
+        "y": -0.932,
+        "ring": true
+      },
+      {
+        "id": "aseel",
+        "name": "Aseel Albeshri",
+        "papers": 0,
+        "x": 0,
+        "y": -1,
+        "ring": true
+      },
+      {
+        "id": "fajri",
+        "name": "Fajri",
+        "papers": 0,
+        "x": 0.895,
+        "y": -0.446,
+        "ring": true
+      },
+      {
+        "id": "michael",
+        "name": "Jiahe (Michael) Pan",
+        "papers": 1,
+        "x": -0.798,
+        "y": 0.603,
+        "ring": true
+      },
+      {
+        "id": "audrey",
+        "name": "Audrey Balaska",
+        "papers": 1,
+        "x": -0.058,
+        "y": 0.511,
+        "ring": false
+      }
+    ],
+    "edges": [
+      {
+        "a": "sarah",
+        "b": "yan",
+        "papers": [
+          "eca7f7922524426fc45fd5ccb5ff553542aaf07d",
+          "f5dff795cf918896512e1bbf7a757bf2e43ff4e5"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "andrew",
+        "b": "nguyen",
+        "papers": [
+          "b58404bb11274938de6a5be9e918fc7ddbc2b17b"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "audrey",
+        "b": "sarah",
+        "papers": [
+          "69ee027c5b87669391bd2162d9f3a5ce0daf8692"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "bilal",
+        "b": "tharaka",
+        "papers": [
+          "f8a7f333364081b4b628e20e6abb17bee997944e"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "sarah",
+        "b": "tharaka",
+        "papers": [
+          "20f835f840603b2a08958318aa88b70fd8f82423"
+        ],
+        "firstTime": true
+      }
+    ],
+    "mostConnected": "sarah",
+    "firstTimePairs": 4,
+    "highlight": "Andrew and Nguyen: a first-time pair, straight to a Best Paper."
+  },
+  "collaborators": [
+    {
+      "id": "1849493",
+      "name": "J. Knibbe",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 3,
+      "papers2026": [
+        "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+        "a531d186d62d49257f92beab38bb487c740410e0"
+      ]
+    },
+    {
+      "id": "2345824089",
+      "name": "Jorge Gonçalves",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 3,
+      "papers2026": [
+        "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e",
+        "998d1620e17117a439b12184135be9dec65a231a"
+      ]
+    },
+    {
+      "id": "2375149860",
+      "name": "Qiushi Zhou",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 3,
+      "papers2026": [
+        "6bcd6a529b0ecde6ed10b0c302c933402c660670"
+      ]
+    },
+    {
+      "id": "101637895",
+      "name": "Saumya Pareek",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 3,
+      "papers2026": [
+        "998d1620e17117a439b12184135be9dec65a231a"
+      ]
+    },
+    {
+      "id": "145766389",
+      "name": "Mohammad Obaid",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "eca7f7922524426fc45fd5ccb5ff553542aaf07d"
+      ]
+    },
+    {
+      "id": "2266607301",
+      "name": "Erik Lagerstedt",
+      "years": [
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "97607538",
+      "name": "F. Vetere",
+      "years": [
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "144317088",
+      "name": "I. Torre",
+      "years": [
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2070374678",
+      "name": "Maria Teresa Parreira",
+      "years": [
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "1781697",
+      "name": "V. Kostakos",
+      "years": [
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 2,
+      "papers2026": [
+        "8041da114fc5630a99c6516b5b94d6cc5a0e844e"
+      ]
+    },
+    {
+      "id": "2075551897",
+      "name": "Benjamin Lebrun",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2430744001",
+      "name": "Cang-Hai Wang",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "f5dff795cf918896512e1bbf7a757bf2e43ff4e5"
+      ]
+    },
+    {
+      "id": "3490108",
+      "name": "Carolin Strassmann",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2370068891",
+      "name": "Chu-Han Zhang",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "69ee027c5b87669391bd2162d9f3a5ce0daf8692"
+      ]
+    },
+    {
+      "id": "2300343735",
+      "name": "Emily Wong",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "2442447107",
+      "name": "F. Paxton",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "144769044",
+      "name": "Florian Müller",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "e85c691022e430444161652f61e590b3930ef2dc"
+      ]
+    },
+    {
+      "id": "2142079609",
+      "name": "Hanna Hauptmann",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "122410732",
+      "name": "Henry Pook",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "2400202032",
+      "name": "Ilaria Alfieri",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "79334312",
+      "name": "J. Howe",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "1395555987",
+      "name": "Jan Leusmann",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "e85c691022e430444161652f61e590b3930ef2dc",
+        "eca7f7922524426fc45fd5ccb5ff553542aaf07d"
+      ]
+    },
+    {
+      "id": "2146256661",
+      "name": "Jasmina Gajcin",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2464276603",
+      "name": "Jens Emil Sloth Grønbæk",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "69ee027c5b87669391bd2162d9f3a5ce0daf8692",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "2171045051",
+      "name": "Joel Wester",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2174371952",
+      "name": "Jovan Jeromela",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2290801535",
+      "name": "Karla Bransky",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2149095173",
+      "name": "Karthikeyan Natesan Ramamurthy",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2159681776",
+      "name": "Laetitia Tanqueray",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2400029817",
+      "name": "Maria Raffa",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "87869360",
+      "name": "Maximilian Diedrich",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "e85c691022e430444161652f61e590b3930ef2dc"
+      ]
+    },
+    {
+      "id": "2210156927",
+      "name": "Rifat Mehreen Amin",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2478971",
+      "name": "S. Kleanthous",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "3b2e41206be8c17b4423b1c97d68fef6777f25ce"
+      ]
+    },
+    {
+      "id": "2292028399",
+      "name": "Samangi Wadinambiarachchi",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "20f835f840603b2a08958318aa88b70fd8f82423"
+      ]
+    },
+    {
+      "id": "2269152399",
+      "name": "Samantha Stedtler",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "951de76f4ba5d3cbb694681244121de553c76e08"
+      ]
+    },
+    {
+      "id": "2159679913",
+      "name": "Sara Mongile",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "eca7f7922524426fc45fd5ccb5ff553542aaf07d"
+      ]
+    },
+    {
+      "id": "103044142",
+      "name": "Tom Dillon",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441"
+      ]
+    },
+    {
+      "id": "50417061",
+      "name": "V. Crocher",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "b58404bb11274938de6a5be9e918fc7ddbc2b17b"
+      ]
+    },
+    {
+      "id": "2291024103",
+      "name": "Xiang Pan",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "eca7f7922524426fc45fd5ccb5ff553542aaf07d"
+      ]
+    },
+    {
+      "id": "2081683549",
+      "name": "D. Chacon",
+      "years": [
+        2024,
+        2026
+      ],
+      "badge": null,
+      "gap": 1,
+      "papers2026": [
+        "f8a7f333364081b4b628e20e6abb17bee997944e",
+        "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+        "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+      ]
+    },
+    {
+      "id": "2794163",
+      "name": "D. Oetomo",
+      "years": [
+        2024,
+        2026
+      ],
+      "badge": null,
+      "gap": 1,
+      "papers2026": [
+        "f8a7f333364081b4b628e20e6abb17bee997944e",
+        "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+        "20f835f840603b2a08958318aa88b70fd8f82423",
+        "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+      ]
+    },
+    {
+      "id": "2520424",
+      "name": "Eduardo Velloso",
+      "years": [
+        2024,
+        2026
+      ],
+      "badge": null,
+      "gap": 1,
+      "papers2026": [
+        "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+        "5e83ae9dd1e868b39831c4ae15cc6e2a63fdbe79"
+      ]
+    },
+    {
+      "id": "39387818",
+      "name": "J. Eden",
+      "years": [
+        2024,
+        2026
+      ],
+      "badge": null,
+      "gap": 1,
+      "papers2026": [
+        "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+        "20f835f840603b2a08958318aa88b70fd8f82423"
+      ]
+    },
+    {
+      "id": "1700694",
+      "name": "N. Lipovetzky",
+      "years": [
+        2024,
+        2026
+      ],
+      "badge": null,
+      "gap": 1,
+      "papers2026": [
+        "f8a7f333364081b4b628e20e6abb17bee997944e",
+        "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+      ]
+    }
+  ],
+  "participants": {
+    "studies": [
+      {
+        "paperId": "a531d186d62d49257f92beab38bb487c740410e0",
+        "short": "Modelling Visuo-Haptic Perception Change in…",
+        "n": 80,
+        "source": "abstract",
+        "snippet": "…interaction remains unknown. We study (N=80) visuo-haptic perception of size over t…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "8041da114fc5630a99c6516b5b94d6cc5a0e844e",
+        "short": "Oops, I Did It Again…",
+        "n": 54,
+        "source": "abstract",
+        "snippet": "…. In a collaborative physical task with 54 participants, we manipulated failure sequence (homog…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "f8a7f333364081b4b628e20e6abb17bee997944e",
+        "short": "Design and Evaluation of AR-Based…",
+        "n": 36,
+        "source": "abstract",
+        "snippet": "…ed it in a between-subjects user study (N = 36) on a 7-DoF collaborative robot. Partic…",
+        "setting": "lab",
+        "mode": "auto"
+      },
+      {
+        "paperId": "6bcd6a529b0ecde6ed10b0c302c933402c660670",
+        "short": "Ghost Arm",
+        "n": 24,
+        "source": "abstract",
+        "snippet": "…oCap). Across two user studies (N = 24, N = 24), we evaluate how overlaying a virtual…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "d53f11e578cbe09121d0d170ddccacff6cbf0b02",
+        "short": "Investigating the Impact of Robot…",
+        "n": 24,
+        "source": "abstract",
+        "snippet": "…conducted a within-subject user study (N = 24) with two conditions: unconstrained con…",
+        "setting": "lab",
+        "mode": "auto"
+      },
+      {
+        "paperId": "b58404bb11274938de6a5be9e918fc7ddbc2b17b",
+        "short": "Flattening Fitts'Law",
+        "n": 20,
+        "source": "abstract",
+        "snippet": "…pproach in a planar reaching study with 20 participants. Robotic assistance allows a modulation…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "01f1c01a1300352c8e95d8a3fd9a7b5a3e13a441",
+        "short": "Reclaiming Productivity",
+        "n": 17,
+        "source": "abstract",
+        "snippet": "…semi-structured interviews, we engaged 17 industry participants, who responded to a set of speculative…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "f5dff795cf918896512e1bbf7a757bf2e43ff4e5",
+        "short": "One Body, Many Minds",
+        "n": 7,
+        "source": "abstract",
+        "snippet": "…ot. We conducted a design workshop with seven HCI experts to explore design parameters for system…",
+        "mode": "auto"
+      }
+    ],
+    "total": 262,
+    "gameEnabled": true
+  },
+  "robots": [
+    {
+      "name": "Franka",
+      "paperIds": [
+        "d53f11e578cbe09121d0d170ddccacff6cbf0b02"
+      ]
+    },
+    {
+      "name": "Furhat",
+      "paperIds": [
+        "f5dff795cf918896512e1bbf7a757bf2e43ff4e5"
+      ]
+    },
+    {
+      "name": "Tiago",
+      "paperIds": []
+    }
+  ],
+  "hall": [
+    {
+      "kind": "hit",
+      "question": "Which of our 2021–2025 papers was cited most in 2026?",
+      "valueLabel": "citations in 2026",
+      "answer": {
+        "id": "b66d8c576a94f6096073f5fbfbfe2087b9069d6e",
+        "title": "Quality work in the future: New directions via a co-evolving sociotechnical systems perspective",
+        "url": "https://doi.org/10.1177/03128962251331813",
+        "venue": "Aust J Manag",
+        "year": 2025,
+        "coauthors": [
+          "S. Parker",
+          "T. Ballard",
+          "M. Billinghurst",
+          "Catherine G. Collins",
+          "M. Dollard",
+          "M. Griffin",
+          "W. Johal",
+          "Karina Jorritsma",
+          "M. Kowalkiewicz",
+          "E. Kyndt",
+          "Dean Lusher",
+          "C. McLennan",
+          "Tim Miller",
+          "A. Neal",
+          "J. Paterson",
+          "F. Vetere",
+          "T. Walsh"
+        ],
+        "citationsByYear": {
+          "2025": 7,
+          "2026": 27
+        },
+        "total": 34,
+        "c2026": 27,
+        "value": 27
+      },
+      "distractors": [
+        {
+          "id": "d756160b0c70faff4f58d5313a8280d87f7b0076",
+          "title": "From Conversation to Orchestration: HCI Challenges and Opportunities in Interactive Multi-Agentic Systems",
+          "url": "https://doi.org/10.1145/3765766.3765795",
+          "venue": "HAI '25",
+          "year": 2025,
+          "coauthors": [
+            "Sarah Schömbs",
+            "Yan Zhang",
+            "Jorge Gonçalves",
+            "W. Johal"
+          ],
+          "citationsByYear": {
+            "2025": 3,
+            "2026": 15
+          },
+          "total": 19,
+          "c2026": 15,
+          "value": 15
+        },
+        {
+          "id": "e07d8f14d954a7664b0150675b90a0b9578def79",
+          "title": "Can you pass that tool?: Implications of Indirect Speech in Physical Human-Robot Collaboration",
+          "url": "https://doi.org/10.1145/3706598.3713780",
+          "venue": "CHI '25",
+          "year": 2025,
+          "coauthors": [
+            "Yan Zhang",
+            "T. Ratnayake",
+            "Cherie Sew",
+            "J. Knibbe",
+            "Jorge Gonçalves",
+            "W. Johal"
+          ],
+          "citationsByYear": {
+            "2025": 4,
+            "2026": 13
+          },
+          "total": 19,
+          "c2026": 13,
+          "value": 13
+        }
+      ]
+    },
+    {
+      "kind": "evergreen",
+      "question": "Which 2021–2025 paper has been cited every year since it came out, with the most citations overall?",
+      "valueLabel": "citations in total",
+      "answer": {
+        "id": "aa4d90193594ad867fca0206161539c14bfbdd01",
+        "title": "10 Years of Human-NAO Interaction Research: A Scoping Review",
+        "url": "https://doi.org/10.3389/frobt.2021.744526",
+        "venue": "Frontiers in Robotics & AI",
+        "year": 2021,
+        "coauthors": [
+          "Aida Amirova",
+          "Nazerke Rakhymbayeva",
+          "Elmira Yadollahi",
+          "Anara Sandygulova",
+          "W. Johal"
+        ],
+        "citationsByYear": {
+          "2021": 0,
+          "2022": 9,
+          "2023": 18,
+          "2024": 23,
+          "2025": 26,
+          "2026": 25
+        },
+        "total": 101,
+        "c2026": 25,
+        "value": 101
+      },
+      "distractors": [
+        {
+          "id": "f5e48816810f737868b8e8d591f2fc85b7bc8ea3",
+          "title": "“It Is Not the Robot Who Learns, It Is Me.” Treating Severe Dysgraphia Using Child–Robot Interaction",
+          "url": "https://doi.org/10.3389/fpsyt.2021.596055",
+          "venue": "Frontiers in Psychiatry",
+          "year": 2021,
+          "coauthors": [
+            "T. Gargot",
+            "Thibault Asselborn",
+            "I. Zammouri",
+            "J. Brunelle",
+            "W. Johal",
+            "P. Dillenbourg",
+            "D. Archambault",
+            "M. Chetouani",
+            "David Cohen",
+            "S. Anzalone"
+          ],
+          "citationsByYear": {
+            "2021": 8,
+            "2022": 11,
+            "2023": 5,
+            "2024": 11,
+            "2025": 16,
+            "2026": 8
+          },
+          "total": 59,
+          "c2026": 8,
+          "value": 59
+        },
+        {
+          "id": "4f95af1f0d23c58f9316dbebaf5651c1d0bf85c6",
+          "title": "Speech-based Gesture Generation for Robots and Embodied Agents: A Scoping Review",
+          "url": "https://doi.org/10.1145/3472307.3484167",
+          "venue": "HAI '21",
+          "year": 2021,
+          "coauthors": [
+            "Yu Liu",
+            "Gelareh Mohammadi",
+            "Yang Song",
+            "W. Johal"
+          ],
+          "citationsByYear": {
+            "2021": 1,
+            "2022": 5,
+            "2023": 7,
+            "2024": 7,
+            "2025": 7,
+            "2026": 2
+          },
+          "total": 29,
+          "c2026": 2,
+          "value": 29
+        }
+      ]
+    },
+    {
+      "kind": "breakout",
+      "question": "Which paper broke out in 2026, with the biggest jump on 2025?",
+      "valueLabel": "× vs 2025",
+      "answer": {
+        "id": "d756160b0c70faff4f58d5313a8280d87f7b0076",
+        "title": "From Conversation to Orchestration: HCI Challenges and Opportunities in Interactive Multi-Agentic Systems",
+        "url": "https://doi.org/10.1145/3765766.3765795",
+        "venue": "HAI '25",
+        "year": 2025,
+        "coauthors": [
+          "Sarah Schömbs",
+          "Yan Zhang",
+          "Jorge Gonçalves",
+          "W. Johal"
+        ],
+        "citationsByYear": {
+          "2025": 3,
+          "2026": 15
+        },
+        "total": 19,
+        "c2026": 15,
+        "value": 5
+      },
+      "distractors": [
+        {
+          "id": "e07d8f14d954a7664b0150675b90a0b9578def79",
+          "title": "Can you pass that tool?: Implications of Indirect Speech in Physical Human-Robot Collaboration",
+          "url": "https://doi.org/10.1145/3706598.3713780",
+          "venue": "CHI '25",
+          "year": 2025,
+          "coauthors": [
+            "Yan Zhang",
+            "T. Ratnayake",
+            "Cherie Sew",
+            "J. Knibbe",
+            "Jorge Gonçalves",
+            "W. Johal"
+          ],
+          "citationsByYear": {
+            "2025": 4,
+            "2026": 13
+          },
+          "total": 19,
+          "c2026": 13,
+          "value": 3.25
+        },
+        {
+          "id": "23a8a6789e12b9e28010a0f9d081622500256c0c",
+          "title": "Real-Time Detection of Robot Failures Using Gaze Dynamics in Collaborative Tasks",
+          "url": "https://doi.org/10.1109/HRI61500.2025.10973922",
+          "venue": "HRI '25",
+          "year": 2025,
+          "coauthors": [
+            "Ramtin Tabatabaei",
+            "V. Kostakos",
+            "W. Johal"
+          ],
+          "citationsByYear": {
+            "2025": 1,
+            "2026": 3
+          },
+          "total": 4,
+          "c2026": 3,
+          "value": 3
+        }
+      ]
+    }
+  ],
+  "citeMatch": [
+    {
+      "memberId": "bilal",
+      "ref": {
+        "title": "Situated Learning: Legitimate Peripheral Participation",
+        "year": 1991,
+        "venue": null,
+        "by": "Lave et al."
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "Design and Evaluation of AR-Based Real-Time Feedback System for Kinesthetic Robot Teaching"
+      ]
+    },
+    {
+      "memberId": "sarah",
+      "ref": {
+        "title": "Interrater reliability: the kappa statistic",
+        "year": 2012,
+        "venue": "Biochemia Medica",
+        "by": "Mchugh"
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "How communicating an AI’s relational risk influences trust perceptions in AI-assisted decision-making"
+      ]
+    },
+    {
+      "memberId": "andrew",
+      "ref": {
+        "title": "The information capacity of the human motor system in controlling the amplitude of movement.",
+        "year": 1954,
+        "venue": "Journal of Experimental Psychology",
+        "by": "Fitts"
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "Flattening Fitts'Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks"
+      ]
+    },
+    {
+      "memberId": "jian",
+      "ref": {
+        "title": "Humans integrate visual and haptic information in a statistically optimal fashion",
+        "year": 2002,
+        "venue": "Nature",
+        "by": "Ernst et al."
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "Modelling Visuo-Haptic Perception Change in Size Estimation Tasks"
+      ]
+    },
+    {
+      "memberId": "ramtin",
+      "ref": {
+        "title": "Measurement Instruments for the Anthropomorphism, Animacy, Likeability, Perceived Intelligence, and Perceived Safety of Robots",
+        "year": 2009,
+        "venue": "Int. J. Soc. Robotics",
+        "by": "Bartneck et al."
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration"
+      ]
+    },
+    {
+      "memberId": "yan",
+      "ref": {
+        "title": "Using thematic analysis in psychology",
+        "year": 2006,
+        "venue": null,
+        "by": "Braun et al."
+      },
+      "timesCited": 1,
+      "citedIn": [
+        "Grounding and Communication Effort in Human-Robot Collaboration: The Influence of Robot Response Strategies"
+      ]
+    }
+  ],
+  "archive": {
+    "byYear": [
+      {
+        "year": 2021,
+        "citations": 43
+      },
+      {
+        "year": 2022,
+        "citations": 10
+      },
+      {
+        "year": 2023,
+        "citations": 5
+      },
+      {
+        "year": 2024,
+        "citations": 60
+      },
+      {
+        "year": 2025,
+        "citations": 91
+      },
+      {
+        "year": 2026,
+        "citations": 10
+      }
+    ],
+    "medianAge": 2,
+    "mostCitedYear": 2025,
+    "yearsCited": 6,
+    "countries": [
+      {
+        "iso2": "US",
+        "name": "United States",
+        "count": 4
+      },
+      {
+        "iso2": "KR",
+        "name": "South Korea",
+        "count": 3
+      },
+      {
+        "iso2": "DE",
+        "name": "Germany",
+        "count": 2
+      },
+      {
+        "iso2": "IT",
+        "name": "Italy",
+        "count": 2
+      },
+      {
+        "iso2": "AU",
+        "name": "Australia",
+        "count": 1
+      }
+    ],
+    "sightings": [
+      {
+        "org": "Microsoft",
+        "sector": "Industry",
+        "citingTitle": "ParallelPilot: Supporting Coordination and Monitoring in Parallel AI Coding",
+        "labPaperId": "d756160b0c70faff4f58d5313a8280d87f7b0076",
+        "labPaperTitle": "From Conversation to Orchestration: HCI Challenges and Opportunities in Interactive Multi-Agentic Systems"
+      },
+      {
+        "org": "Foundation for Research and Technology Hellas",
+        "sector": "Non-profit",
+        "citingTitle": "Efficient Emotion-Aware Iconic Gesture Prediction for Robot Co-Speech",
+        "labPaperId": "9e31bcc7c5466e37c98d42027f9e48ef614c46e9",
+        "labPaperTitle": "Speech-Gesture GAN: Gesture Generation for Robots and Embodied Agents"
+      }
+    ],
+    "surprising": []
+  },
+  "twin": {
+    "mode": "mutual",
+    "widened": true,
+    "window": [
+      2024,
+      2026
+    ],
+    "groups": [
+      {
+        "senior": "M. Marchal",
+        "institution": null,
+        "country": null,
+        "theyCitedUs": 3,
+        "weCitedThem": 2,
+        "score": 2,
+        "papers": 6,
+        "links": [
+          {
+            "ours": "Illusion Spaces in VR: The Interplay Between Size and Taper Angle Perception in Grasping",
+            "theirs": "How Different Tangible and Virtual Objects Can Be While Still Feeling the Same?",
+            "weight": 1
+          },
+          {
+            "ours": "Modelling Visuo-Haptic Perception Change in Size Estimation Tasks",
+            "theirs": "How Different Tangible and Virtual Objects Can Be While Still Feeling the Same?",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "K. Dautenhahn",
+        "institution": null,
+        "country": null,
+        "theyCitedUs": 1,
+        "weCitedThem": 7,
+        "score": 1,
+        "papers": 10,
+        "links": [
+          {
+            "ours": "Can you pass that tool?: Implications of Indirect Speech in Physical Human-Robot Collaboration",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          },
+          {
+            "ours": "Effects of Shared Control on Cognitive Load and Trust in Teleoperated Trajectory Tracking",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          },
+          {
+            "ours": "Gazing at Failure: Investigating Human Gaze in Response to Robot Failure in Collaborative Tasks",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "Evaluating Trust and Safety in HRI : Practical Issues and Ethical Challenges",
+            "weight": 1
+          },
+          {
+            "ours": "Real-Time Detection of Robot Failures Using Gaze Dynamics in Collaborative Tasks",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          },
+          {
+            "ours": "Using Fitts' Law to Benchmark Assisted Human-Robot Performance",
+            "theirs": "Would You Trust a (Faulty) Robot? Effects of Error, Task Type and Personality on Human-Robot Cooperation and Trust",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "M. Tscheligi",
+        "institution": null,
+        "country": null,
+        "theyCitedUs": 1,
+        "weCitedThem": 5,
+        "score": 1,
+        "papers": 8,
+        "links": [
+          {
+            "ours": "Gazing at Failure: Investigating Human Gaze in Response to Robot Failure in Collaborative Tasks",
+            "theirs": "Head and shoulders: automatic error detection in human-robot interaction",
+            "weight": 1
+          },
+          {
+            "ours": "Gazing at Failure: Investigating Human Gaze in Response to Robot Failure in Collaborative Tasks",
+            "theirs": "Impact of Robot Actions on Social Signals and Reaction Times in HRI Error Situations",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "To Err Is Robot: How Humans Assess and Act toward an Erroneous Social Robot",
+            "weight": 1
+          },
+          {
+            "ours": "Real-Time Detection of Robot Failures Using Gaze Dynamics in Collaborative Tasks",
+            "theirs": "Head and shoulders: automatic error detection in human-robot interaction",
+            "weight": 1
+          },
+          {
+            "ours": "Real-Time Detection of Robot Failures Using Gaze Dynamics in Collaborative Tasks",
+            "theirs": "Impact of Robot Actions on Social Signals and Reaction Times in HRI Error Situations",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "B. Scassellati",
+        "institution": null,
+        "country": null,
+        "theyCitedUs": 1,
+        "weCitedThem": 4,
+        "score": 1,
+        "papers": 8,
+        "links": [
+          {
+            "ours": "Gazing at Failure: Investigating Human Gaze in Response to Robot Failure in Collaborative Tasks",
+            "theirs": "“I Don't Believe You”: Investigating the Effects of Robot Trust Violation and Repair",
+            "weight": 1
+          },
+          {
+            "ours": "Implicit Communication of Contextual Information in Human-Robot Collaboration",
+            "theirs": "Situated Human–Robot Collaboration: predicting intent from grounded natural language",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "“I Don't Believe You”: Investigating the Effects of Robot Trust Violation and Repair",
+            "weight": 1
+          },
+          {
+            "ours": "Real-Time Detection of Robot Failures Using Gaze Dynamics in Collaborative Tasks",
+            "theirs": "“I Don't Believe You”: Investigating the Effects of Robot Trust Violation and Repair",
+            "weight": 1
+          }
+        ]
+      }
+    ]
+  },
+  "shoulders": {
+    "refs": 670,
+    "medianAge": 7,
+    "byYear": [
+      {
+        "year": 1954,
+        "count": 1
+      },
+      {
+        "year": 1956,
+        "count": 2
+      },
+      {
+        "year": 1971,
+        "count": 1
+      },
+      {
+        "year": 1976,
+        "count": 1
+      },
+      {
+        "year": 1978,
+        "count": 1
+      },
+      {
+        "year": 1980,
+        "count": 2
+      },
+      {
+        "year": 1982,
+        "count": 2
+      },
+      {
+        "year": 1983,
+        "count": 2
+      },
+      {
+        "year": 1985,
+        "count": 1
+      },
+      {
+        "year": 1988,
+        "count": 5
+      },
+      {
+        "year": 1989,
+        "count": 4
+      },
+      {
+        "year": 1990,
+        "count": 1
+      },
+      {
+        "year": 1991,
+        "count": 3
+      },
+      {
+        "year": 1992,
+        "count": 5
+      },
+      {
+        "year": 1993,
+        "count": 4
+      },
+      {
+        "year": 1995,
+        "count": 3
+      },
+      {
+        "year": 1997,
+        "count": 1
+      },
+      {
+        "year": 1998,
+        "count": 1
+      },
+      {
+        "year": 1999,
+        "count": 3
+      },
+      {
+        "year": 2000,
+        "count": 7
+      },
+      {
+        "year": 2001,
+        "count": 2
+      },
+      {
+        "year": 2002,
+        "count": 4
+      },
+      {
+        "year": 2003,
+        "count": 6
+      },
+      {
+        "year": 2004,
+        "count": 11
+      },
+      {
+        "year": 2005,
+        "count": 4
+      },
+      {
+        "year": 2006,
+        "count": 7
+      },
+      {
+        "year": 2007,
+        "count": 6
+      },
+      {
+        "year": 2008,
+        "count": 7
+      },
+      {
+        "year": 2009,
+        "count": 14
+      },
+      {
+        "year": 2010,
+        "count": 14
+      },
+      {
+        "year": 2011,
+        "count": 11
+      },
+      {
+        "year": 2012,
+        "count": 22
+      },
+      {
+        "year": 2013,
+        "count": 12
+      },
+      {
+        "year": 2014,
+        "count": 16
+      },
+      {
+        "year": 2015,
+        "count": 18
+      },
+      {
+        "year": 2016,
+        "count": 24
+      },
+      {
+        "year": 2017,
+        "count": 26
+      },
+      {
+        "year": 2018,
+        "count": 39
+      },
+      {
+        "year": 2019,
+        "count": 45
+      },
+      {
+        "year": 2020,
+        "count": 40
+      },
+      {
+        "year": 2021,
+        "count": 49
+      },
+      {
+        "year": 2022,
+        "count": 39
+      },
+      {
+        "year": 2023,
+        "count": 59
+      },
+      {
+        "year": 2024,
+        "count": 78
+      },
+      {
+        "year": 2025,
+        "count": 58
+      },
+      {
+        "year": 2026,
+        "count": 7
+      }
+    ],
+    "oldest": {
+      "title": "The information capacity of the human motor system in controlling the amplitude of movement.",
+      "year": 1954,
+      "url": "https://doi.org/10.1037/H0055392"
+    },
+    "rarest": {
+      "title": "Using a robot head with a 3D face mask as a communication medium for telepresence",
+      "year": 2015,
+      "citations": 1
+    },
+    "foundationalCutoff": 2016
+  },
+  "chat": null,
+  "crossword": {
+    "size": 5,
+    "grid": [
+      "AGENT",
+      "U##U#",
+      "GHOST",
+      "#R##W",
+      "TIAGO"
+    ],
+    "entries": [
+      {
+        "num": 1,
+        "dir": "across",
+        "row": 0,
+        "col": 0,
+        "answer": "AGENT",
+        "clue": "Multi-___ systems: Yan and Sarah's workshop theme",
+        "starred": false
+      },
+      {
+        "num": 3,
+        "dir": "across",
+        "row": 2,
+        "col": 0,
+        "answer": "GHOST",
+        "clue": "Kind of arm we overlaid in AR",
+        "starred": false
+      },
+      {
+        "num": 6,
+        "dir": "across",
+        "row": 4,
+        "col": 0,
+        "answer": "TIAGO",
+        "clue": "Spent the Melbourne winter on the bench",
+        "starred": false
+      },
+      {
+        "num": 1,
+        "dir": "down",
+        "row": 0,
+        "col": 0,
+        "answer": "AUG",
+        "clue": "Two postdocs, one start date",
+        "starred": false
+      },
+      {
+        "num": 2,
+        "dir": "down",
+        "row": 0,
+        "col": 3,
+        "answer": "NUS",
+        "clue": "Wafa's June hosts, in Singapore",
+        "starred": false
+      },
+      {
+        "num": 4,
+        "dir": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "HRI",
+        "clue": "Promoted to A* in January",
+        "starred": false
+      },
+      {
+        "num": 5,
+        "dir": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "TWO",
+        "clue": "Count of new doctors",
+        "starred": false
+      }
+    ]
+  },
+  "fallbacks": [
+    "Twin lab: fewer than 4 groups qualified in 2026; widened to 2024–2026 (page says \"over the last three years\").",
+    "Twin lab: only 1 group(s) qualified; the guess is filled with 3 runner(s)-up that cite us less."
+  ]
+}

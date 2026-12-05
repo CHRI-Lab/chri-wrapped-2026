@@ -1,0 +1,31 @@
+/* Page 12 — twin lab + standing on shoulders */
+.twin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 14px; }
+.twin-cand {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left;
+  min-height: 76px; padding: 14px 16px; border-radius: var(--radius); cursor: pointer;
+  background: var(--card); border: 1.5px solid var(--rule); color: var(--text);
+  transition: border-color 150ms, transform 150ms var(--ease);
+}
+.twin-cand:hover:not(:disabled) { border-color: var(--accent-ink); transform: translateY(-1px); }
+.twin-cand:disabled { cursor: default; opacity: .78; }
+.twin-cand.is-answer { opacity: 1; border-color: var(--green-ink); box-shadow: inset 0 0 0 2px var(--green-ink); }
+.twin-cand.is-wrong { opacity: 1; border-color: var(--highlight-ink); }
+.twin-senior { font-family: var(--serif); font-size: clamp(19px, 1.4vw + 8px, 26px); line-height: 1.15; }
+.twin-inst { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.twin-feedback { font-family: var(--mono); font-size: 14px; min-height: 1.4em; margin: 0 0 6px; }
+.twin-name { margin-top: 4px; }
+.sankey-wrap { overflow-x: auto; }
+.sankey { max-width: 100%; height: auto; }
+.sankey-cap { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin: 0 0 6px; text-transform: uppercase; letter-spacing: .06em; }
+.mutual-strip ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-static { padding: 6px 12px; border: 1px solid var(--rule); border-radius: 99px; background: var(--card); font-size: 14px; max-width: 100%; overflow-wrap: anywhere; }
+.chip-static strong { font-weight: 600; }
+
+.shoulders .legend { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+.shoulders .sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+.shoulders .sw.found { background: var(--accent-2); }
+.shoulders .sw.recent { background: var(--accent); margin-left: 8px; }
+.find-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 12px; }
+.find-title { font-family: var(--serif); font-size: clamp(18px, 1.2vw + 8px, 24px); line-height: 1.2; margin: 10px 0 6px; overflow-wrap: anywhere; }
+.find .mono { font-size: 13px; margin: 0; }
+.shoulders .chart.years { max-width: 100%; height: auto; }

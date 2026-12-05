@@ -1,0 +1,1296 @@
+{
+ "1": [
+  {
+   "paperId": "L26a",
+   "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26a"
+   },
+   "abstract": "Robot failure shapes trust. In an online study with 120 participants watching a TIAGo robot, consistent failure and failure awareness changed trust and collaboration.",
+   "authors": [
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26b",
+   "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 ACM/IEEE International Conference on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26b"
+   },
+   "abstract": "Kinesthetic teaching of a redundant Franka Emika Panda arm. A lab study (N = 24) compared redundancy levels for kinesthetic demonstration and trust in the learned skill.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26c",
+   "title": "Augmented Reality Feedback for Kinesthetic Robot Teaching",
+   "year": 2026,
+   "venue": "Designing Interactive Systems Conference",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26c"
+   },
+   "abstract": "Augmented reality feedback during kinesthetic teaching of a Franka arm. 18 participants taught demonstration trajectories with haptic and visual feedback.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26d",
+   "title": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+   "year": 2026,
+   "venue": "Australasian Conference on Robotics and Automation",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26d"
+   },
+   "abstract": "Haptic assistance indexed by Fitts difficulty flattens reaching time on a Franka arm. Study 1 (N = 12) and Study 2 (N = 16) used kinesthetic guidance; 28 participants in total.",
+   "authors": [
+    {
+     "authorId": "7",
+     "name": "Nguyen Le"
+    },
+    {
+     "authorId": "8",
+     "name": "Andrew Razjigaev"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26e",
+   "title": "Grounding and Communication Effort in Human-Robot Collaboration",
+   "year": 2026,
+   "venue": "ACM Transactions on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26e"
+   },
+   "abstract": "Grounding effort predicts trust in collaboration. We report a study with 250 people recruited online, and haptic cues for grounding.",
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26f",
+   "title": "Communicating an AI's Relational Risk",
+   "year": 2026,
+   "venue": "International Journal of Human-Computer Studies",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26f"
+   },
+   "abstract": "Relational risk and trust in conversational agents. Interviews with twenty-four participants explored grounding of trust.",
+   "authors": [
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "x3",
+     "name": "Ben New"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O14",
+   "title": "An Early Child-Robot Learning Study",
+   "year": 2014,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O14"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2014-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O15",
+   "title": "The Long-Runner Paper",
+   "year": 2015,
+   "venue": "International Journal of Social Robotics",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O15"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2015-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O16",
+   "title": "A Steady Paper",
+   "year": 2016,
+   "venue": "RO-MAN",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O16"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2016-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O18",
+   "title": "Handwriting Robots",
+   "year": 2018,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O18"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x4",
+     "name": "Cleo Returner"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2018-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2019",
+   "title": "Kostakos Collab 2019",
+   "year": 2019,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2019"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2019-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2021",
+   "title": "Kostakos Collab 2021",
+   "year": 2021,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2021"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2021-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2022",
+   "title": "Kostakos Collab 2022",
+   "year": 2022,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2022"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2022-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2023",
+   "title": "Kostakos Collab 2023",
+   "year": 2023,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2023"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2023-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2024",
+   "title": "Kostakos Collab 2024",
+   "year": 2024,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2024"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "K2025",
+   "title": "Kostakos Collab 2025",
+   "year": 2025,
+   "venue": "CHI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/K2025"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2025-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O22",
+   "title": "The Breakout Paper",
+   "year": 2022,
+   "venue": "CSCW",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O22"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2022-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O23",
+   "title": "A Rising Paper",
+   "year": 2023,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O23"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x4",
+     "name": "Cleo Returner"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2023-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O24",
+   "title": "Earlier Pairs",
+   "year": 2024,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O24"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O25",
+   "title": "Grounding Precursor",
+   "year": 2025,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O25"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2025-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "paperId": "L26a",
+   "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26a"
+   },
+   "abstract": "Robot failure shapes trust. In an online study with 120 participants watching a TIAGo robot, consistent failure and failure awareness changed trust and collaboration.",
+   "authors": [
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "x1",
+     "name": "Vassilis Kostakos"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26h",
+   "title": "Responding to Inter-Robot Requests",
+   "year": 2026,
+   "venue": "arXiv.org",
+   "publicationVenue": null,
+   "externalIds": {
+    "ArXiv": "2601.00001"
+   },
+   "abstract": "Inter-robot requests influence trust and team dynamics in multi-robot collaboration.",
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O24",
+   "title": "Earlier Pairs",
+   "year": 2024,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O24"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "3": [
+  {
+   "paperId": "L26b",
+   "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 ACM/IEEE International Conference on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26b"
+   },
+   "abstract": "Kinesthetic teaching of a redundant Franka Emika Panda arm. A lab study (N = 24) compared redundancy levels for kinesthetic demonstration and trust in the learned skill.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26c",
+   "title": "Augmented Reality Feedback for Kinesthetic Robot Teaching",
+   "year": 2026,
+   "venue": "Designing Interactive Systems Conference",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26c"
+   },
+   "abstract": "Augmented reality feedback during kinesthetic teaching of a Franka arm. 18 participants taught demonstration trajectories with haptic and visual feedback.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O23",
+   "title": "A Rising Paper",
+   "year": 2023,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O23"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "x4",
+     "name": "Cleo Returner"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2023-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O24",
+   "title": "Earlier Pairs",
+   "year": 2024,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O24"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "4": [
+  {
+   "paperId": "L26b",
+   "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+   "year": 2026,
+   "venue": "Proceedings of the 2026 ACM/IEEE International Conference on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26b"
+   },
+   "abstract": "Kinesthetic teaching of a redundant Franka Emika Panda arm. A lab study (N = 24) compared redundancy levels for kinesthetic demonstration and trust in the learned skill.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26c",
+   "title": "Augmented Reality Feedback for Kinesthetic Robot Teaching",
+   "year": 2026,
+   "venue": "Designing Interactive Systems Conference",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26c"
+   },
+   "abstract": "Augmented reality feedback during kinesthetic teaching of a Franka arm. 18 participants taught demonstration trajectories with haptic and visual feedback.",
+   "authors": [
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O24",
+   "title": "Earlier Pairs",
+   "year": 2024,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O24"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "5": [
+  {
+   "paperId": "L26e",
+   "title": "Grounding and Communication Effort in Human-Robot Collaboration",
+   "year": 2026,
+   "venue": "ACM Transactions on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26e"
+   },
+   "abstract": "Grounding effort predicts trust in collaboration. We report a study with 250 people recruited online, and haptic cues for grounding.",
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26h",
+   "title": "Responding to Inter-Robot Requests",
+   "year": 2026,
+   "venue": "arXiv.org",
+   "publicationVenue": null,
+   "externalIds": {
+    "ArXiv": "2601.00001"
+   },
+   "abstract": "Inter-robot requests influence trust and team dynamics in multi-robot collaboration.",
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O25",
+   "title": "Grounding Precursor",
+   "year": 2025,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O25"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2025-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "6": [
+  {
+   "paperId": "L26e",
+   "title": "Grounding and Communication Effort in Human-Robot Collaboration",
+   "year": 2026,
+   "venue": "ACM Transactions on Human-Robot Interaction",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26e"
+   },
+   "abstract": "Grounding effort predicts trust in collaboration. We report a study with 250 people recruited online, and haptic cues for grounding.",
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26f",
+   "title": "Communicating an AI's Relational Risk",
+   "year": 2026,
+   "venue": "International Journal of Human-Computer Studies",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26f"
+   },
+   "abstract": "Relational risk and trust in conversational agents. Interviews with twenty-four participants explored grounding of trust.",
+   "authors": [
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "x3",
+     "name": "Ben New"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O24",
+   "title": "Earlier Pairs",
+   "year": 2024,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O24"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    },
+    {
+     "authorId": "2",
+     "name": "Ramtin Tabatabaei"
+    },
+    {
+     "authorId": "3",
+     "name": "Muhammad Bilal"
+    },
+    {
+     "authorId": "4",
+     "name": "Tharaka Ratnayake"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2024-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "O25",
+   "title": "Grounding Precursor",
+   "year": 2025,
+   "venue": "HRI",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/O25"
+   },
+   "abstract": null,
+   "authors": [
+    {
+     "authorId": "5",
+     "name": "Yan Zhang"
+    },
+    {
+     "authorId": "6",
+     "name": "Sarah Schömbs"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2025-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "7": [
+  {
+   "paperId": "L26d",
+   "title": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+   "year": 2026,
+   "venue": "Australasian Conference on Robotics and Automation",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26d"
+   },
+   "abstract": "Haptic assistance indexed by Fitts difficulty flattens reaching time on a Franka arm. Study 1 (N = 12) and Study 2 (N = 16) used kinesthetic guidance; 28 participants in total.",
+   "authors": [
+    {
+     "authorId": "7",
+     "name": "Nguyen Le"
+    },
+    {
+     "authorId": "8",
+     "name": "Andrew Razjigaev"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "8": [
+  {
+   "paperId": "L26d",
+   "title": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+   "year": 2026,
+   "venue": "Australasian Conference on Robotics and Automation",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26d"
+   },
+   "abstract": "Haptic assistance indexed by Fitts difficulty flattens reaching time on a Franka arm. Study 1 (N = 12) and Study 2 (N = 16) used kinesthetic guidance; 28 participants in total.",
+   "authors": [
+    {
+     "authorId": "7",
+     "name": "Nguyen Le"
+    },
+    {
+     "authorId": "8",
+     "name": "Andrew Razjigaev"
+    },
+    {
+     "authorId": "1",
+     "name": "Wafa Johal"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  },
+  {
+   "paperId": "L26g",
+   "title": "Exertion-Aware Cobots",
+   "year": 2026,
+   "venue": "2026 35th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26g"
+   },
+   "abstract": "Fatigue and exertion during physical collaboration with a Booster humanoid and a cobot.",
+   "authors": [
+    {
+     "authorId": "9",
+     "name": "Jian Zhang"
+    },
+    {
+     "authorId": "8",
+     "name": "Andrew Razjigaev"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "x4",
+     "name": "Cleo Returner"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "9": [
+  {
+   "paperId": "L26g",
+   "title": "Exertion-Aware Cobots",
+   "year": 2026,
+   "venue": "2026 35th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)",
+   "publicationVenue": null,
+   "externalIds": {
+    "DOI": "10.9999/L26g"
+   },
+   "abstract": "Fatigue and exertion during physical collaboration with a Booster humanoid and a cobot.",
+   "authors": [
+    {
+     "authorId": "9",
+     "name": "Jian Zhang"
+    },
+    {
+     "authorId": "8",
+     "name": "Andrew Razjigaev"
+    },
+    {
+     "authorId": "x2",
+     "name": "Ada Outside"
+    },
+    {
+     "authorId": "x4",
+     "name": "Cleo Returner"
+    }
+   ],
+   "citationCount": 0,
+   "publicationDate": "2026-06-01",
+   "openAccessPdf": null,
+   "fieldsOfStudy": [
+    "Computer Science"
+   ]
+  }
+ ],
+ "10": []
+}

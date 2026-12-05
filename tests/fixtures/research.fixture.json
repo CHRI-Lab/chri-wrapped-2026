@@ -1,0 +1,1231 @@
+{
+  "generatedAt": "2026-12-05T05:05:57.177Z",
+  "reviewed": false,
+  "year": 2026,
+  "totals": {
+    "papers": 8,
+    "citations": 42,
+    "stamps": 12,
+    "participants": 488
+  },
+  "papers": [
+    {
+      "id": "L26c",
+      "title": "Augmented Reality Feedback for Kinesthetic Robot Teaching",
+      "year": 2026,
+      "venueShort": "DIS '26",
+      "url": "https://doi.org/10.9999/L26c",
+      "authors": [
+        {
+          "name": "Muhammad Bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "Tharaka Ratnayake",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "Ada Outside"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26f",
+      "title": "Communicating an AI's Relational Risk",
+      "year": 2026,
+      "venueShort": "IJHCS",
+      "url": "https://doi.org/10.9999/L26f",
+      "authors": [
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Ben New"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26g",
+      "title": "Exertion-Aware Cobots",
+      "year": 2026,
+      "venueShort": "RO-MAN '26",
+      "url": "https://doi.org/10.9999/L26g",
+      "authors": [
+        {
+          "name": "Jian Zhang",
+          "memberId": "jian"
+        },
+        {
+          "name": "Andrew Razjigaev",
+          "memberId": "andrew"
+        },
+        {
+          "name": "Ada Outside"
+        },
+        {
+          "name": "Cleo Returner"
+        }
+      ]
+    },
+    {
+      "id": "L26d",
+      "title": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+      "year": 2026,
+      "venueShort": "ACRA 2026",
+      "url": "https://doi.org/10.9999/L26d",
+      "authors": [
+        {
+          "name": "Nguyen Le",
+          "memberId": "nguyen"
+        },
+        {
+          "name": "Andrew Razjigaev",
+          "memberId": "andrew"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26e",
+      "title": "Grounding and Communication Effort in Human-Robot Collaboration",
+      "year": 2026,
+      "venueShort": "THRI",
+      "url": "https://doi.org/10.9999/L26e",
+      "authors": [
+        {
+          "name": "Yan Zhang",
+          "memberId": "yan"
+        },
+        {
+          "name": "Sarah Schömbs",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26b",
+      "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "url": "https://doi.org/10.9999/L26b",
+      "authors": [
+        {
+          "name": "Muhammad Bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "Tharaka Ratnayake",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26a",
+      "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+      "year": 2026,
+      "venueShort": "CHI '26",
+      "url": "https://doi.org/10.9999/L26a",
+      "authors": [
+        {
+          "name": "Ramtin Tabatabaei",
+          "memberId": "ramtin"
+        },
+        {
+          "name": "Vassilis Kostakos"
+        },
+        {
+          "name": "Wafa Johal",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "L26h",
+      "title": "Responding to Inter-Robot Requests",
+      "year": 2026,
+      "venueShort": null,
+      "authors": [
+        {
+          "name": "Yan Zhang",
+          "memberId": "yan"
+        },
+        {
+          "name": "Ramtin Tabatabaei",
+          "memberId": "ramtin"
+        }
+      ]
+    }
+  ],
+  "vocabulary": {
+    "peerPapers": 60,
+    "terms": [
+      {
+        "term": "collaboration",
+        "labPapers": 4,
+        "labRate": 0.5556,
+        "peerRate": 0.0164,
+        "ratio": 33.89,
+        "paperIds": [
+          "L26g",
+          "L26e",
+          "L26a",
+          "L26h"
+        ]
+      },
+      {
+        "term": "arm",
+        "labPapers": 3,
+        "labRate": 0.4444,
+        "peerRate": 0.0164,
+        "ratio": 27.11,
+        "paperIds": [
+          "L26c",
+          "L26d",
+          "L26b"
+        ]
+      },
+      {
+        "term": "franka",
+        "labPapers": 3,
+        "labRate": 0.4444,
+        "peerRate": 0.0164,
+        "ratio": 27.11,
+        "paperIds": [
+          "L26c",
+          "L26d",
+          "L26b"
+        ]
+      },
+      {
+        "term": "haptic",
+        "labPapers": 3,
+        "labRate": 0.4444,
+        "peerRate": 0.0164,
+        "ratio": 27.11,
+        "paperIds": [
+          "L26c",
+          "L26d",
+          "L26e"
+        ]
+      },
+      {
+        "term": "kinesthetic",
+        "labPapers": 3,
+        "labRate": 0.4444,
+        "peerRate": 0.0164,
+        "ratio": 27.11,
+        "paperIds": [
+          "L26c",
+          "L26d",
+          "L26b"
+        ]
+      },
+      {
+        "term": "trust",
+        "labPapers": 5,
+        "labRate": 0.6667,
+        "peerRate": 0.1311,
+        "ratio": 5.08,
+        "paperIds": [
+          "L26f",
+          "L26e",
+          "L26b",
+          "L26a",
+          "L26h"
+        ]
+      },
+      {
+        "term": "robot",
+        "labPapers": 5,
+        "labRate": 0.6667,
+        "peerRate": 1,
+        "ratio": 0.67,
+        "paperIds": [
+          "L26c",
+          "L26e",
+          "L26b",
+          "L26a",
+          "L26h"
+        ]
+      }
+    ]
+  },
+  "venues": [
+    {
+      "short": "ACRA 2026",
+      "full": "Australasian Conference on Robotics and Automation",
+      "year": 2026,
+      "paperIds": [
+        "L26d"
+      ]
+    },
+    {
+      "short": "CHI '26",
+      "full": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "year": 2026,
+      "paperIds": [
+        "L26a"
+      ]
+    },
+    {
+      "short": "DIS '26",
+      "full": "Designing Interactive Systems Conference",
+      "year": 2026,
+      "paperIds": [
+        "L26c"
+      ]
+    },
+    {
+      "short": "HRI '26",
+      "full": "Proceedings of the 2026 ACM/IEEE International Conference on Human-Robot Interaction",
+      "year": 2026,
+      "paperIds": [
+        "L26b"
+      ]
+    },
+    {
+      "short": "IJHCS",
+      "full": "International Journal of Human-Computer Studies",
+      "year": 2026,
+      "paperIds": [
+        "L26f"
+      ]
+    },
+    {
+      "short": "RO-MAN '26",
+      "full": "2026 35th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)",
+      "year": 2026,
+      "paperIds": [
+        "L26g"
+      ]
+    },
+    {
+      "short": "THRI",
+      "full": "ACM Transactions on Human-Robot Interaction",
+      "year": 2026,
+      "paperIds": [
+        "L26e"
+      ]
+    }
+  ],
+  "network": {
+    "window": [
+      2026,
+      2026
+    ],
+    "widened": false,
+    "nodes": [
+      {
+        "id": "wafa",
+        "name": "Wafa Johal",
+        "papers": 6,
+        "x": -0.084,
+        "y": 0.094,
+        "ring": false
+      },
+      {
+        "id": "ramtin",
+        "name": "Ramtin Tabatabaei",
+        "papers": 2,
+        "x": -0.324,
+        "y": -0.221,
+        "ring": false
+      },
+      {
+        "id": "bilal",
+        "name": "Muhammad Bilal",
+        "papers": 2,
+        "x": -0.53,
+        "y": 0.193,
+        "ring": false
+      },
+      {
+        "id": "tharaka",
+        "name": "Tharaka Ratnayake",
+        "papers": 2,
+        "x": -0.333,
+        "y": 0.465,
+        "ring": false
+      },
+      {
+        "id": "yan",
+        "name": "Yan Zhang",
+        "papers": 2,
+        "x": 0.084,
+        "y": -0.264,
+        "ring": false
+      },
+      {
+        "id": "sarah",
+        "name": "Sarah Schömbs",
+        "papers": 2,
+        "x": -0.172,
+        "y": -0.399,
+        "ring": false
+      },
+      {
+        "id": "nguyen",
+        "name": "Nguyen Le",
+        "papers": 1,
+        "x": 0.246,
+        "y": 0.364,
+        "ring": false
+      },
+      {
+        "id": "andrew",
+        "name": "Andrew Razjigaev",
+        "papers": 2,
+        "x": 0.378,
+        "y": 0.031,
+        "ring": false
+      },
+      {
+        "id": "jian",
+        "name": "Jian Zhang",
+        "papers": 1,
+        "x": 0.735,
+        "y": -0.262,
+        "ring": false
+      },
+      {
+        "id": "melanie",
+        "name": "Melanie Baumgartner",
+        "papers": 0,
+        "x": 0,
+        "y": -1,
+        "ring": true
+      }
+    ],
+    "edges": [
+      {
+        "a": "bilal",
+        "b": "tharaka",
+        "papers": [
+          "L26c",
+          "L26b"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "bilal",
+        "b": "wafa",
+        "papers": [
+          "L26c",
+          "L26b"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "sarah",
+        "b": "wafa",
+        "papers": [
+          "L26f",
+          "L26e"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "tharaka",
+        "b": "wafa",
+        "papers": [
+          "L26c",
+          "L26b"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "andrew",
+        "b": "jian",
+        "papers": [
+          "L26g"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "andrew",
+        "b": "nguyen",
+        "papers": [
+          "L26d"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "andrew",
+        "b": "wafa",
+        "papers": [
+          "L26d"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "nguyen",
+        "b": "wafa",
+        "papers": [
+          "L26d"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "ramtin",
+        "b": "wafa",
+        "papers": [
+          "L26a"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "ramtin",
+        "b": "yan",
+        "papers": [
+          "L26h"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "sarah",
+        "b": "yan",
+        "papers": [
+          "L26e"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "wafa",
+        "b": "yan",
+        "papers": [
+          "L26e"
+        ],
+        "firstTime": false
+      }
+    ],
+    "mostConnected": "wafa",
+    "firstTimePairs": 5,
+    "highlight": "Andrew and Nguyen: a first-time pair, straight to a Best Paper."
+  },
+  "collaborators": [
+    {
+      "id": "x2",
+      "name": "Ada Outside",
+      "years": [
+        2014,
+        2015,
+        2022,
+        2026
+      ],
+      "badge": "reunion",
+      "gap": 3,
+      "papers2026": [
+        "L26c",
+        "L26g"
+      ]
+    },
+    {
+      "id": "x4",
+      "name": "Cleo Returner",
+      "years": [
+        2018,
+        2023,
+        2026
+      ],
+      "badge": "comeback",
+      "gap": 2,
+      "papers2026": [
+        "L26g"
+      ]
+    },
+    {
+      "id": "x1",
+      "name": "Vassilis Kostakos",
+      "years": [
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 6,
+      "papers2026": [
+        "L26a"
+      ]
+    },
+    {
+      "id": "x3",
+      "name": "Ben New",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "L26f"
+      ]
+    }
+  ],
+  "participants": {
+    "studies": [
+      {
+        "paperId": "L26e",
+        "short": "Grounding and Communication Effort in…",
+        "n": 250,
+        "source": "abstract",
+        "snippet": "…n collaboration. We report a study with 250 people recruited online, and haptic cues for g…",
+        "setting": "online",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26a",
+        "short": "Oops, I Did It Again…",
+        "n": 120,
+        "source": "abstract",
+        "snippet": "…e shapes trust. In an online study with 120 participants watching a TIAGo robot, consistent fail…",
+        "setting": "online",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26h",
+        "short": "Responding to Inter-Robot Requests",
+        "n": 36,
+        "source": "fulltext",
+        "snippet": "Method We recruited 36 participants from the university.",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26f",
+        "short": "Communicating an AI's Relational Risk",
+        "n": 24,
+        "source": "abstract",
+        "snippet": "…conversational agents. Interviews with twenty-four participants explored grounding of trust.",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26b",
+        "short": "Investigating the Impact of Robot…",
+        "n": 24,
+        "source": "abstract",
+        "snippet": "…nt Franka Emika Panda arm. A lab study (N = 24) compared redundancy levels for kinesth…",
+        "setting": "lab",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26c",
+        "short": "Augmented Reality Feedback for Kinesthetic…",
+        "n": 18,
+        "source": "abstract",
+        "snippet": "…g kinesthetic teaching of a Franka arm. 18 participants taught demonstration trajectories with…",
+        "mode": "auto"
+      },
+      {
+        "paperId": "L26d",
+        "short": "Flattening Fitts' Law",
+        "n": 16,
+        "source": "abstract",
+        "snippet": "…anka arm. Study 1 (N = 12) and Study 2 (N = 16) used kinesthetic guidance; 28 particip…",
+        "mode": "auto"
+      }
+    ],
+    "total": 488,
+    "gameEnabled": true
+  },
+  "robots": [
+    {
+      "name": "Franka",
+      "paperIds": [
+        "L26c",
+        "L26d",
+        "L26b"
+      ]
+    },
+    {
+      "name": "Booster",
+      "paperIds": [
+        "L26g"
+      ]
+    },
+    {
+      "name": "Tiago",
+      "paperIds": [
+        "L26a"
+      ]
+    },
+    {
+      "name": "Furhat",
+      "paperIds": []
+    }
+  ],
+  "hall": [
+    {
+      "kind": "evergreen",
+      "question": "Which of these papers has been cited every single year for the longest run?",
+      "valueLabel": "years in a row",
+      "answer": {
+        "id": "O15",
+        "title": "The Long-Runner Paper",
+        "url": "https://doi.org/10.9999/O15",
+        "venue": "IJSR",
+        "year": 2015,
+        "coauthors": [
+          "Wafa Johal",
+          "Ada Outside"
+        ],
+        "citationsByYear": {
+          "2015": 0,
+          "2016": 1,
+          "2017": 1,
+          "2018": 1,
+          "2019": 1,
+          "2020": 1,
+          "2021": 1,
+          "2022": 1,
+          "2023": 1,
+          "2024": 1,
+          "2025": 1,
+          "2026": 2
+        },
+        "total": 12,
+        "c2026": 2,
+        "value": 11
+      },
+      "distractors": [
+        {
+          "id": "O16",
+          "title": "A Steady Paper",
+          "url": "https://doi.org/10.9999/O16",
+          "venue": "RO-MAN '16",
+          "year": 2016,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2016": 0,
+            "2017": 0,
+            "2018": 0,
+            "2019": 0,
+            "2020": 0,
+            "2021": 0,
+            "2022": 0,
+            "2023": 0,
+            "2024": 1,
+            "2025": 1,
+            "2026": 1
+          },
+          "total": 3,
+          "c2026": 1,
+          "value": 3
+        },
+        {
+          "id": "O14",
+          "title": "An Early Child-Robot Learning Study",
+          "url": "https://doi.org/10.9999/O14",
+          "venue": "HRI '14",
+          "year": 2014,
+          "coauthors": [
+            "Ada Outside",
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2014": 0,
+            "2015": 0,
+            "2016": 0,
+            "2017": 0,
+            "2018": 0,
+            "2019": 0,
+            "2020": 1,
+            "2021": 0,
+            "2022": 0,
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 1
+          },
+          "total": 2,
+          "c2026": 1,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "kind": "deepcut",
+      "question": "Which is our oldest paper still being cited in 2026?",
+      "valueLabel": "published",
+      "answer": {
+        "id": "O14",
+        "title": "An Early Child-Robot Learning Study",
+        "url": "https://doi.org/10.9999/O14",
+        "venue": "HRI '14",
+        "year": 2014,
+        "coauthors": [
+          "Ada Outside",
+          "Wafa Johal"
+        ],
+        "citationsByYear": {
+          "2014": 0,
+          "2015": 0,
+          "2016": 0,
+          "2017": 0,
+          "2018": 0,
+          "2019": 0,
+          "2020": 1,
+          "2021": 0,
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 0,
+          "2026": 1
+        },
+        "total": 2,
+        "c2026": 1,
+        "value": 2014
+      },
+      "distractors": [
+        {
+          "id": "O15",
+          "title": "The Long-Runner Paper",
+          "url": "https://doi.org/10.9999/O15",
+          "venue": "IJSR",
+          "year": 2015,
+          "coauthors": [
+            "Wafa Johal",
+            "Ada Outside"
+          ],
+          "citationsByYear": {
+            "2015": 0,
+            "2016": 1,
+            "2017": 1,
+            "2018": 1,
+            "2019": 1,
+            "2020": 1,
+            "2021": 1,
+            "2022": 1,
+            "2023": 1,
+            "2024": 1,
+            "2025": 1,
+            "2026": 2
+          },
+          "total": 12,
+          "c2026": 2,
+          "value": 2015
+        },
+        {
+          "id": "O16",
+          "title": "A Steady Paper",
+          "url": "https://doi.org/10.9999/O16",
+          "venue": "RO-MAN '16",
+          "year": 2016,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2016": 0,
+            "2017": 0,
+            "2018": 0,
+            "2019": 0,
+            "2020": 0,
+            "2021": 0,
+            "2022": 0,
+            "2023": 0,
+            "2024": 1,
+            "2025": 1,
+            "2026": 1
+          },
+          "total": 3,
+          "c2026": 1,
+          "value": 2016
+        }
+      ]
+    },
+    {
+      "kind": "breakout",
+      "question": "Which paper broke out in 2026, with the biggest jump on 2025?",
+      "valueLabel": "× vs 2025",
+      "answer": {
+        "id": "O22",
+        "title": "The Breakout Paper",
+        "url": "https://doi.org/10.9999/O22",
+        "venue": "CSCW '22",
+        "year": 2022,
+        "coauthors": [
+          "Wafa Johal",
+          "Ada Outside"
+        ],
+        "citationsByYear": {
+          "2022": 0,
+          "2023": 0,
+          "2024": 0,
+          "2025": 2,
+          "2026": 12
+        },
+        "total": 14,
+        "c2026": 12,
+        "value": 6
+      },
+      "distractors": [
+        {
+          "id": "O23",
+          "title": "A Rising Paper",
+          "url": "https://doi.org/10.9999/O23",
+          "venue": "HRI '23",
+          "year": 2023,
+          "coauthors": [
+            "Wafa Johal",
+            "Cleo Returner",
+            "Muhammad Bilal"
+          ],
+          "citationsByYear": {
+            "2023": 0,
+            "2024": 0,
+            "2025": 5,
+            "2026": 11
+          },
+          "total": 16,
+          "c2026": 11,
+          "value": 2.2
+        },
+        {
+          "id": "O18",
+          "title": "Handwriting Robots",
+          "url": "https://doi.org/10.9999/O18",
+          "venue": "HRI '18",
+          "year": 2018,
+          "coauthors": [
+            "Wafa Johal",
+            "Cleo Returner"
+          ],
+          "citationsByYear": {
+            "2018": 0,
+            "2019": 0,
+            "2020": 0,
+            "2021": 0,
+            "2022": 0,
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 1
+          },
+          "total": 1,
+          "c2026": 1,
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "archive": {
+    "byYear": [
+      {
+        "year": 2014,
+        "citations": 1
+      },
+      {
+        "year": 2015,
+        "citations": 2
+      },
+      {
+        "year": 2016,
+        "citations": 1
+      },
+      {
+        "year": 2017,
+        "citations": 0
+      },
+      {
+        "year": 2018,
+        "citations": 1
+      },
+      {
+        "year": 2019,
+        "citations": 0
+      },
+      {
+        "year": 2020,
+        "citations": 0
+      },
+      {
+        "year": 2021,
+        "citations": 0
+      },
+      {
+        "year": 2022,
+        "citations": 12
+      },
+      {
+        "year": 2023,
+        "citations": 11
+      },
+      {
+        "year": 2024,
+        "citations": 0
+      },
+      {
+        "year": 2025,
+        "citations": 0
+      },
+      {
+        "year": 2026,
+        "citations": 14
+      }
+    ],
+    "medianAge": 3,
+    "mostCitedYear": 2026,
+    "yearsCited": 7,
+    "countries": [
+      {
+        "iso2": "CH",
+        "name": "Switzerland",
+        "count": 4
+      },
+      {
+        "iso2": "SE",
+        "name": "Sweden",
+        "count": 3
+      },
+      {
+        "iso2": "AU",
+        "name": "Australia",
+        "count": 2
+      },
+      {
+        "iso2": "JP",
+        "name": "Japan",
+        "count": 2
+      },
+      {
+        "iso2": "DE",
+        "name": "Germany",
+        "count": 1
+      },
+      {
+        "iso2": "GB",
+        "name": "United Kingdom",
+        "count": 1
+      },
+      {
+        "iso2": "US",
+        "name": "United States",
+        "count": 1
+      }
+    ],
+    "sightings": [
+      {
+        "org": "Royal Melbourne Hospital",
+        "sector": "Health",
+        "citingTitle": "Robots on the ward",
+        "country": "Australia",
+        "labPaperId": "L26a",
+        "labPaperTitle": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration"
+      },
+      {
+        "org": "Toyota Research Institute",
+        "sector": "Industry",
+        "citingTitle": "Second cites us B",
+        "labPaperId": "L26e",
+        "labPaperTitle": "Grounding and Communication Effort in Human-Robot Collaboration"
+      },
+      {
+        "org": "Toyota Research Institute",
+        "sector": "Industry",
+        "citingTitle": "Second cites us A",
+        "labPaperId": "L26b",
+        "labPaperTitle": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration"
+      },
+      {
+        "org": "Toyota Research Institute",
+        "sector": "Industry",
+        "citingTitle": "Industrial cobot programming in practice",
+        "labPaperId": "L26b",
+        "labPaperTitle": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration"
+      }
+    ],
+    "surprising": []
+  },
+  "twin": {
+    "mode": "mutual",
+    "widened": false,
+    "window": [
+      2026,
+      2026
+    ],
+    "groups": [
+      {
+        "senior": "Prof Twin",
+        "institution": "KTH Royal Institute of Technology, Stockholm, Sweden",
+        "country": "Sweden",
+        "theyCitedUs": 3,
+        "weCitedThem": 3,
+        "score": 3,
+        "papers": 9,
+        "links": [
+          {
+            "ours": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+            "theirs": "Twin paper one",
+            "weight": 1
+          },
+          {
+            "ours": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+            "theirs": "Twin paper two",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "Twin paper one",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "Prof Fourth",
+        "institution": "ETH Zürich",
+        "country": "Switzerland",
+        "theyCitedUs": 4,
+        "weCitedThem": 2,
+        "score": 2,
+        "papers": 9,
+        "links": [
+          {
+            "ours": "Grounding and Communication Effort in Human-Robot Collaboration",
+            "theirs": "Fourth paper one",
+            "weight": 1
+          },
+          {
+            "ours": "Grounding and Communication Effort in Human-Robot Collaboration",
+            "theirs": "Fourth paper two",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "Prof Second",
+        "institution": "Toyota Research Institute",
+        "country": null,
+        "theyCitedUs": 2,
+        "weCitedThem": 3,
+        "score": 2,
+        "papers": 8,
+        "links": [
+          {
+            "ours": "Grounding and Communication Effort in Human-Robot Collaboration",
+            "theirs": "Second paper three",
+            "weight": 1
+          },
+          {
+            "ours": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+            "theirs": "Second paper two",
+            "weight": 1
+          },
+          {
+            "ours": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+            "theirs": "Second paper one",
+            "weight": 1
+          }
+        ]
+      },
+      {
+        "senior": "Prof Third",
+        "institution": "University of Tokyo, Japan",
+        "country": "Japan",
+        "theyCitedUs": 2,
+        "weCitedThem": 2,
+        "score": 2,
+        "papers": 7,
+        "links": [
+          {
+            "ours": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+            "theirs": "Third paper two",
+            "weight": 1
+          },
+          {
+            "ours": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+            "theirs": "Third paper one",
+            "weight": 1
+          }
+        ]
+      }
+    ]
+  },
+  "shoulders": {
+    "refs": 12,
+    "medianAge": 5.5,
+    "byYear": [
+      {
+        "year": 1954,
+        "count": 1
+      },
+      {
+        "year": 2003,
+        "count": 1
+      },
+      {
+        "year": 2010,
+        "count": 1
+      },
+      {
+        "year": 2018,
+        "count": 1
+      },
+      {
+        "year": 2019,
+        "count": 1
+      },
+      {
+        "year": 2020,
+        "count": 1
+      },
+      {
+        "year": 2021,
+        "count": 1
+      },
+      {
+        "year": 2022,
+        "count": 1
+      },
+      {
+        "year": 2023,
+        "count": 1
+      },
+      {
+        "year": 2024,
+        "count": 2
+      },
+      {
+        "year": 2025,
+        "count": 1
+      }
+    ],
+    "oldest": {
+      "title": "The information capacity of the human motor system",
+      "year": 1954
+    },
+    "rarest": {
+      "title": "An obscure workshop note",
+      "year": 2003,
+      "citations": 1
+    },
+    "foundationalCutoff": 2016
+  },
+  "chat": null,
+  "crossword": null,
+  "fallbacks": [
+    "Vocabulary: peer baseline has 60 abstracts (target ≥ 1,500), window 2025–2026."
+  ],
+  "sample": true
+}

@@ -1,0 +1,1600 @@
+{
+  "generatedAt": "2026-12-05T03:08:50.290Z",
+  "reviewed": false,
+  "sample": true,
+  "year": 2026,
+  "totals": {
+    "papers": 8,
+    "citations": 1234,
+    "stamps": 12,
+    "participants": 412
+  },
+  "papers": [
+    {
+      "id": "p1",
+      "title": "[Sample] Robot failure consistency and awareness",
+      "year": 2026,
+      "venueShort": "CHI '26",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "ramtin",
+          "memberId": "ramtin"
+        },
+        {
+          "name": "Vassilis Kostakos"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "[Sample] Robot redundancy in learning from demonstration",
+      "year": 2026,
+      "venueShort": "HRI '26",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "tharaka",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "[Sample] AR feedback for kinesthetic teaching",
+      "year": 2026,
+      "venueShort": "DIS '26",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "bilal",
+          "memberId": "bilal"
+        },
+        {
+          "name": "tharaka",
+          "memberId": "tharaka"
+        },
+        {
+          "name": "Ada Outside"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "[Sample] Difficulty-indexed haptic assistance",
+      "year": 2026,
+      "venueShort": "ACRA 2026",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "nguyen",
+          "memberId": "nguyen"
+        },
+        {
+          "name": "andrew",
+          "memberId": "andrew"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "[Sample] Grounding and communication effort",
+      "year": 2026,
+      "venueShort": "THRI",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "yan",
+          "memberId": "yan"
+        },
+        {
+          "name": "sarah",
+          "memberId": "sarah"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "title": "[Sample] Relational risk and trust in AI",
+      "year": 2026,
+      "venueShort": "IJHCS",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "sarah",
+          "memberId": "sarah"
+        },
+        {
+          "name": "Ben Faraway"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "title": "[Sample] Inter-robot requests and trust",
+      "year": 2026,
+      "venueShort": "HRI 2027",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "yan",
+          "memberId": "yan"
+        },
+        {
+          "name": "ramtin",
+          "memberId": "ramtin"
+        },
+        {
+          "name": "wafa",
+          "memberId": "wafa"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "title": "[Sample] Exertion-aware cobots",
+      "year": 2026,
+      "venueShort": "RO-MAN 2026",
+      "url": "https://doi.org/10.0000/sample",
+      "authors": [
+        {
+          "name": "jian",
+          "memberId": "jian"
+        },
+        {
+          "name": "andrew",
+          "memberId": "andrew"
+        },
+        {
+          "name": "Ada Outside"
+        }
+      ]
+    }
+  ],
+  "vocabulary": {
+    "peerPapers": 1800,
+    "terms": [
+      {
+        "term": "kinesthetic",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.033482142857142856,
+        "ratio": 11.2,
+        "paperIds": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "term": "trust",
+        "labPapers": 4,
+        "labRate": 0.5,
+        "peerRate": 0.078125,
+        "ratio": 6.4,
+        "paperIds": [
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "term": "failure",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.07352941176470588,
+        "ratio": 5.1,
+        "paperIds": [
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "term": "haptic",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.078125,
+        "ratio": 4.8,
+        "paperIds": [
+          "p4",
+          "p5",
+          "p6"
+        ]
+      },
+      {
+        "term": "redundancy",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.08928571428571429,
+        "ratio": 4.2,
+        "paperIds": [
+          "p5",
+          "p6",
+          "p7"
+        ]
+      },
+      {
+        "term": "grounding",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.09615384615384616,
+        "ratio": 3.9,
+        "paperIds": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "term": "demonstration",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.12096774193548386,
+        "ratio": 3.1,
+        "paperIds": [
+          "p2",
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "term": "teaming",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.12931034482758622,
+        "ratio": 2.9,
+        "paperIds": [
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "term": "manipulator",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.14423076923076922,
+        "ratio": 2.6,
+        "paperIds": [
+          "p4",
+          "p5",
+          "p6"
+        ]
+      },
+      {
+        "term": "awareness",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.15625,
+        "ratio": 2.4,
+        "paperIds": [
+          "p5",
+          "p6",
+          "p7"
+        ]
+      },
+      {
+        "term": "fitts",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.17045454545454544,
+        "ratio": 2.2,
+        "paperIds": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      {
+        "term": "effort",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.17857142857142858,
+        "ratio": 2.1,
+        "paperIds": [
+          "p2",
+          "p3",
+          "p4"
+        ]
+      },
+      {
+        "term": "cobot",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.1875,
+        "ratio": 2,
+        "paperIds": [
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      {
+        "term": "request",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.19736842105263158,
+        "ratio": 1.9,
+        "paperIds": [
+          "p4",
+          "p5",
+          "p6"
+        ]
+      },
+      {
+        "term": "assistance",
+        "labPapers": 3,
+        "labRate": 0.375,
+        "peerRate": 0.20833333333333331,
+        "ratio": 1.8,
+        "paperIds": [
+          "p5",
+          "p6",
+          "p7"
+        ]
+      }
+    ]
+  },
+  "venues": [
+    {
+      "short": "RO-MAN 2026",
+      "full": "IEEE International Conference on Robot and Human Interactive Communication",
+      "year": 2026,
+      "paperIds": [
+        "p8"
+      ]
+    },
+    {
+      "short": "HRI '26",
+      "full": "Proceedings of the 2026 ACM/IEEE International Conference on Human-Robot Interaction",
+      "year": 2026,
+      "paperIds": [
+        "p2"
+      ]
+    }
+  ],
+  "network": {
+    "window": [
+      2026,
+      2026
+    ],
+    "widened": false,
+    "firstTimePairs": 3,
+    "mostConnected": "wafa",
+    "highlight": "Andrew and Nguyen: a first-time pair, straight to a Best Paper.",
+    "nodes": [
+      {
+        "id": "wafa",
+        "name": "wafa",
+        "papers": 7,
+        "x": 0,
+        "y": 0,
+        "ring": false
+      },
+      {
+        "id": "ramtin",
+        "name": "ramtin",
+        "papers": 2,
+        "x": -0.5,
+        "y": -0.3,
+        "ring": false
+      },
+      {
+        "id": "bilal",
+        "name": "bilal",
+        "papers": 2,
+        "x": 0.45,
+        "y": -0.4,
+        "ring": false
+      },
+      {
+        "id": "tharaka",
+        "name": "tharaka",
+        "papers": 2,
+        "x": 0.65,
+        "y": 0.05,
+        "ring": false
+      },
+      {
+        "id": "nguyen",
+        "name": "nguyen",
+        "papers": 1,
+        "x": -0.3,
+        "y": 0.55,
+        "ring": false
+      },
+      {
+        "id": "andrew",
+        "name": "andrew",
+        "papers": 2,
+        "x": 0.1,
+        "y": 0.65,
+        "ring": false
+      },
+      {
+        "id": "yan",
+        "name": "yan",
+        "papers": 2,
+        "x": -0.6,
+        "y": 0.15,
+        "ring": false
+      },
+      {
+        "id": "sarah",
+        "name": "sarah",
+        "papers": 2,
+        "x": -0.35,
+        "y": -0.65,
+        "ring": false
+      },
+      {
+        "id": "jian",
+        "name": "jian",
+        "papers": 1,
+        "x": 0.5,
+        "y": 0.5,
+        "ring": false
+      },
+      {
+        "id": "melanie",
+        "name": "melanie",
+        "papers": 0,
+        "x": 0.95,
+        "y": -0.3,
+        "ring": true
+      },
+      {
+        "id": "tejas",
+        "name": "tejas",
+        "papers": 0,
+        "x": 0.7,
+        "y": 0.75,
+        "ring": true
+      },
+      {
+        "id": "hugo",
+        "name": "hugo",
+        "papers": 0,
+        "x": -0.1,
+        "y": 1,
+        "ring": true
+      },
+      {
+        "id": "cyrus",
+        "name": "cyrus",
+        "papers": 0,
+        "x": -0.85,
+        "y": 0.55,
+        "ring": true
+      },
+      {
+        "id": "grace",
+        "name": "grace",
+        "papers": 0,
+        "x": -1,
+        "y": -0.1,
+        "ring": true
+      },
+      {
+        "id": "hao",
+        "name": "hao",
+        "papers": 0,
+        "x": -0.7,
+        "y": -0.75,
+        "ring": true
+      },
+      {
+        "id": "farshad",
+        "name": "farshad",
+        "papers": 0,
+        "x": 0.2,
+        "y": -1,
+        "ring": true
+      }
+    ],
+    "edges": [
+      {
+        "a": "wafa",
+        "b": "ramtin",
+        "papers": [
+          "p1",
+          "p7"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "wafa",
+        "b": "bilal",
+        "papers": [
+          "p2",
+          "p3"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "bilal",
+        "b": "tharaka",
+        "papers": [
+          "p2",
+          "p3"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "wafa",
+        "b": "tharaka",
+        "papers": [
+          "p2",
+          "p3"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "nguyen",
+        "b": "andrew",
+        "papers": [
+          "p4"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "wafa",
+        "b": "nguyen",
+        "papers": [
+          "p4"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "wafa",
+        "b": "andrew",
+        "papers": [
+          "p4"
+        ],
+        "firstTime": true
+      },
+      {
+        "a": "yan",
+        "b": "sarah",
+        "papers": [
+          "p5"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "wafa",
+        "b": "yan",
+        "papers": [
+          "p5",
+          "p7"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "wafa",
+        "b": "sarah",
+        "papers": [
+          "p5",
+          "p6"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "yan",
+        "b": "ramtin",
+        "papers": [
+          "p7"
+        ],
+        "firstTime": false
+      },
+      {
+        "a": "jian",
+        "b": "andrew",
+        "papers": [
+          "p8"
+        ],
+        "firstTime": false
+      }
+    ]
+  },
+  "collaborators": [
+    {
+      "id": "c1",
+      "name": "Vassilis Kostakos",
+      "years": [
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "badge": "streak",
+      "streak": 5,
+      "papers2026": [
+        "p1"
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Ada Outside",
+      "years": [
+        2014,
+        2015,
+        2022,
+        2026
+      ],
+      "badge": "reunion",
+      "gap": 4,
+      "papers2026": [
+        "p3",
+        "p8"
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "Ben Faraway",
+      "years": [
+        2026
+      ],
+      "badge": "new",
+      "papers2026": [
+        "p6"
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "Cleo Returner",
+      "years": [
+        2018,
+        2023,
+        2026
+      ],
+      "badge": "comeback",
+      "gap": 2,
+      "papers2026": [
+        "p6"
+      ]
+    }
+  ],
+  "participants": {
+    "total": 412,
+    "gameEnabled": true,
+    "studies": [
+      {
+        "paperId": "p1",
+        "short": "Robot failure consistency",
+        "n": 120,
+        "source": "abstract",
+        "snippet": "…an online study with 120 participants…",
+        "setting": "online",
+        "mode": "auto"
+      },
+      {
+        "paperId": "p2",
+        "short": "Redundancy in LfD",
+        "n": 24,
+        "source": "abstract",
+        "snippet": "(N = 24)",
+        "setting": "lab",
+        "mode": "auto"
+      },
+      {
+        "paperId": "p3",
+        "short": "AR kinesthetic teaching",
+        "n": 18,
+        "source": "fulltext",
+        "snippet": "18 participants",
+        "setting": "lab",
+        "mode": "auto"
+      },
+      {
+        "paperId": "p5",
+        "short": "Grounding effort",
+        "n": 250,
+        "source": "abstract",
+        "snippet": "a study with 250 people",
+        "setting": "online",
+        "mode": "auto"
+      }
+    ]
+  },
+  "robots": [
+    {
+      "name": "Franka",
+      "paperIds": [
+        "p2",
+        "p3",
+        "p4"
+      ]
+    },
+    {
+      "name": "Tiago",
+      "paperIds": [
+        "p7"
+      ]
+    },
+    {
+      "name": "Furhat",
+      "paperIds": []
+    },
+    {
+      "name": "Booster",
+      "paperIds": []
+    }
+  ],
+  "hall": [
+    {
+      "kind": "evergreen",
+      "question": "Which paper has been cited every single year for the longest run?",
+      "valueLabel": "years in a row",
+      "answer": {
+        "id": "h00",
+        "title": "[Sample] The long-runner",
+        "url": "https://doi.org/10.0000/sample",
+        "venue": "HRI",
+        "year": 2015,
+        "coauthors": [
+          "Wafa Johal"
+        ],
+        "citationsByYear": {
+          "2015": 3,
+          "2016": 10,
+          "2017": 6,
+          "2018": 13,
+          "2019": 9,
+          "2020": 5,
+          "2021": 12,
+          "2022": 8,
+          "2023": 4,
+          "2024": 11,
+          "2025": 7,
+          "2026": 3
+        },
+        "total": 80,
+        "c2026": 14,
+        "value": 9
+      },
+      "distractors": [
+        {
+          "id": "h01",
+          "title": "[Sample] A steady paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2016,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2016": 6,
+            "2017": 13,
+            "2018": 9,
+            "2019": 5,
+            "2020": 12,
+            "2021": 8,
+            "2022": 4,
+            "2023": 11,
+            "2024": 7,
+            "2025": 3,
+            "2026": 10
+          },
+          "total": 60,
+          "c2026": 11,
+          "value": 5
+        },
+        {
+          "id": "h02",
+          "title": "[Sample] Another paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2017,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2017": 9,
+            "2018": 5,
+            "2019": 12,
+            "2020": 8,
+            "2021": 4,
+            "2022": 11,
+            "2023": 7,
+            "2024": 3,
+            "2025": 10,
+            "2026": 6
+          },
+          "total": 40,
+          "c2026": 8,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "kind": "deepcut",
+      "question": "Which is our oldest paper still cited in 2026?",
+      "valueLabel": "published",
+      "answer": {
+        "id": "h10",
+        "title": "[Sample] The long-runner",
+        "url": "https://doi.org/10.0000/sample",
+        "venue": "HRI",
+        "year": 2015,
+        "coauthors": [
+          "Wafa Johal"
+        ],
+        "citationsByYear": {
+          "2015": 3,
+          "2016": 10,
+          "2017": 6,
+          "2018": 13,
+          "2019": 9,
+          "2020": 5,
+          "2021": 12,
+          "2022": 8,
+          "2023": 4,
+          "2024": 11,
+          "2025": 7,
+          "2026": 3
+        },
+        "total": 80,
+        "c2026": 14,
+        "value": 9
+      },
+      "distractors": [
+        {
+          "id": "h11",
+          "title": "[Sample] A steady paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2016,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2016": 6,
+            "2017": 13,
+            "2018": 9,
+            "2019": 5,
+            "2020": 12,
+            "2021": 8,
+            "2022": 4,
+            "2023": 11,
+            "2024": 7,
+            "2025": 3,
+            "2026": 10
+          },
+          "total": 60,
+          "c2026": 11,
+          "value": 5
+        },
+        {
+          "id": "h12",
+          "title": "[Sample] Another paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2017,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2017": 9,
+            "2018": 5,
+            "2019": 12,
+            "2020": 8,
+            "2021": 4,
+            "2022": 11,
+            "2023": 7,
+            "2024": 3,
+            "2025": 10,
+            "2026": 6
+          },
+          "total": 40,
+          "c2026": 8,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "kind": "breakout",
+      "question": "Which paper broke out in 2026?",
+      "valueLabel": "× vs 2025",
+      "answer": {
+        "id": "h20",
+        "title": "[Sample] The long-runner",
+        "url": "https://doi.org/10.0000/sample",
+        "venue": "HRI",
+        "year": 2015,
+        "coauthors": [
+          "Wafa Johal"
+        ],
+        "citationsByYear": {
+          "2015": 3,
+          "2016": 10,
+          "2017": 6,
+          "2018": 13,
+          "2019": 9,
+          "2020": 5,
+          "2021": 12,
+          "2022": 8,
+          "2023": 4,
+          "2024": 11,
+          "2025": 7,
+          "2026": 3
+        },
+        "total": 80,
+        "c2026": 14,
+        "value": 9
+      },
+      "distractors": [
+        {
+          "id": "h21",
+          "title": "[Sample] A steady paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2016,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2016": 6,
+            "2017": 13,
+            "2018": 9,
+            "2019": 5,
+            "2020": 12,
+            "2021": 8,
+            "2022": 4,
+            "2023": 11,
+            "2024": 7,
+            "2025": 3,
+            "2026": 10
+          },
+          "total": 60,
+          "c2026": 11,
+          "value": 5
+        },
+        {
+          "id": "h22",
+          "title": "[Sample] Another paper",
+          "url": "https://doi.org/10.0000/sample",
+          "venue": "HRI",
+          "year": 2017,
+          "coauthors": [
+            "Wafa Johal"
+          ],
+          "citationsByYear": {
+            "2017": 9,
+            "2018": 5,
+            "2019": 12,
+            "2020": 8,
+            "2021": 4,
+            "2022": 11,
+            "2023": 7,
+            "2024": 3,
+            "2025": 10,
+            "2026": 6
+          },
+          "total": 40,
+          "c2026": 8,
+          "value": 3
+        }
+      ]
+    }
+  ],
+  "archive": {
+    "byYear": [
+      {
+        "year": 2014,
+        "citations": 12
+      },
+      {
+        "year": 2015,
+        "citations": 30
+      },
+      {
+        "year": 2016,
+        "citations": 44
+      },
+      {
+        "year": 2017,
+        "citations": 28
+      },
+      {
+        "year": 2018,
+        "citations": 51
+      },
+      {
+        "year": 2019,
+        "citations": 60
+      },
+      {
+        "year": 2020,
+        "citations": 38
+      },
+      {
+        "year": 2021,
+        "citations": 70
+      },
+      {
+        "year": 2022,
+        "citations": 95
+      },
+      {
+        "year": 2023,
+        "citations": 80
+      },
+      {
+        "year": 2024,
+        "citations": 110
+      },
+      {
+        "year": 2025,
+        "citations": 64
+      },
+      {
+        "year": 2026,
+        "citations": 9
+      }
+    ],
+    "medianAge": 5,
+    "mostCitedYear": 2024,
+    "yearsCited": 13,
+    "countries": [
+      {
+        "iso2": "AU",
+        "name": "Australia",
+        "count": 40
+      },
+      {
+        "iso2": "US",
+        "name": "United States",
+        "count": 33
+      },
+      {
+        "iso2": "DE",
+        "name": "Germany",
+        "count": 21
+      },
+      {
+        "iso2": "GB",
+        "name": "United Kingdom",
+        "count": 18
+      },
+      {
+        "iso2": "FR",
+        "name": "France",
+        "count": 12
+      },
+      {
+        "iso2": "CN",
+        "name": "China",
+        "count": 25
+      },
+      {
+        "iso2": "JP",
+        "name": "Japan",
+        "count": 9
+      },
+      {
+        "iso2": "CH",
+        "name": "Switzerland",
+        "count": 8
+      },
+      {
+        "iso2": "CA",
+        "name": "Canada",
+        "count": 7
+      },
+      {
+        "iso2": "BR",
+        "name": "Brazil",
+        "count": 3
+      }
+    ],
+    "sightings": [
+      {
+        "org": "Sample Robotics Pty Ltd",
+        "sector": "Industry",
+        "citingTitle": "[Sample] A citing industry paper",
+        "city": "Sydney",
+        "country": "Australia",
+        "labPaperId": "p2",
+        "labPaperTitle": "[Sample] Robot redundancy in LfD"
+      },
+      {
+        "org": "Sample Hospital",
+        "sector": "Health",
+        "citingTitle": "[Sample] Rehab robots in the ward",
+        "city": "",
+        "country": "Germany",
+        "labPaperId": "p4",
+        "labPaperTitle": "[Sample] Haptic assistance"
+      }
+    ],
+    "surprising": []
+  },
+  "twin": {
+    "mode": "mutual",
+    "widened": false,
+    "window": [
+      2026,
+      2026
+    ],
+    "groups": [
+      {
+        "senior": "Sample Senior A",
+        "institution": "Sample University",
+        "country": "Sweden",
+        "theyCitedUs": 9,
+        "weCitedThem": 7,
+        "score": 7,
+        "papers": 11,
+        "links": [
+          {
+            "ours": "Robot failure consistency",
+            "theirs": "Their paper 1",
+            "weight": 3
+          },
+          {
+            "ours": "Inter-robot requests",
+            "theirs": "Their paper 2",
+            "weight": 2
+          },
+          {
+            "ours": "Grounding effort",
+            "theirs": "Their paper 1",
+            "weight": 2
+          }
+        ]
+      },
+      {
+        "senior": "Sample Senior B",
+        "institution": "Sample Tech",
+        "country": "Japan",
+        "theyCitedUs": 6,
+        "weCitedThem": 4,
+        "score": 4,
+        "papers": 6,
+        "links": []
+      },
+      {
+        "senior": "Sample Senior C",
+        "institution": "Sample Institute",
+        "country": "USA",
+        "theyCitedUs": 3,
+        "weCitedThem": 5,
+        "score": 3,
+        "papers": 5,
+        "links": []
+      },
+      {
+        "senior": "Sample Senior D",
+        "institution": null,
+        "country": null,
+        "theyCitedUs": 2,
+        "weCitedThem": 2,
+        "score": 2,
+        "papers": 3,
+        "links": []
+      }
+    ]
+  },
+  "shoulders": {
+    "refs": 486,
+    "medianAge": 6,
+    "foundationalCutoff": 2016,
+    "byYear": [
+      {
+        "year": 1987,
+        "count": 0
+      },
+      {
+        "year": 1988,
+        "count": 0
+      },
+      {
+        "year": 1989,
+        "count": 0
+      },
+      {
+        "year": 1990,
+        "count": 0
+      },
+      {
+        "year": 1991,
+        "count": 0
+      },
+      {
+        "year": 1992,
+        "count": 0
+      },
+      {
+        "year": 1993,
+        "count": 0
+      },
+      {
+        "year": 1994,
+        "count": 0
+      },
+      {
+        "year": 1995,
+        "count": 0
+      },
+      {
+        "year": 1996,
+        "count": 0
+      },
+      {
+        "year": 1997,
+        "count": 0
+      },
+      {
+        "year": 1998,
+        "count": 0
+      },
+      {
+        "year": 1999,
+        "count": 0
+      },
+      {
+        "year": 2000,
+        "count": 0
+      },
+      {
+        "year": 2001,
+        "count": 0
+      },
+      {
+        "year": 2002,
+        "count": 6
+      },
+      {
+        "year": 2003,
+        "count": 7
+      },
+      {
+        "year": 2004,
+        "count": 7
+      },
+      {
+        "year": 2005,
+        "count": 8
+      },
+      {
+        "year": 2006,
+        "count": 8
+      },
+      {
+        "year": 2007,
+        "count": 9
+      },
+      {
+        "year": 2008,
+        "count": 10
+      },
+      {
+        "year": 2009,
+        "count": 17
+      },
+      {
+        "year": 2010,
+        "count": 18
+      },
+      {
+        "year": 2011,
+        "count": 18
+      },
+      {
+        "year": 2012,
+        "count": 19
+      },
+      {
+        "year": 2013,
+        "count": 20
+      },
+      {
+        "year": 2014,
+        "count": 20
+      },
+      {
+        "year": 2015,
+        "count": 21
+      },
+      {
+        "year": 2016,
+        "count": 28
+      },
+      {
+        "year": 2017,
+        "count": 29
+      },
+      {
+        "year": 2018,
+        "count": 30
+      },
+      {
+        "year": 2019,
+        "count": 30
+      },
+      {
+        "year": 2020,
+        "count": 31
+      },
+      {
+        "year": 2021,
+        "count": 31
+      },
+      {
+        "year": 2022,
+        "count": 32
+      },
+      {
+        "year": 2023,
+        "count": 40
+      },
+      {
+        "year": 2024,
+        "count": 40
+      },
+      {
+        "year": 2025,
+        "count": 41
+      },
+      {
+        "year": 2026,
+        "count": 41
+      }
+    ],
+    "oldest": {
+      "title": "[Sample] A foundational paper",
+      "year": 1954
+    },
+    "rarest": {
+      "title": "[Sample] A rare find",
+      "year": 2003,
+      "citations": 1
+    }
+  },
+  "chat": {
+    "window": [
+      "2026-01-01",
+      "2026-12-05"
+    ],
+    "nodes": [
+      "ramtin",
+      "bilal",
+      "tharaka",
+      "nguyen",
+      "andrew",
+      "yan",
+      "sarah",
+      "jian",
+      "melanie",
+      "tejas",
+      "hugo",
+      "cyrus",
+      "grace",
+      "hao",
+      "farshad"
+    ],
+    "edges": [
+      {
+        "a": "yan",
+        "b": "sarah",
+        "count": 40
+      },
+      {
+        "a": "bilal",
+        "b": "tharaka",
+        "count": 31
+      },
+      {
+        "a": "andrew",
+        "b": "nguyen",
+        "count": 22
+      },
+      {
+        "a": "melanie",
+        "b": "jian",
+        "count": 15
+      },
+      {
+        "a": "ramtin",
+        "b": "yan",
+        "count": 12
+      },
+      {
+        "a": "sarah",
+        "b": "melanie",
+        "count": 9
+      },
+      {
+        "a": "tejas",
+        "b": "cyrus",
+        "count": 6
+      },
+      {
+        "a": "hugo",
+        "b": "andrew",
+        "count": 5
+      },
+      {
+        "a": "grace",
+        "b": "hao",
+        "count": 4
+      },
+      {
+        "a": "farshad",
+        "b": "sarah",
+        "count": 8
+      }
+    ],
+    "emoji": [
+      {
+        "name": "slightly_smiling_face",
+        "char": "🙂",
+        "count": 90
+      },
+      {
+        "name": "tada",
+        "char": "🎉",
+        "count": 70
+      },
+      {
+        "name": "blush",
+        "char": "😊",
+        "count": 50
+      },
+      {
+        "name": "mechanical_arm",
+        "char": "🦾",
+        "count": 40
+      },
+      {
+        "name": "clap",
+        "char": "👏",
+        "count": 30
+      },
+      {
+        "name": "fire",
+        "char": "🔥",
+        "count": 20
+      },
+      {
+        "name": "partyparrot",
+        "char": null,
+        "count": 15
+      }
+    ],
+    "sharers": [
+      {
+        "memberId": "melanie",
+        "topic": "EEG"
+      },
+      {
+        "memberId": "yan",
+        "topic": "trust"
+      },
+      {
+        "memberId": "andrew",
+        "topic": "haptics"
+      },
+      {
+        "memberId": "sarah",
+        "topic": "workshop"
+      },
+      {
+        "memberId": "jian",
+        "topic": "fatigue"
+      }
+    ]
+  },
+  "crossword": {
+    "size": 5,
+    "grid": [
+      "AGENT",
+      "R##A#",
+      "COBOT",
+      "#C##O",
+      "STAMP"
+    ],
+    "entries": [
+      {
+        "num": 1,
+        "dir": "across",
+        "row": 0,
+        "col": 0,
+        "answer": "AGENT",
+        "clue": "Multi-___ systems: Yan and Sarah's workshop theme",
+        "starred": false
+      },
+      {
+        "num": 3,
+        "dir": "across",
+        "row": 2,
+        "col": 0,
+        "answer": "COBOT",
+        "clue": "Signature word in our 2026 papers (2× the field)",
+        "starred": true
+      },
+      {
+        "num": 6,
+        "dir": "across",
+        "row": 4,
+        "col": 0,
+        "answer": "STAMP",
+        "clue": "Every venue earns one in our passport",
+        "starred": false
+      },
+      {
+        "num": 1,
+        "dir": "down",
+        "row": 0,
+        "col": 0,
+        "answer": "ARC",
+        "clue": "Backer of a Fellowship and a Discovery",
+        "starred": false
+      },
+      {
+        "num": 2,
+        "dir": "down",
+        "row": 0,
+        "col": 3,
+        "answer": "NAO",
+        "clue": "Small humanoid behind our evergreen scoping review",
+        "starred": false
+      },
+      {
+        "num": 4,
+        "dir": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "OCT",
+        "clue": "Shark Tank month",
+        "starred": false
+      },
+      {
+        "num": 5,
+        "dir": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "TOP",
+        "clue": "Honourable mentions put us in the ___ 5%",
+        "starred": false
+      }
+    ]
+  },
+  "fallbacks": [
+    "(sample fixture)"
+  ]
+}

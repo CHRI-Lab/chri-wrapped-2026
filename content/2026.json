@@ -1,0 +1,1227 @@
+{
+  "papers": {
+    "_comment": "exclude: not lab work, left out everywhere. notCounted: lab work, but not counted as a 2026 paper (no paper total, venue stamp or participant count). workshops: earn a venue stamp, not counted as papers. include: papers from before this year that count on the citation pages even without the lab lead as an author.",
+    "exclude": {
+      "f19795fef7e19c5ee56a4ebac066f318020c41e1": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Man — different Jian Zhang",
+      "d6937b1487eed9b8166574906474103c9c132e99": "What does it mean for higher education students to belong? — different Yan Zhang",
+      "efa3737323bf4f4c32811cb2173dffd59ea8d826": "Lower Body Trajectory Estimation With Kinematic Constraint B — Jian's previous lab",
+      "83c2e36cd1ca6a9c700ea6fb397cbf79cadbf888": "Developing Neural Network-Based Gaze Control Systems for Soc — Ramtin's previous lab",
+      "edb3b8cc1f5afb92ff7f706fb2937894ed6f3a2a": "Empirical Study of Gaze Behavior in Children and Young Adult — Ramtin's previous lab",
+      "594b27c30003da0f9c6275894aef3fafe2a18ada": "Human-Like Gaze Behavior in Social Robots: A Deep Learning A — Ramtin's previous lab",
+      "4011aae4ea12a8795e2dda074330047a12f512da": "HoRD: Robust Humanoid Control via History-Conditioned Reinfo — not lab work",
+      "0479c0a17dd875dbd68e48ec8ca6f4337e385703": "More Than Routing: Joint GPS and Route Modeling for Refine T — different Yan Zhang",
+      "db358d4f96accc7ff8a84caea4f3ff09749be995": "Embedding sustainability in IT degree programs — not lab work",
+      "33b2dde82a6ed32237326d5708d03ed439a0f489": "\"It's Not the AI's Fault…\" (CHI '25) — not a lab paper"
+    },
+    "workshops": {
+      "eca7f7922524426fc45fd5ccb5ff553542aaf07d": "Multi-Agentic Systems in HRI (MAgicS-HRI): Bridging Design and Real-Wo",
+      "951de76f4ba5d3cbb694681244121de553c76e08": "Responsible Outcomes and Operational Tools for Sustainability in HRI (",
+      "3b2e41206be8c17b4423b1c97d68fef6777f25ce": "CURE2026: Communicating Uncertainty to foster Realistic Expectations v"
+    },
+    "notCounted": {
+      "e85c691022e430444161652f61e590b3930ef2dc": "If It's Safe, Don't Ask — Sarah's co-authored HRI '26 HM, not counted as a lab paper",
+      "6145a26a41c527cc67e0ea8c07ccd7ac4b84940e": "Grounding and Communication Effort — THRI, accepted, not yet published",
+      "20f835f840603b2a08958318aa88b70fd8f82423": "Grounding Mindfulness — not yet published",
+      "786db4676b45a01a20fd640fb4c89657fcdcb81d": "Where is the Interface for the AI Harness? — not yet published"
+    },
+    "include": {
+      "2472b7b0c689b91486facd5b5635cbd79dbeb3d6": "Communicating Internal and External Risks in Human-Robot Interaction",
+      "2a243bdd849e9a456ab4ba5d7efab55d299be2e8": "Designing Embodied Agents for Impactful Human-Centred Risk Communication",
+      "95ef82cd8fc85582063f97ce4369521aa8a1d4b7": "Implicit Communication of Contextual Information in Human-Robot Collaboration",
+      "9e35a3f5178e50460da858d5717565d9f3ca217f": "3rd Workshop on Explainability in Human-Robot Collaboration: Real-World Concerns"
+    }
+  },
+  "meta": {
+    "title": "CHRI Lab Wrapped",
+    "issue": "2026 Annual Issue",
+    "tagline": "Robots and Agents that Work With People",
+    "year": 2026,
+    "thanks": "Thank you to every student, postdoc, visitor, collaborator, participant and robot who made 2026. See you at the next Yochi.",
+    "founded": 2021
+  },
+  "pages": [
+    {
+      "id": "cover",
+      "type": "cover",
+      "title": "The year in numbers"
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "title": "Timeline & new faces"
+    },
+    {
+      "id": "guess-month",
+      "type": "guess-month",
+      "title": "Guess the month"
+    },
+    {
+      "id": "vocabulary",
+      "type": "vocabulary",
+      "title": "Our 2026 vocabulary",
+      "dark": true
+    },
+    {
+      "id": "wordle",
+      "type": "wordle",
+      "title": "Lab Wordle"
+    },
+    {
+      "id": "passport",
+      "type": "passport",
+      "title": "Venue passport"
+    },
+    {
+      "id": "match-paper",
+      "type": "match-paper",
+      "title": "Who cited it?"
+    },
+    {
+      "id": "network",
+      "type": "network",
+      "title": "Inside the lab network"
+    },
+    {
+      "id": "lab-floor",
+      "type": "lab-floor",
+      "title": "Robots & participants"
+    },
+    {
+      "id": "hall-of-fame",
+      "type": "hall-of-fame",
+      "title": "Citation hall of fame",
+      "dark": true
+    },
+    {
+      "id": "archive",
+      "type": "archive",
+      "title": "Where the lab was read"
+    },
+    {
+      "id": "twin-lab",
+      "type": "twin-lab",
+      "title": "Find our twin lab"
+    },
+    {
+      "id": "lab-life",
+      "type": "lab-life",
+      "title": "Robot diaries & emoji"
+    },
+    {
+      "id": "crossword",
+      "type": "crossword",
+      "title": "The Sunday Mini"
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "title": "See you in 2027",
+      "dark": true
+    }
+  ],
+  "cover": {
+    "coverLines": [
+      "14 new faces",
+      "2 new doctors",
+      "A Best Paper in Fitts' Law"
+    ],
+    "generatedCoverLine": {
+      "template": "Our twin lab revealed",
+      "fallback": "Meet our biggest fans"
+    }
+  },
+  "numbers": [
+    {
+      "label": "new arrivals",
+      "value": 14,
+      "source": "H"
+    },
+    {
+      "label": "new doctors",
+      "value": 2,
+      "source": "H"
+    },
+    {
+      "label": "awards & honours",
+      "value": 7,
+      "source": "H"
+    },
+    {
+      "label": "lab news stories",
+      "value": 37,
+      "source": "H"
+    }
+  ],
+  "timeline": [
+    {
+      "month": "Jan",
+      "items": [
+        "HRI is ranked CORE A*.",
+        "The Franka gets a new pure-Python IK library."
+      ]
+    },
+    {
+      "month": "Feb",
+      "items": [
+        "Muhammad Bilal's completion seminar (2 Feb)."
+      ]
+    },
+    {
+      "month": "Mar",
+      "items": [
+        "CHI '26 Honourable Mention (top 5%) for Ramtin, Vas and Wafa.",
+        "New students Grace Yang, Hao Zhen, Minhe Chen and Shaun Murray.",
+        "At HRI '26, Muhammad Bilal presents, and Yan Zhang finishes SV Chair duties and runs a workshop on multi-agentic systems in HRI.",
+        "Sarah co-authors an HRI '26 Honourable Mention paper.",
+        "DIS '26 paper accepted.",
+        "Booster demo.",
+        "Canghai Wang is accepted to a master's at CMU.",
+        "Farshad and Sarah demo at the Future of Digital Technology Industry event."
+      ]
+    },
+    {
+      "month": "Apr",
+      "items": [
+        "Jian presents \"Modelling Visuo-Haptic Perception Change in Size Estimation Tasks\" at CHI '26.",
+        "Melanie Baumgartner arrives from ETH Zürich.",
+        "Muhammad Bilal submits his thesis.",
+        "Tejas Umesh (Arizona State) and Hugo Durieux (École Polytechnique) join.",
+        "Jian Zhang attends a Dagstuhl seminar on exertion and fatigue."
+      ]
+    },
+    {
+      "month": "May",
+      "items": [
+        "INFO90005 lab visit.",
+        "Yan Zhang and Sarah Schömbs launch an International Journal of Social Robotics special issue."
+      ]
+    },
+    {
+      "month": "Jun",
+      "items": [
+        "Sarah's completion seminar.",
+        "Jian and Ramtin present at CHI in Melbourne.",
+        "DIS '26 Honourable Mention (top 5%) for Muhammad Bilal and Tharaka.",
+        "Wafa gives an invited talk at NUS.",
+        "Tejas starts his PhD.",
+        "Tiago is grounded by a manufacturer battery warning."
+      ]
+    },
+    {
+      "month": "Jul",
+      "items": [
+        "Dr Muhammad Bilal 🎓",
+        "Nguyen starts a PhD.",
+        "New master's students Jahzeiah Paskah Tjandra, Xu Ji, Aseel Albeshri and Fajri."
+      ]
+    },
+    {
+      "month": "Aug",
+      "items": [
+        "New postdocs Sarah Schömbs (ARC Future Fellowship) and Andrew Razjigaev (ARC Discovery Project).",
+        "Tharaka wins the FEIT Spotlight People's Choice Award.",
+        "The Furhat rehearses for Open Day."
+      ]
+    },
+    {
+      "month": "Sep",
+      "items": [
+        "Hands-on EEG workshop led by Melanie.",
+        "The Furhat appears at Innovation Week."
+      ]
+    },
+    {
+      "month": "Oct",
+      "items": [
+        "Xu Ji wins the Endeavour Exhibition Merit Award.",
+        "Andrew's team wins $5,000 at the Monash Human-Centred AI Shark Tank, and Andrew is selected for the DAAD Postdoc-NeT-AI tour.",
+        "Cyrus Yau starts his PhD.",
+        "\"Flattening Fitts' Law\" is accepted at ACRA."
+      ]
+    },
+    {
+      "month": "Nov",
+      "items": [
+        "Dr Sarah Schömbs 🎓",
+        "Yan Zhang's THRI paper is accepted, to appear.",
+        "Sarah's IJHCS paper is accepted.",
+        "Wafa at a Dagstuhl seminar on robotics and human-building interaction, then at Idiap, Switzerland."
+      ]
+    },
+    {
+      "month": "Dec",
+      "items": [
+        "ACRA Best Paper.",
+        "Yan Zhang's paper is accepted at HRI 2027."
+      ]
+    }
+  ],
+  "newFaces": [
+    {
+      "name": "Grace Yang",
+      "role": "Student",
+      "month": "Mar"
+    },
+    {
+      "name": "Hao Zhen",
+      "role": "Student",
+      "month": "Mar"
+    },
+    {
+      "name": "Minhe Chen",
+      "role": "Student",
+      "month": "Mar"
+    },
+    {
+      "name": "Shaun Murray",
+      "role": "Student",
+      "month": "Mar"
+    },
+    {
+      "name": "Melanie Baumgartner",
+      "role": "Visiting PhD",
+      "origin": "ETH Zürich",
+      "month": "Apr"
+    },
+    {
+      "name": "Tejas Umesh",
+      "role": "PhD",
+      "origin": "Arizona State",
+      "month": "Apr"
+    },
+    {
+      "name": "Hugo Durieux",
+      "role": "Exchange",
+      "origin": "École Polytechnique",
+      "month": "Apr"
+    },
+    {
+      "name": "Jahzeiah Paskah Tjandra",
+      "role": "Master's",
+      "month": "Jul"
+    },
+    {
+      "name": "Xu Ji",
+      "role": "Master's",
+      "month": "Jul"
+    },
+    {
+      "name": "Aseel Albeshri",
+      "role": "Master's",
+      "month": "Jul"
+    },
+    {
+      "name": "Fajri",
+      "role": "Master's",
+      "month": "Jul"
+    },
+    {
+      "name": "Nguyen Le",
+      "role": "PhD",
+      "month": "Jul"
+    },
+    {
+      "name": "Andrew Razjigaev",
+      "role": "Postdoc",
+      "month": "Aug"
+    },
+    {
+      "name": "Cyrus Yau",
+      "role": "PhD",
+      "month": "Oct"
+    }
+  ],
+  "guessMonth": [
+    {
+      "event": "Muhammad Bilal's completion seminar",
+      "month": "Feb"
+    },
+    {
+      "event": "Booster robot demo day",
+      "month": "Mar"
+    },
+    {
+      "event": "Melanie Baumgartner arrives from ETH Zürich",
+      "month": "Apr"
+    },
+    {
+      "event": "The lab hosts INFO90005 students for research demos",
+      "month": "May"
+    },
+    {
+      "event": "Tiago is grounded after a battery warning",
+      "month": "Jun"
+    },
+    {
+      "event": "Two new postdocs start on the same day",
+      "month": "Aug"
+    },
+    {
+      "event": "Three-hour EEG workshop",
+      "month": "Sep"
+    },
+    {
+      "event": "$5,000 Shark Tank win",
+      "month": "Oct"
+    },
+    {
+      "event": "Sarah Schömbs becomes Dr Schömbs",
+      "month": "Nov"
+    },
+    {
+      "event": "ACRA Best Paper",
+      "month": "Dec"
+    }
+  ],
+  "wordle": {
+    "puzzles": [
+      {
+        "word": "ROBOT",
+        "why": "obviously."
+      },
+      {
+        "word": "TIAGO",
+        "why": "Grounded in June, back by August."
+      },
+      {
+        "word": "FITTS",
+        "why": "The law the lab flattened for a Best Paper."
+      }
+    ],
+    "fromData": {
+      "why": "One of our signature words this year.",
+      "fallbackWord": "TRUST",
+      "fallbackWhy": "The thread through Yan's and Sarah's papers this year."
+    }
+  },
+  "passport": {
+    "stamps": [
+      {
+        "short": "HRI '26",
+        "full": "ACM/IEEE International Conference on Human-Robot Interaction",
+        "year": 2026,
+        "kind": "published",
+        "city": "Edinburgh",
+        "country": "United Kingdom",
+        "paperKeys": [
+          "hri26"
+        ]
+      },
+      {
+        "short": "CHI '26",
+        "full": "ACM CHI Conference on Human Factors in Computing Systems",
+        "year": 2026,
+        "kind": "published",
+        "city": "Barcelona",
+        "country": "Spain",
+        "paperKeys": [
+          "chi26",
+          "chi26-jian"
+        ],
+        "note": "Jian presented in person."
+      },
+      {
+        "short": "DIS '26",
+        "full": "ACM Designing Interactive Systems Conference",
+        "year": 2026,
+        "kind": "published",
+        "paperKeys": [
+          "dis26"
+        ]
+      },
+      {
+        "short": "ACRA 2026",
+        "full": "Australasian Conference on Robotics and Automation",
+        "year": 2026,
+        "kind": "published",
+        "paperKeys": [
+          "acra26"
+        ]
+      },
+      {
+        "short": "THRI",
+        "full": "ACM Transactions on Human-Robot Interaction",
+        "year": 2026,
+        "kind": "published",
+        "paperKeys": [
+          "thri"
+        ],
+        "visa": true
+      },
+      {
+        "short": "IJHCS",
+        "full": "International Journal of Human-Computer Studies",
+        "year": 2026,
+        "kind": "published",
+        "paperKeys": [
+          "ijhcs"
+        ]
+      },
+      {
+        "short": "HRI 2027",
+        "full": "ACM/IEEE International Conference on Human-Robot Interaction",
+        "year": 2027,
+        "kind": "published",
+        "visa": true,
+        "paperKeys": [
+          "hri27"
+        ]
+      },
+      {
+        "short": "Dagstuhl",
+        "full": "Schloss Dagstuhl seminars",
+        "year": 2026,
+        "kind": "visited",
+        "city": "Wadern",
+        "country": "Germany",
+        "count": 2,
+        "note": "Two seminars: exertion and fatigue (Jian, Apr); robotics and human-building interaction (Wafa, Nov)."
+      },
+      {
+        "short": "NUS",
+        "full": "National University of Singapore",
+        "year": 2026,
+        "kind": "visited",
+        "city": "Singapore",
+        "country": "Singapore",
+        "note": "Invited talk by Wafa (Jun)."
+      },
+      {
+        "short": "Idiap",
+        "full": "Idiap Research Institute",
+        "year": 2026,
+        "kind": "visited",
+        "city": "Martigny",
+        "country": "Switzerland",
+        "note": "Talk by Wafa (Nov)."
+      },
+      {
+        "short": "CHI in Melbourne",
+        "full": "CHI in Melbourne",
+        "year": 2026,
+        "kind": "presented",
+        "city": "Melbourne",
+        "country": "Australia",
+        "note": "Jian and Ramtin present (Jun)."
+      }
+    ]
+  },
+  "papersOfYear": [
+    {
+      "key": "chi26",
+      "venue": "CHI '26",
+      "award": "Honourable Mention (top 5%)",
+      "exactTitle": true,
+      "title": "Oops, I Did It Again (But I Know It): Robot Failure Consistency and Awareness in Human-Robot Collaboration",
+      "authors": "Tabatabaei, Kostakos, Johal",
+      "firstAuthor": "Ramtin"
+    },
+    {
+      "key": "chi26-jian",
+      "venue": "CHI '26",
+      "exactTitle": true,
+      "title": "Modelling Visuo-Haptic Perception Change in Size Estimation Tasks",
+      "authors": "Zhang, Johal, Knibbe",
+      "firstAuthor": "Jian"
+    },
+    {
+      "key": "hri26",
+      "venue": "HRI '26",
+      "exactTitle": true,
+      "title": "Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration",
+      "authors": "Bilal et al.",
+      "firstAuthor": "Muhammad Bilal"
+    },
+    {
+      "key": "dis26",
+      "venue": "DIS '26",
+      "award": "Honourable Mention (top 5%)",
+      "exactTitle": false,
+      "title": "AR-based feedback for kinesthetic robot teaching",
+      "authors": "Bilal, Ratnayake et al.",
+      "firstAuthor": "Muhammad Bilal"
+    },
+    {
+      "key": "acra26",
+      "venue": "ACRA 2026",
+      "award": "Best Paper",
+      "exactTitle": true,
+      "title": "Flattening Fitts' Law: Difficulty-Indexed Haptic Assistance for Reaching Tasks",
+      "authors": "Le, Razjigaev et al.",
+      "firstAuthor": "Nguyen"
+    },
+    {
+      "key": "thri",
+      "venue": "THRI",
+      "exactTitle": true,
+      "title": "Grounding and Communication Effort in Human-Robot Collaboration",
+      "authors": "Zhang et al.",
+      "firstAuthor": "Yan",
+      "status": "Accepted, to appear"
+    },
+    {
+      "key": "ijhcs",
+      "venue": "IJHCS",
+      "exactTitle": false,
+      "title": "Communicating an AI's relational risk and trust",
+      "authors": "Schömbs et al.",
+      "firstAuthor": "Sarah"
+    },
+    {
+      "key": "hri27",
+      "venue": "HRI 2027",
+      "exactTitle": true,
+      "title": "Responding to Inter-Robot Requests: Influence on Trust and Team Dynamics in Human-Multi-Robot Collaboration",
+      "authors": "Zhang et al.",
+      "firstAuthor": "Yan"
+    }
+  ],
+  "trophies": [
+    {
+      "title": "CHI '26 Honourable Mention (top 5%)"
+    },
+    {
+      "title": "HRI '26 Honourable Mention"
+    },
+    {
+      "title": "DIS '26 Honourable Mention (top 5%)"
+    },
+    {
+      "title": "ACRA 2026 Best Paper"
+    },
+    {
+      "title": "Endeavour Exhibition Merit Award",
+      "who": "Xu Ji"
+    },
+    {
+      "title": "FEIT Spotlight People's Choice Award",
+      "who": "Tharaka"
+    },
+    {
+      "title": "Monash HCAI Shark Tank, $5,000",
+      "who": "Andrew's team"
+    },
+    {
+      "title": "DAAD Postdoc-NeT-AI tour",
+      "who": "Andrew",
+      "bonus": true
+    }
+  ],
+  "matchPaper": {
+    "pairs": [
+      {
+        "paperKey": "chi26",
+        "label": "\"Oops, I Did It Again (But I Know It)…\"",
+        "author": "Ramtin"
+      },
+      {
+        "paperKey": "acra26",
+        "label": "\"Flattening Fitts' Law…\"",
+        "author": "Nguyen"
+      },
+      {
+        "paperKey": "hri26",
+        "label": "\"Investigating the Impact of Robot Degree of Redundancy…\"",
+        "author": "Muhammad Bilal"
+      },
+      {
+        "paperKey": "hri27",
+        "label": "\"Responding to Inter-Robot Requests…\"",
+        "author": "Yan"
+      },
+      {
+        "paperKey": "ijhcs",
+        "label": "Communicating relational risk and trust (IJHCS)",
+        "author": "Sarah"
+      }
+    ]
+  },
+  "participants": {
+    "question": "How many study participants took part in the lab's 2026 papers?",
+    "max": 2000,
+    "step": 10,
+    "overrides": {},
+    "exclude": []
+  },
+  "robots": [
+    {
+      "name": "Tiago",
+      "character": "The mobile manipulator who knows every corridor, and every charging dock.",
+      "badge": "On the bench: Jun–Aug",
+      "appearances": [
+        {
+          "label": "CIS demo",
+          "month": "Nov 2025",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "name": "Franka",
+      "character": "Precise to the millimetre, and newly fluent in pure-Python IK.",
+      "appearances": [
+        {
+          "label": "CIS demo",
+          "month": "Nov 2025",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "name": "Furhat",
+      "character": "The face of the lab, literally. Travels light, minus one cable.",
+      "appearances": [
+        {
+          "label": "Open Day rehearsal",
+          "month": "Aug"
+        },
+        {
+          "label": "Innovation Week",
+          "month": "Sep"
+        }
+      ]
+    }
+  ],
+  "diaries": [
+    {
+      "robot": "Franka",
+      "when": "Jan",
+      "text": "Someone found me a new pure-Python IK library. Less jitter, more grace."
+    },
+    {
+      "robot": "Furhat",
+      "when": "Mar",
+      "text": "My main cable went missing from my suitcase. I'd like to file a complaint."
+    },
+    {
+      "robot": "Tiago",
+      "when": "Jun–Aug",
+      "text": "Grounded for battery checks. OBS3 was very quiet without me. Back in the IxT Lab by August."
+    },
+    {
+      "robot": "Furhat",
+      "when": "Aug–Sep",
+      "text": "Rehearsed for Open Day in Wafa's office, then toured Innovation Week."
+    }
+  ],
+  "emoji": {
+    "question": "Which emoji did the lab use most this year?",
+    "signature": "🦾",
+    "signatureNote": "The lab's signature: it comes with every welcome and every new doctor.",
+    "fallbackPodium": [
+      "🎉",
+      "🙂",
+      "🥳"
+    ],
+    "fallbackOptions": [
+      "🎉",
+      "🙂",
+      "🥳",
+      "🦾",
+      "✨",
+      "😊"
+    ],
+    "distractors": [
+      "✨",
+      "😊",
+      "👏",
+      "🔥"
+    ],
+    "custom": {
+      "clapclap": "👏"
+    }
+  },
+  "newsroom": {
+    "question": "After Wafa, who shared the most with the lab this year?",
+    "templates": [
+      "The lab's {topic} correspondent",
+      "Our {topic} desk, open all hours",
+      "Chief {topic} reporter"
+    ],
+    "sharers": [
+      {
+        "memberId": "tharaka",
+        "topic": "seminar",
+        "line": "The lab's seminar herald"
+      },
+      {
+        "memberId": "yan",
+        "topic": "teaching",
+        "line": "Teaching-team anchor and chief treat-bringer"
+      },
+      {
+        "memberId": "melanie",
+        "topic": "EEG",
+        "line": "The lab's EEG correspondent"
+      },
+      {
+        "memberId": "sarah",
+        "topic": "recruitment"
+      }
+    ]
+  },
+  "crossword": {
+    "theme": "Edition theme: a year of robots, venues and the people who flatten laws.",
+    "bank": [
+      {
+        "answer": "TIAGO",
+        "clue": "Spent the Melbourne winter on the bench"
+      },
+      {
+        "answer": "FITTS",
+        "clue": "Flattened, to the tune of a Best Paper"
+      },
+      {
+        "answer": "TRUST",
+        "clue": "What inter-robot requests put at stake (HRI 2027)"
+      },
+      {
+        "answer": "YOCHI",
+        "clue": "Where we gather, regularly"
+      },
+      {
+        "answer": "EEG",
+        "clue": "Melanie's three hands-on hours, in brief"
+      },
+      {
+        "answer": "CHI",
+        "clue": "Ramtin's honourable venue, and Jian's stage"
+      },
+      {
+        "answer": "HRI",
+        "clue": "Promoted to A* in January"
+      },
+      {
+        "answer": "DIS",
+        "clue": "Where AR met kinesthetic teaching"
+      },
+      {
+        "answer": "ARC",
+        "clue": "Backer of a Fellowship and a Discovery"
+      },
+      {
+        "answer": "NUS",
+        "clue": "Wafa's June hosts, in Singapore"
+      },
+      {
+        "answer": "CMU",
+        "clue": "Canghai's next stop"
+      },
+      {
+        "answer": "ETH",
+        "clue": "Melanie's Zürich home, briefly"
+      },
+      {
+        "answer": "NAO",
+        "clue": "Small humanoid behind our evergreen scoping review"
+      },
+      {
+        "answer": "PANDA",
+        "clue": "Franka, by another name"
+      },
+      {
+        "answer": "ARM",
+        "clue": "Ghost ___ (our AR overlay for teleoperation)"
+      },
+      {
+        "answer": "GHOST",
+        "clue": "Kind of arm we overlaid in AR"
+      },
+      {
+        "answer": "OOPS",
+        "clue": "A robot's admission, in a CHI '26 title"
+      },
+      {
+        "answer": "AGAIN",
+        "clue": "What the robot did, per Ramtin's title"
+      },
+      {
+        "answer": "SIZE",
+        "clue": "What Jian's eighty participants kept judging"
+      },
+      {
+        "answer": "KAPPA",
+        "clue": "Agreement statistic Sarah leaned on this year"
+      },
+      {
+        "answer": "ERNST",
+        "clue": "He showed vision and touch combine optimally (Jian's go-to reference)"
+      },
+      {
+        "answer": "LAVE",
+        "clue": "Situated Learning author on Bilal's reading list"
+      },
+      {
+        "answer": "MERIT",
+        "clue": "Xu Ji's Endeavour honour"
+      },
+      {
+        "answer": "SHARK",
+        "clue": "Andrew's team swam well in this Monash tank"
+      },
+      {
+        "answer": "TANK",
+        "clue": "Where Andrew's team won $5,000"
+      },
+      {
+        "answer": "HORSE",
+        "clue": "Our Lunar New Year post toasted its year"
+      },
+      {
+        "answer": "FUDGE",
+        "clue": "Scottish treat from Yan"
+      },
+      {
+        "answer": "IDIAP",
+        "clue": "Swiss institute on Wafa's November tour"
+      },
+      {
+        "answer": "VISA",
+        "clue": "What our HRI 2027 stamp has been granted"
+      },
+      {
+        "answer": "STAMP",
+        "clue": "Every venue earns one in our passport"
+      },
+      {
+        "answer": "OPEN",
+        "clue": "Day the Furhat rehearsed for"
+      },
+      {
+        "answer": "DEMO",
+        "clue": "What Farshad and Sarah gave at the industry event"
+      },
+      {
+        "answer": "FEIT",
+        "clue": "Faculty behind Tharaka's Spotlight award"
+      },
+      {
+        "answer": "DAAD",
+        "clue": "German exchange that picked Andrew for a tour"
+      },
+      {
+        "answer": "ACRA",
+        "clue": "Where our Best Paper came from"
+      },
+      {
+        "answer": "THRI",
+        "clue": "Journal that said yes to Yan in November"
+      },
+      {
+        "answer": "IJSR",
+        "clue": "Journal hosting Yan and Sarah's special issue"
+      },
+      {
+        "answer": "AHS",
+        "clue": "Augmented Humans, for short"
+      },
+      {
+        "answer": "IUI",
+        "clue": "Venue of Sarah's uncertainty workshop"
+      },
+      {
+        "answer": "IXT",
+        "clue": "Lab Tiago went home to in August"
+      },
+      {
+        "answer": "EMG",
+        "clue": "Muscle signal in Melanie's grant tip"
+      },
+      {
+        "answer": "PHD",
+        "clue": "What Tejas, Nguyen and Cyrus started"
+      },
+      {
+        "answer": "FAIL",
+        "clue": "What Ramtin's robots did, consistently or not"
+      },
+      {
+        "answer": "AWARE",
+        "clue": "Ramtin's robot knew it slipped up: it was ___"
+      },
+      {
+        "answer": "RISK",
+        "clue": "What Sarah's AI had to communicate, relationally"
+      },
+      {
+        "answer": "AGENT",
+        "clue": "Multi-___ systems: Yan and Sarah's workshop theme"
+      },
+      {
+        "answer": "TEAM",
+        "clue": "Dynamics shaken by inter-robot requests"
+      },
+      {
+        "answer": "ROBOT",
+        "clue": "Our Wordle warm-up"
+      },
+      {
+        "answer": "MINI",
+        "clue": "This Sunday puzzle, for short"
+      },
+      {
+        "answer": "LAB",
+        "clue": "CHRI, for one"
+      },
+      {
+        "answer": "CIS",
+        "clue": "School whose demo starred Franka and Tiago"
+      },
+      {
+        "answer": "BEST",
+        "clue": "Paper award from ACRA"
+      },
+      {
+        "answer": "TOP",
+        "clue": "Honourable mentions put us in the ___ 5%"
+      },
+      {
+        "answer": "NEW",
+        "clue": "Badge for a first-time co-author"
+      },
+      {
+        "answer": "RING",
+        "clue": "Where next year's links wait"
+      },
+      {
+        "answer": "EDGE",
+        "clue": "A joint paper, in our network"
+      },
+      {
+        "answer": "NODE",
+        "clue": "Each of us, in our network"
+      },
+      {
+        "answer": "CITE",
+        "clue": "What a twin lab does for us"
+      },
+      {
+        "answer": "TWIN",
+        "clue": "Our ___ lab cites us right back"
+      },
+      {
+        "answer": "DIARY",
+        "clue": "Where the robots wrote this year"
+      },
+      {
+        "answer": "EMOJI",
+        "clue": "🎉 won this category"
+      },
+      {
+        "answer": "TREAT",
+        "clue": "Yan's speciality, beyond teaching"
+      },
+      {
+        "answer": "REACH",
+        "clue": "Planar task in our Best Paper"
+      },
+      {
+        "answer": "DRS",
+        "clue": "Bilal and Schömbs, now"
+      },
+      {
+        "answer": "TWO",
+        "clue": "Count of new doctors"
+      },
+      {
+        "answer": "JAN",
+        "clue": "When HRI made A*"
+      },
+      {
+        "answer": "FEB",
+        "clue": "Bilal's completion seminar month"
+      },
+      {
+        "answer": "MAR",
+        "clue": "Our busiest month on the timeline"
+      },
+      {
+        "answer": "APR",
+        "clue": "Melanie arrived"
+      },
+      {
+        "answer": "MAY",
+        "clue": "INFO90005 came to visit"
+      },
+      {
+        "answer": "JUN",
+        "clue": "Tiago was grounded"
+      },
+      {
+        "answer": "JUL",
+        "clue": "Bilal became Dr"
+      },
+      {
+        "answer": "AUG",
+        "clue": "Two postdocs, one start date"
+      },
+      {
+        "answer": "SEP",
+        "clue": "Three hours of EEG"
+      },
+      {
+        "answer": "OCT",
+        "clue": "Shark Tank month"
+      },
+      {
+        "answer": "NOV",
+        "clue": "Sarah became Dr"
+      },
+      {
+        "answer": "DEC",
+        "clue": "Our Best Paper month"
+      }
+    ],
+    "themedOnly": true,
+    "_comment": "themedOnly: every entry comes from this bank or the data entries; no general word list."
+  },
+  "moments": {
+    "title": "Most-loved moments",
+    "dek": "The posts the lab reacted to most this year.",
+    "headlines": {},
+    "fallback": [
+      {
+        "headline": "Sarah becomes Dr Schömbs",
+        "month": "Nov",
+        "total": 60,
+        "emoji": [
+          "🎉",
+          "💛"
+        ]
+      },
+      {
+        "headline": "Muhammad Bilal becomes Dr Bilal",
+        "month": "Jul",
+        "total": 59,
+        "emoji": [
+          "❤️",
+          "🎉"
+        ]
+      },
+      {
+        "headline": "Ramtin's CHI Honourable Mention",
+        "month": "Mar",
+        "total": 59,
+        "emoji": [
+          ":clapclap:"
+        ]
+      },
+      {
+        "headline": "Happy Year of the Horse",
+        "month": "Feb",
+        "total": 57,
+        "emoji": [
+          "🐎",
+          "🎆"
+        ]
+      },
+      {
+        "headline": "Two new postdocs: Sarah and Andrew",
+        "month": "Aug",
+        "total": 45,
+        "emoji": [
+          "👋",
+          "💕"
+        ]
+      },
+      {
+        "headline": "Tharaka nominated for FEIT Graduate Student of the Year",
+        "month": "Jul",
+        "total": 45,
+        "emoji": [
+          "🎉",
+          "❤️"
+        ]
+      },
+      {
+        "headline": "Muhammad Bilal submits his thesis",
+        "month": "Apr",
+        "total": 45,
+        "emoji": [
+          "🥳",
+          "❤️"
+        ]
+      },
+      {
+        "headline": "Tharaka signs off after 40+ seminars",
+        "month": "Sep",
+        "total": 41,
+        "emoji": [
+          "🙏",
+          "💕"
+        ]
+      },
+      {
+        "headline": "Xu Ji's Endeavour Merit Award",
+        "month": "Oct",
+        "total": 34,
+        "emoji": [
+          "🦾",
+          "🎉"
+        ]
+      },
+      {
+        "headline": "Welcome, Tejas",
+        "month": "Jun",
+        "total": 33,
+        "emoji": [
+          "👏",
+          "🙌"
+        ]
+      }
+    ]
+  },
+  "closing": {
+    "headline": "See you in 2027",
+    "doctors": [
+      "Dr Muhammad Bilal",
+      "Dr Sarah Schömbs"
+    ],
+    "coming": [
+      "Yan's paper at HRI 2027.",
+      "The International Journal of Social Robotics special issue (deadline January 2027)."
+    ]
+  },
+  "vocabularyTemplates": {
+    "summary": "Our 2026 papers said {t1}, {t2} and {t3} far more often than the field did: {t1} alone came up {r1}× more."
+  },
+  "twinInstitutions": {
+    "_comment": "Fills a twin-lab group's institution and country when the data leaves them blank. Keyed by the senior researcher's name exactly as shown. Filled from general knowledge: please check.",
+    "K. Dautenhahn": {
+      "institution": "University of Waterloo",
+      "country": "Canada"
+    },
+    "L. Onnasch": {
+      "institution": "Technische Universität Berlin",
+      "country": "Germany"
+    },
+    "B. Scassellati": {
+      "institution": "Yale University",
+      "country": "United States"
+    },
+    "M. Matarić": {
+      "institution": "University of Southern California",
+      "country": "United States"
+    },
+    "M. Marchal": {
+      "institution": "INSA Rennes / IRISA",
+      "country": "France"
+    },
+    "H. Ishiguro": {
+      "institution": "Osaka University",
+      "country": "Japan"
+    },
+    "M. Chetouani": {
+      "institution": "Sorbonne Université",
+      "country": "France"
+    },
+    "P. Rau": {
+      "institution": "Tsinghua University",
+      "country": "China"
+    },
+    "M. Tscheligi": {
+      "institution": "University of Salzburg",
+      "country": "Austria"
+    }
+  }
+}

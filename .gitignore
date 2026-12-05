@@ -1,0 +1,12 @@
+node_modules
+dist
+.cache
+.env
+.env.*
+scripts/members-private.json
+test-results
+playwright-report
+screenshots
+dist-sample
+!.env.example
+.claude/

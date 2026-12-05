@@ -1,0 +1,39 @@
+{
+  "name": "chri-wrapped-2026",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "dev:sample": "RESEARCH=sample vite",
+    "build": "tsx scripts/check-content.ts && tsc && vite build",
+    "build:sample": "RESEARCH=sample tsx scripts/check-content.ts && RESEARCH=sample vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "research": "tsx scripts/build-research.ts",
+    "research:sample": "tsx scripts/build-research.ts --fixture",
+    "chat": "tsx scripts/build-chat.ts",
+    "crossword": "tsx scripts/build-crossword.ts",
+    "shots": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^26.6.11",
+    "d3-force": "^3.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/newsreader": "^5.3.0"
+  },
+  "private": true
+}
