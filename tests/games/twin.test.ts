@@ -17,9 +17,9 @@ describe('twin lab candidates', () => {
     expect(new Set(a.candidates.map((c) => c.senior))).toEqual(new Set(['A', 'B', 'B2', 'C']));
     expect(twinCandidates(groups).candidates.map((c) => c.senior)).toEqual(a.candidates.map((c) => c.senior));
   });
-  it('scores 3 for the twin only', () => {
+  it('scores 6 for the twin only', () => {
     const { answer } = twinCandidates(groups);
-    expect(twinPoints(answer, answer)).toBe(3);
+    expect(twinPoints(answer, answer)).toBe(6);
     expect(twinPoints(groups[0], answer)).toBe(0);
   });
   it('handles fewer than 4 groups', () => {

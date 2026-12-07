@@ -3,21 +3,16 @@ import './crossword.css';
 import { h } from '../lib/dom';
 import { flipSheet, gameBar, markRevealed, type PageModule } from '../lib/page';
 import { registerGame, setScore, getScore } from '../lib/score';
+import { crosswordPoints, CROSSWORD_MAX } from '../lib/games/crossword';
 import type { Crossword, CrosswordEntry, Handwritten } from '../types';
 
 const GAME = 'crossword';
-const MAX = 5;
 const N = 5;
 
 interface Ent extends CrosswordEntry { cells: number[] }
 
 const mmss = (s: number): string => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-/** Points: 5 if solved with no reveals, minus 1 per revealed square, at least 1 when solved. */
-export function crosswordPoints(solved: boolean, reveals: number, skipped: boolean): number {
-  if (skipped || !solved) return 0;
-  return Math.max(1, MAX - reveals);
-}
 
 function withCells(cw: Crossword): Ent[] {
   return cw.entries.map((e) => ({
@@ -45,7 +40,7 @@ function answerKey(cw: Crossword, H: Handwritten): HTMLElement {
 
 const page: PageModule = (ctx) => {
   const { H, R } = ctx;
-  registerGame(GAME, MAX);
+  registerGame(GAME, CROSSWORD_MAX);
   const root = h('div', { class: 'xw' });
   const backSlot = h('div', {});
   let api: { onEnter: () => void; onLeave: () => void } = { onEnter() {}, onLeave() {} };
@@ -61,7 +56,7 @@ const page: PageModule = (ctx) => {
     let seconds = 0, timer: number | null = null, started = false, done = false, reveals = 0;
 
     const timeEl = h('span', { class: 'xw-time mono', 'aria-label': 'Timer' }, '0:00');
-    const bar = gameBar({ label: 'Game · The Sunday Mini', max: MAX, onSkip: () => finish(true) });
+    const bar = gameBar({ label: 'Game · The Sunday Mini', max: CROSSWORD_MAX, onSkip: () => finish(true) });
     const clueBar = h('p', { class: 'xw-current', 'aria-live': 'polite' });
     const status = h('p', { class: 'xw-status mono', 'aria-live': 'polite' });
     const gridEl = h('div', { class: 'xw-grid', role: 'grid', 'aria-label': 'Crossword grid', 'data-keys': true, 'data-noswipe': true });
@@ -153,7 +148,7 @@ const page: PageModule = (ctx) => {
       if (restore === undefined) setScore(GAME, pts, true);
       bar.skip.hidden = true;
       [checkBtn, revealBtn, clearBtn].forEach((b) => { b.disabled = true; });
-      bar.status.textContent = `Done · ${pts} / ${MAX} pts`;
+      bar.status.textContent = `Done · ${pts} / ${CROSSWORD_MAX} pts`;
       status.textContent = restore !== undefined ? 'Solved.' : skipped ? 'Here is the finished grid. The answer key is on the back.' : `Solved in ${mmss(seconds)}${reveals ? ` with ${reveals} revealed square${reveals === 1 ? '' : 's'}` : ', no help needed'}. +${pts}`;
       gridEl.classList.add('solved');
       markRevealed(root);

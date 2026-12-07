@@ -3,7 +3,7 @@ import './match-paper.css';
 import { h, shuffle } from '../lib/dom';
 import { flipSheet, gameBar, markRevealed, type PageModule } from '../lib/page';
 import { registerGame, setScore, getScore } from '../lib/score';
-import { matchPoints } from '../lib/games/match';
+import { matchPoints, MATCH_POINTS_PER_PAIR } from '../lib/games/match';
 
 const ID = 'match-paper';
 
@@ -19,7 +19,7 @@ const page: PageModule = (ctx) => {
         note: c.timesCited > 1 ? `cited in ${c.timesCited} of their papers` : `cited in “${c.citedIn[0]}”`,
       }))
     : ctx.H.matchPaper.pairs;
-  const max = pairs.length;
+  const max = pairs.length * MATCH_POINTS_PER_PAIR;
   registerGame(ID, max);
   const answers = pairs.map((p) => p.author);
   const authors = shuffle([...new Set(answers)], 11);
@@ -106,7 +106,7 @@ const page: PageModule = (ctx) => {
     authorEls.forEach((b) => (b.disabled = true));
     checkBtn.hidden = true; bar.skip.hidden = true;
     bar.status.textContent = `Done · ${pts} / ${max} pts`;
-    live.textContent = skipped ? (fromData ? 'Here is who cited what.' : 'Here are the first authors.') : `${pts} of ${max} pairs right.`;
+    live.textContent = skipped ? (fromData ? 'Here is who cited what.' : 'Here are the first authors.') : `${pts / MATCH_POINTS_PER_PAIR} of ${pairs.length} pairs right: ${pts} points.`;
     markRevealed(root);
   }
 
@@ -119,8 +119,8 @@ const page: PageModule = (ctx) => {
       ? h('h2', { class: 'headline', tabindex: '-1' }, 'Who ', h('em', {}, 'cited it?'))
       : h('h2', { class: 'headline', tabindex: '-1' }, 'Match ', h('em', {}, 'the paper')),
     h('p', { class: 'dek' }, fromData
-      ? `Each of us leaned on one reference more than any other in the ${ctx.R.year} papers we led. Match each reference to the person who cited it. One point per correct pair.`
-      : 'Five papers of the year, five first authors. One point per correct pair.'),
+      ? `Each of us leaned on one reference more than any other in the ${ctx.R.year} papers we led. Match each reference to the person who cited it. Two points per correct pair.`
+      : 'Five papers of the year, five first authors. Two points per correct pair.'),
     bar.el, board, live, h('div', { class: 'btn-row' }, checkBtn));
   paint();
   const prev = getScore(ID);

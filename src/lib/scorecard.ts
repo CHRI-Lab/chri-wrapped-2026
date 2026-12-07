@@ -40,13 +40,13 @@ function loadLogo(src: string): Promise<HTMLImageElement | null> {
 export async function drawScoreCard(canvas: HTMLCanvasElement, d: CardData, logoSrc: string): Promise<void> {
   const W = 1080, H = 1350;
   // make sure the card's typefaces are ready before drawing (canvas does not wait for them)
-  try { await Promise.all(["400 76px 'Instrument Serif'", "italic 400 76px 'Instrument Serif'", "600 26px 'JetBrains Mono'"].map((f) => document.fonts.load(f))); } catch { /* fall back */ }
+  try { await Promise.all(["800 76px 'Inter'", "italic 800 76px 'Inter'", "500 34px 'Inter'", "600 26px 'JetBrains Mono'"].map((f) => document.fonts.load(f))); } catch { /* fall back */ }
   canvas.width = W; canvas.height = H;
   const c = canvas.getContext('2d');
   if (!c) return;
   try { await (document as Document & { fonts?: FontFaceSet }).fonts?.ready; } catch { /* ignore */ }
   const img = await loadLogo(logoSrc);
-  const serif = "'Instrument Serif', Georgia, serif", mono = "'JetBrains Mono', Menlo, monospace";
+  const serif = "'Inter', Arial, sans-serif", mono = "'JetBrains Mono', Menlo, monospace";
   const ids = Object.keys(d.scores);
   const total = ids.reduce((a, k) => a + d.scores[k].score, 0);
   const max = ids.reduce((a, k) => a + d.scores[k].max, 0);
@@ -68,13 +68,13 @@ export async function drawScoreCard(canvas: HTMLCanvasElement, d: CardData, logo
   // the player's name (optional) replaces "Lab member", shrunk to fit the card
   const title = d.name?.trim() || 'Lab member';
   let size = 76;
-  c.fillStyle = '#F8F5FF'; c.font = `500 ${size}px ${serif}`;
-  while (c.measureText(title).width > W - 200 && size > 34) { size -= 4; c.font = `500 ${size}px ${serif}`; }
+  c.fillStyle = '#F8F5FF'; c.font = `800 ${size}px ${serif}`;
+  while (c.measureText(title).width > W - 200 && size > 34) { size -= 4; c.font = `800 ${size}px ${serif}`; }
   c.fillText(title, 100, 310);
-  c.font = `italic 500 76px ${serif}`; c.fillStyle = '#F472B6';
+  c.font = `italic 800 76px ${serif}`; c.fillStyle = '#F472B6';
   c.fillText('score card', 100, 390);
   // total
-  c.fillStyle = '#FBBF24'; c.font = `500 170px ${serif}`;
+  c.fillStyle = '#FBBF24'; c.font = `800 170px ${serif}`;
   const tStr = String(total);
   c.fillText(tStr, 100, 580);
   const tw = c.measureText(tStr).width;

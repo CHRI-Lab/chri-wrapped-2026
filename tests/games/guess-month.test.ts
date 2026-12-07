@@ -17,9 +17,9 @@ describe('guess the month', () => {
 });
 
 describe('match the paper', () => {
-  it('scores one per correct pair', () => {
-    expect(matchPoints(['A', 'B', 'C'], ['A', 'B', 'C'])).toBe(3);
+  it('scores two per correct pair', () => {
+    expect(matchPoints(['A', 'B', 'C'], ['A', 'B', 'C'])).toBe(6);
     expect(matchPoints(['B', 'A', null], ['A', 'B', 'C'])).toBe(0);
-    expect(matchPoints(['A', 'C', 'B'], ['A', 'B', 'C'])).toBe(1);
+    expect(matchPoints(['A', 'C', 'B'], ['A', 'B', 'C'])).toBe(2);
   });
 });

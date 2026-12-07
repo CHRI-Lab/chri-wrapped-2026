@@ -21,8 +21,8 @@ describe('hall of fame', () => {
     const deep: HallQuestion = { kind: 'deepcut', question: '?', valueLabel: 'published', answer: paper('old', 2012, 2012), distractors: [paper('older', 2010, 2010), paper('newer', 2014, 2014)] };
     expect(hallOptions(deep, 1).map((p) => p.id).sort()).toEqual(['newer', 'old']);
   });
-  it('scores 2 per correct answer', () => {
-    expect(scoreHallAnswer(q, 'ans')).toBe(2);
+  it('scores 3 per correct answer', () => {
+    expect(scoreHallAnswer(q, 'ans')).toBe(3);
     expect(scoreHallAnswer(q, 'd1')).toBe(0);
     expect(scoreHallAnswer(q, null)).toBe(0);
   });

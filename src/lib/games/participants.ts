@@ -1,15 +1,16 @@
 // Pure logic for the "Guess how many people we met" slider game (page 9).
 import type { ParticipantStudy, Handwritten } from '../../types';
 
-export const PARTICIPANTS_MAX_POINTS = 3;
+export const PARTICIPANTS_MAX_POINTS = 6;
+export const PARTICIPANTS_CLOSE_POINTS = 3;
 
 /** 3 points within 10% of the total, 1 point within 25%, otherwise 0. */
 export function scoreParticipantGuess(guess: number, total: number): number {
   if (!Number.isFinite(guess) || !Number.isFinite(total) || total < 0) return 0;
   const diff = Math.abs(guess - total);
-  if (total === 0) return guess === 0 ? 3 : 0;
-  if (diff <= total * 0.1) return 3;
-  if (diff <= total * 0.25) return 1;
+  if (total === 0) return guess === 0 ? PARTICIPANTS_MAX_POINTS : 0;
+  if (diff <= total * 0.1) return PARTICIPANTS_MAX_POINTS;
+  if (diff <= total * 0.25) return PARTICIPANTS_CLOSE_POINTS;
   return 0;
 }
 

@@ -3,7 +3,7 @@ import { shuffle } from '../dom';
 import type { Handwritten, Research } from '../../types';
 
 export interface EmojiItem { name: string; char: string | null }
-export const EMOJI_POINTS = 2;
+export const EMOJI_POINTS = 4;
 
 const key = (e: EmojiItem) => e.char ?? `:${e.name}:`;
 

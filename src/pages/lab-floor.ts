@@ -3,7 +3,7 @@ import './lab-floor.css';
 import { h, s, fmt } from '../lib/dom';
 import { flipSheet, takeaway, gameBar, markRevealed, countUp, type PageModule, type PageCtx } from '../lib/page';
 import { registerGame, setScore, getScore } from '../lib/score';
-import { scoreParticipantGuess, applyParticipantOverrides, participantTotal, biggestStudy, PARTICIPANTS_MAX_POINTS } from '../lib/games/participants';
+import { scoreParticipantGuess, applyParticipantOverrides, participantTotal, biggestStudy, PARTICIPANTS_MAX_POINTS, PARTICIPANTS_CLOSE_POINTS } from '../lib/games/participants';
 import type { ParticipantStudy } from '../types';
 
 const GAME = 'participants';
@@ -52,7 +52,7 @@ function participantsGame(ctx: PageCtx, studies: ParticipantStudy[], total: numb
     bar.status.textContent = `${pts} / ${PARTICIPANTS_MAX_POINTS} pts`;
     bar.skip.hidden = true;
     const verdict = guess === null ? null
-      : h('p', { class: 'game-done' }, `You guessed ${fmt(guess)}. ${pts === 3 ? 'Within 10%: 3 points!' : pts === 1 ? 'Within 25%: 1 point.' : 'Not quite: 0 points.'}`);
+      : h('p', { class: 'game-done' }, `You guessed ${fmt(guess)}. ${pts === PARTICIPANTS_MAX_POINTS ? `Within 10%: ${pts} points!` : pts === PARTICIPANTS_CLOSE_POINTS ? `Within 25%: ${pts} points.` : 'Not quite: 0 points.'}`);
     const r = h('div', { class: 'reveal-enter', tabindex: '-1' }, ...revealBlock(studies, total, verdict ?? undefined));
     body.replaceChildren(r);
     r.focus({ preventScroll: true });
@@ -78,7 +78,7 @@ function participantsGame(ctx: PageCtx, studies: ParticipantStudy[], total: numb
         slider,
         h('button', { class: 'btn ghost small', type: 'button', 'aria-label': `Plus ${step * 5}`, onclick: () => nudge(step * 5) }, `+${step * 5}`)),
       h('div', { class: 'pp-scale mono', 'aria-hidden': 'true' }, h('span', {}, '0'), h('span', {}, fmt(max))),
-      h('p', { class: 'muted pp-hint' }, `Within 10% scores ${PARTICIPANTS_MAX_POINTS} points; within 25% scores 1.`),
+      h('p', { class: 'muted pp-hint' }, `Within 10% scores ${PARTICIPANTS_MAX_POINTS} points; within 25% scores ${PARTICIPANTS_CLOSE_POINTS}.`),
       h('div', { class: 'btn-row' }, lock)));
 
   wrap.append(

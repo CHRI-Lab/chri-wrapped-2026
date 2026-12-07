@@ -18,7 +18,7 @@ describe('emoji of the year', () => {
     expect(g.options.map(emojiKey)).toContain('🦾');
     for (const p of g.podium) expect(g.options.map(emojiKey)).toContain(emojiKey(p));
     expect(g.podium.map(emojiKey)).toEqual(['🎉', ':partyparrot:', '😄']);
-    expect(emojiPoints(g.answer, g.podium[0])).toBe(2);
+    expect(emojiPoints(g.answer, g.podium[0])).toBe(4);
   });
   it('still gives 6 unique options when the signature is in the top 3', () => {
     const g = emojiGame({ ...chat, emoji: [{ name: 'mechanical_arm', char: '🦾', count: 99 }, ...chat.emoji] }, H.emoji);

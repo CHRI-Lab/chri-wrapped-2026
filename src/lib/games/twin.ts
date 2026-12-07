@@ -2,7 +2,7 @@
 import { shuffle } from '../dom';
 import type { TwinGroup } from '../../types';
 
-export const TWIN_POINTS = 3;
+export const TWIN_POINTS = 6;
 
 /** Rank groups: score desc, then total citations both ways desc, then name. */
 export function rankGroups(groups: TwinGroup[]): TwinGroup[] {

@@ -23,6 +23,23 @@ const page: PageModule = (ctx) => {
   const lines = [...H.cover.coverLines, generated];
   const [lab, issue] = [H.meta.title.replace(/\s*Wrapped\s*$/i, ''), H.meta.issue];
 
+  // honours: every Best Paper and Honourable Mention on the trophy shelf, best papers first
+  const AWARD = /(best paper|honourable mention)/i;
+  const honours = H.trophies.filter((t) => AWARD.test(t.title)).map((t) => {
+    const award = t.title.match(AWARD)![1];
+    const venue = t.title.replace(AWARD, '').replace(/\(([^)]*)\)/, '').replace(/\s+/g, ' ').trim();
+    const note = t.title.match(/\(([^)]*)\)/)?.[1];
+    return { best: /best/i.test(award), award: award.replace(/\b\w/g, (c) => c.toUpperCase()), venue, note };
+  }).sort((a, b) => Number(b.best) - Number(a.best));
+  const nBest = honours.filter((x) => x.best).length, nHm = honours.length - nBest;
+  const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
+  const honoursEl = honours.length ? h('section', { class: 'cover-honours', 'aria-label': 'Honours this year' },
+    h('p', { class: 'ch-head' }, [nBest ? plural(nBest, 'Best Paper') : '', nHm ? plural(nHm, 'Honourable Mention') : ''].filter(Boolean).join(' · ')),
+    h('ul', { class: 'ch-list' }, honours.map((x) => h('li', { class: `ch-badge${x.best ? ' best' : ''}` },
+      h('span', { class: 'ch-icon', 'aria-hidden': 'true' }, x.best ? '🏆' : '🏅'),
+      h('span', { class: 'ch-venue' }, x.venue),
+      h('span', { class: 'ch-award' }, x.award + (x.note ? ` · ${x.note}` : '')))))) : null;
+
   const front = h('div', { class: 'cover' },
     h('div', { class: 'cover-top' },
       h('img', { class: 'cover-logo', src: `${import.meta.env.BASE_URL}chri-logo.png`, alt: 'CHRI Lab logo' }),
@@ -33,6 +50,7 @@ const page: PageModule = (ctx) => {
       h('span', { class: 'slop-dot slop-dot-amber' }), '✨ ',
       h('span', { class: 'yr' }, String(H.meta.year)), h('span', { class: 'arrow' }, ' → '), h('span', { class: 'yr' }, String(H.meta.year + 1)),
       ' · see the year out with us'),
+    honoursEl,
     h('div', { class: 'cover-body' },
       h('ul', { class: 'cover-lines' }, lines.map((l, i) => h('li', {}, h('span', { class: 'mono n' }, String(i + 1).padStart(2, '0')), h('span', {}, l)))),
       robotMotif()),

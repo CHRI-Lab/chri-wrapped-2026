@@ -2,7 +2,7 @@
 import type { HallPaper, HallQuestion } from '../../types';
 import { shuffle } from '../dom';
 
-export const HALL_POINTS_PER_ROUND = 2;
+export const HALL_POINTS_PER_ROUND = 3;
 
 /** The three options for a round, deterministically shuffled. Distractors that tie or beat the answer are dropped. */
 export function hallOptions(q: HallQuestion, seed: number): HallPaper[] {

@@ -1,7 +1,7 @@
 // Newsroom game logic: "after Wafa, who shared the most?"
 import { shuffle } from '../dom';
 
-export const NEWSROOM_POINTS = 2;
+export const NEWSROOM_POINTS = 4;
 
 export function newsroomCandidates(sharers: { memberId: string; topic?: string }[], seed = 14): { candidates: string[]; answer: string | null } {
   if (sharers.length < 4) return { candidates: [], answer: null };
