@@ -39,3 +39,7 @@ npm run build             # production build (gated on the review flag and a val
 ```
 
 Deploys to GitHub Pages from `main` via `.github/workflows/deploy.yml`.
+
+## Credits
+
+The New Year's Eve look is built on [Slopstrap](https://slopstrap.mikelacher.com/) by Mike Lacher (MIT), bundled in `src/styles/vendor/` and recoloured in `src/styles/party.css`. Only its CSS is used; its JavaScript is not included.

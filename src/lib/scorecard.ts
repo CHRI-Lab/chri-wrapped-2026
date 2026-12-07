@@ -39,61 +39,67 @@ function loadLogo(src: string): Promise<HTMLImageElement | null> {
 
 export async function drawScoreCard(canvas: HTMLCanvasElement, d: CardData, logoSrc: string): Promise<void> {
   const W = 1080, H = 1350;
+  // make sure the card's typefaces are ready before drawing (canvas does not wait for them)
+  try { await Promise.all(["400 76px 'Instrument Serif'", "italic 400 76px 'Instrument Serif'", "600 26px 'JetBrains Mono'"].map((f) => document.fonts.load(f))); } catch { /* fall back */ }
   canvas.width = W; canvas.height = H;
   const c = canvas.getContext('2d');
   if (!c) return;
   try { await (document as Document & { fonts?: FontFaceSet }).fonts?.ready; } catch { /* ignore */ }
   const img = await loadLogo(logoSrc);
-  const serif = "'Newsreader', Georgia, serif", mono = "'JetBrains Mono', Menlo, monospace";
+  const serif = "'Instrument Serif', Georgia, serif", mono = "'JetBrains Mono', Menlo, monospace";
   const ids = Object.keys(d.scores);
   const total = ids.reduce((a, k) => a + d.scores[k].score, 0);
   const max = ids.reduce((a, k) => a + d.scores[k].max, 0);
 
-  c.fillStyle = '#1A1E26'; c.fillRect(0, 0, W, H);
-  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, '#7A9DB8'); g.addColorStop(1, '#85AD96');
+  const bg = c.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#0B0720'); bg.addColorStop(1, '#2A1250'); c.fillStyle = bg; c.fillRect(0, 0, W, H);
+  // glow orbs
+  for (const [x, y, r, col] of [[W * 0.85, 120, 420, 'rgba(251,191,36,0.35)'], [W * 0.1, H * 0.75, 460, 'rgba(244,114,182,0.30)'], [W * 0.6, H, 380, 'rgba(192,132,252,0.30)']] as [number, number, number, string][]) {
+    const rg = c.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, col); rg.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = rg; c.fillRect(0, 0, W, H);
+  }
+  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, '#FDE68A'); g.addColorStop(0.5, '#F472B6'); g.addColorStop(1, '#C084FC');
   c.fillStyle = g; c.fillRect(0, 0, W, 14);
   // paper card
-  c.fillStyle = '#F5F0E6'; roundRect(c, 60, 70, W - 120, H - 140, 18); c.fill();
+  c.fillStyle = 'rgba(255,255,255,0.06)'; roundRect(c, 60, 70, W - 120, H - 140, 28); c.fill(); c.strokeStyle = 'rgba(251,191,36,0.45)'; c.lineWidth = 2; c.stroke();
   if (img) c.drawImage(img, 100, 110, 84, 84);
-  c.fillStyle = '#46667E'; c.font = `600 24px ${mono}`; c.textBaseline = 'alphabetic';
+  c.fillStyle = '#FDE68A'; c.font = `600 24px ${mono}`; c.textBaseline = 'alphabetic';
   c.fillText(d.masthead.toUpperCase(), img ? 204 : 100, 148);
-  c.fillStyle = '#5E6472'; c.font = `400 22px ${mono}`;
+  c.fillStyle = '#B9C0D4'; c.font = `400 22px ${mono}`;
   c.fillText(d.tagline, img ? 204 : 100, 182);
   // the player's name (optional) replaces "Lab member", shrunk to fit the card
   const title = d.name?.trim() || 'Lab member';
   let size = 76;
-  c.fillStyle = '#2D3142'; c.font = `500 ${size}px ${serif}`;
+  c.fillStyle = '#F8F5FF'; c.font = `500 ${size}px ${serif}`;
   while (c.measureText(title).width > W - 200 && size > 34) { size -= 4; c.font = `500 ${size}px ${serif}`; }
   c.fillText(title, 100, 310);
-  c.font = `italic 500 76px ${serif}`; c.fillStyle = '#46667E';
+  c.font = `italic 500 76px ${serif}`; c.fillStyle = '#F472B6';
   c.fillText('score card', 100, 390);
   // total
-  c.fillStyle = '#2D3142'; c.font = `500 170px ${serif}`;
+  c.fillStyle = '#FBBF24'; c.font = `500 170px ${serif}`;
   const tStr = String(total);
   c.fillText(tStr, 100, 580);
   const tw = c.measureText(tStr).width;
-  c.font = `400 54px ${serif}`; c.fillStyle = '#5E6472';
+  c.font = `400 54px ${serif}`; c.fillStyle = '#B9C0D4';
   c.fillText(` / ${max}`, 100 + tw, 580);
-  c.fillStyle = '#B8441A'; c.font = `600 26px ${mono}`;
+  c.fillStyle = '#F9A8D4'; c.font = `600 26px ${mono}`;
   c.fillText(verdict(total, max).toUpperCase(), 100, 636);
   // rows
   const rowH = Math.min(62, Math.floor((H - 200 - 700) / Math.max(1, ids.length)));
   const rowFont = Math.min(34, rowH - 18);
   let y = 700 + Math.round(rowH * 0.62);
-  c.strokeStyle = '#D9D1C1'; c.lineWidth = 2;
+  c.strokeStyle = 'rgba(255,255,255,0.16)'; c.lineWidth = 2;
   for (const id of ids) {
     const s = d.scores[id];
     c.beginPath(); c.moveTo(100, y - rowH * 0.62); c.lineTo(W - 100, y - rowH * 0.62); c.stroke();
-    c.fillStyle = '#2D3142'; c.font = `400 ${rowFont}px ${serif}`;
+    c.fillStyle = '#F8F5FF'; c.font = `400 ${rowFont}px ${serif}`;
     c.fillText(gameLabel(id), 100, y);
     c.font = `600 ${Math.min(28, rowFont - 4)}px ${mono}`; c.textAlign = 'right';
-    c.fillStyle = s.done ? '#2D3142' : '#5E6472';
+    c.fillStyle = s.done ? '#FDE68A' : '#B9C0D4';
     c.fillText(s.done ? `${s.score} / ${s.max}` : `– / ${s.max}`, W - 100, y);
     c.textAlign = 'left';
     y += rowH;
   }
   c.beginPath(); c.moveTo(100, y - rowH * 0.62); c.lineTo(W - 100, y - rowH * 0.62); c.stroke();
-  c.fillStyle = '#5E6472'; c.font = `400 22px ${mono}`;
+  c.fillStyle = '#B9C0D4'; c.font = `400 22px ${mono}`;
   c.fillText(d.date.toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' }), 100, H - 110);
   c.textAlign = 'right'; c.fillText('🦾', W - 100, H - 110); c.textAlign = 'left';
 }

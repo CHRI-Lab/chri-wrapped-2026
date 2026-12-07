@@ -8,26 +8,43 @@ import '@fontsource/manrope/400.css';
 import '@fontsource/manrope/600.css';
 import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/jetbrains-mono/600.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource/inter/800.css';
+import './styles/vendor/slopstrap.css';
 import './styles/base.css';
 import { handwritten as H, research as R, members, memberName, shortName } from './content';
 import { registry } from './pages';
+import './styles/party.css';   // after the page stylesheets, so the party theme wins ties
 import { h } from './lib/dom';
 import { onScore, totals } from './lib/score';
+import { confetti, fireworksShow } from './lib/confetti';
 import type { PageView } from './lib/page';
 
 const app = document.getElementById('app')!;
+document.body.classList.add('slop-body', 'slop-grid-bg');
+// ambient glowing orbs (Slopstrap), party colours plus the lab's steel blue
+app.before(h('div', { class: 'slop-orb-layer', 'aria-hidden': 'true' },
+  h('div', { class: 'slop-orb slop-orb-purple' }), h('div', { class: 'slop-orb slop-orb-pink' }),
+  h('div', { class: 'slop-orb orb-gold' }), h('div', { class: 'slop-orb orb-chri' })));
 const pages = H.pages;
 const N = pages.length;
 let current = 0;
 
 const scorePill = h('span', { class: 'score-pill', 'aria-live': 'polite' });
-const updateScore = () => { const t = totals(); scorePill.textContent = `Score ${t.score}`; };
+let lastScore = totals().score;
+const updateScore = () => {
+  const t = totals(); scorePill.textContent = `Score ${t.score}`;
+  if (t.score > lastScore) confetti(innerWidth / 2, innerHeight * 0.3, 70);   // points won: celebrate
+  lastScore = t.score;
+};
 onScore(updateScore);
 
 const top = h('header', { class: 'mag-top' },
   h('img', { src: `${import.meta.env.BASE_URL}chri-logo.png`, alt: 'CHRI Lab logo' }),
   h('span', { class: 'masthead' }, `CHRI Lab · ${H.meta.issue}`),
   h('span', { class: 'spacer' }),
+  h('span', { class: 'slop-status' }, h('span', { class: 'slop-dot slop-dot-amber' }), 'Year-end edition'),
   scorePill);
 
 const track = h('div', { class: 'track' });
@@ -71,6 +88,7 @@ function go(i: number, focus = false): void {
   const hash = `#/${current + 1}`;
   if (location.hash !== hash) history.replaceState(null, '', hash);
   views[current]?.onEnter?.();
+  celebrate(current);
   if (focus) (pageEls[current].querySelector('.face:not([inert]) h1, .face:not([inert]) h2') as HTMLElement | null)?.focus?.({ preventScroll: true });
 }
 
@@ -101,6 +119,19 @@ stage.addEventListener('pointerup', (e) => {
   if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && dt < 900) go(current + (dx < 0 ? 1 : -1));
 });
 stage.addEventListener('pointercancel', () => { tracking = false; });
+
+// confetti on reveals the reader triggers (not on restored state after a reload)
+let lastInput = 0;
+document.addEventListener('pointerdown', () => { lastInput = performance.now(); }, true);
+document.addEventListener('keydown', () => { lastInput = performance.now(); }, true);
+document.addEventListener('revealed', (e) => {
+  if (performance.now() - lastInput > 1500) return;
+  const r = (e.target as HTMLElement).getBoundingClientRect?.();
+  confetti(r ? Math.min(innerWidth - 40, Math.max(40, r.left + r.width / 2)) : innerWidth / 2, r ? Math.max(80, r.top) : innerHeight * 0.3, 90);
+});
+// fireworks when the issue opens on the cover and when it reaches the closing page
+const fired = new Set<number>();
+const celebrate = (i: number) => { if ((i === 0 || i === N - 1) && !fired.has(i)) { fired.add(i); setTimeout(() => fireworksShow(i === 0 ? 4 : 7), 500); } };
 
 window.addEventListener('hashchange', () => { const m = /^#\/(\d+)/.exec(location.hash); if (m) go(Number(m[1]) - 1); });
 const m0 = /^#\/(\d+)/.exec(location.hash);
