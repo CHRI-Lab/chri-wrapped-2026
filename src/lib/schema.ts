@@ -25,7 +25,7 @@ export function validateHandwritten(H: unknown, authorsForSchema?: { id: string 
   });
   need(new Set((h.pages ?? []).map((p) => p.id)).size === (h.pages ?? []).length, 'pages: ids must be unique');
 
-  need(Array.isArray(h.cover?.coverLines) && h.cover.coverLines.length === 3, 'cover.coverLines: expected 3 hand-written lines');
+  need(Array.isArray(h.cover?.coverLines) && h.cover.coverLines.length >= 1 && h.cover.coverLines.length <= 3, 'cover.coverLines: expected 1 to 3 hand-written lines');
   need(Array.isArray(h.numbers) && h.numbers.every((n) => isStr(n.label) && Number.isFinite(n.value)), 'numbers: each needs a label and a numeric value');
 
   need(Array.isArray(h.timeline) && h.timeline.length === 12, 'timeline: expected 12 months');
