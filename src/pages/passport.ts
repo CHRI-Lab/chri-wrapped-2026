@@ -90,6 +90,12 @@ const page: PageModule = (ctx) => {
       ...(countries.size ? [{ v: countries.size, l: 'countries (known)' }] : []),
       ...(busiest ? [{ v: busiest.short, l: 'busiest venue', small: true }] : []),
     ]),
+    h('h3', { class: 'subhead', style: 'margin-top:28px' }, 'The trophy shelf'),
+    h('ul', { class: 'shelf' }, H.trophies.map((t) => h('li', { class: 'trophy' + (t.bonus ? ' bonus' : '') },
+      h('span', { class: 'tr-icon', 'aria-hidden': 'true' }, t.bonus ? '✈' : '🏆'),
+      h('span', { class: 'tr-title' }, t.title),
+      t.who ? h('span', { class: 'mono tr-who' }, t.who) : null,
+      t.bonus ? h('span', { class: 'tag' }, 'Bonus') : null))),
     dialog);
 
   const back = h('div', {},
@@ -98,13 +104,7 @@ const page: PageModule = (ctx) => {
     h('ul', { class: 'poy' }, H.papersOfYear.map((p) => h('li', { class: 'card' },
       h('div', { class: 'poy-badges' }, h('span', { class: 'tag' }, p.venue), p.award ? h('span', { class: 'tag award' }, p.award) : null, p.status ? h('span', { class: 'tag' }, p.status) : null),
       h('p', { class: 'poy-title' }, p.url ? h('a', { href: p.url, target: '_blank', rel: 'noopener' }, p.exactTitle ? `“${p.title}”` : p.title) : (p.exactTitle ? `“${p.title}”` : p.title)),
-      h('p', { class: 'mono muted poy-auth' }, p.authors)))),
-    h('h3', { class: 'subhead', style: 'margin-top:28px' }, 'The trophy shelf'),
-    h('ul', { class: 'shelf' }, H.trophies.map((t) => h('li', { class: 'trophy' + (t.bonus ? ' bonus' : '') },
-      h('span', { class: 'tr-icon', 'aria-hidden': 'true' }, t.bonus ? '✈' : '🏆'),
-      h('span', { class: 'tr-title' }, t.title),
-      t.who ? h('span', { class: 'mono tr-who' }, t.who) : null,
-      t.bonus ? h('span', { class: 'tag' }, 'Bonus') : null))));
+      h('p', { class: 'mono muted poy-auth' }, p.authors)))));
 
   return { el: flipSheet(front, back) };
 };
