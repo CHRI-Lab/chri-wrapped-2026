@@ -45,7 +45,8 @@ const page: PageModule = (ctx) => {
         h('div', { class: 'arch-grid' }, h('div', {}, h('figure', { class: 'chart-wrap' }, barChart(byYear, ctx.R.year, OLD_CUTOFF),
           h('figcaption', { class: 'arch-legend mono' },
             h('span', { class: 'lg' }, h('span', { class: 'sw old' }), `Early years (${ctx.H.meta.founded}–${OLD_CUTOFF})`), ' ', h('span', { class: 'lg' }, h('span', { class: 'sw new' }), `Recent (${OLD_CUTOFF + 1}–${ctx.R.year})`))),
-        takeaway(`${olderPct}% of our ${fmt(total)} citations in ${ctx.R.year} went to work from the lab's first three years (${ctx.H.meta.founded}–${OLD_CUTOFF}).`)),
+        takeaway(`${olderPct}% of our ${fmt(total)} citations in ${ctx.R.year} went to work from the lab's first three years (${ctx.H.meta.founded}–${OLD_CUTOFF}).`),
+          openAccessLine(ctx)),
         countries.length ? h('div', { class: 'arch-map' },
           h('h3', { class: 'subhead' }, 'Who was reading'),
           h('figure', { class: 'chart-wrap', 'data-noswipe': true }, worldTileMap(countries, { label: mapLabel, home: 'AU' }),
@@ -106,7 +107,8 @@ function backSide(ctx: PageCtx): HTMLElement {
           h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Organisation'), h('th', { scope: 'col' }, 'Sector'), h('th', { scope: 'col' }, 'Citing paper'), h('th', { scope: 'col' }, 'City'))),
           h('tbody', {}, a.sightings.map((sg) => h('tr', {},
             h('td', {}, sg.org), h('td', {}, sg.sector), h('td', {}, sg.citingTitle), h('td', {}, [sg.city, sg.country].filter(Boolean).join(', ') || '—')))))),
-      takeaway(`${a.sightings.length} sightings across ${sectors.length} sector${sectors.length === 1 ? '' : 's'}: ${sectors.join(', ')}.`));
+      takeaway(`${a.sightings.length} sightings across ${sectors.length} sector${sectors.length === 1 ? '' : 's'}: ${sectors.join(', ')}.`),
+      patentBlock(ctx, 'Fig 3'));
   }
   if (a.surprising.length) {
     const list = a.surprising.slice(0, 3);
@@ -117,11 +119,50 @@ function backSide(ctx: PageCtx): HTMLElement {
         h('span', { class: 'tag' }, x.field),
         h('div', { class: 'cross-t' }, x.title),
         h('div', { class: 'muted cross-o' }, `cited “${x.labPaperTitle}”`)))),
-      takeaway(`Our work turned up in ${list.map((x) => x.field).join(', ')}.`));
+      takeaway(`Our work turned up in ${list.map((x) => x.field).join(', ')}.`),
+      patentBlock(ctx, 'Fig 2'));
   }
   return h('div', {}, ...head,
     h('h2', { class: 'headline' }, 'Read ', h('em', {}, 'by our peers')),
-    h('p', { class: 'dek' }, `In ${ctx.R.year}, our citations came from the research community we work in. Crossover sightings next year?`));
+    h('p', { class: 'dek' }, `In ${ctx.R.year}, our citations came from the research community we work in. Crossover sightings next year?`),
+    patentBlock(ctx, 'Fig 1'));
+}
+
+const pct = (o: number, t: number) => Math.round((o / Math.max(1, t)) * 100);
+
+/** "80% of our 2026 papers are free to read, up from 55% across 2021–2025." Null when there is too little to say. */
+export function openAccessLine(ctx: PageCtx): HTMLElement | null {
+  const oa = ctx.R.reach?.openAccess ?? [];
+  const now = oa.find((d) => d.year === ctx.R.year);
+  if (!now || now.total < 3) return null;
+  const before = oa.filter((d) => d.year < ctx.R.year);
+  const bOpen = before.reduce((s0, d) => s0 + d.open, 0), bTotal = before.reduce((s0, d) => s0 + d.total, 0);
+  const head = `of our ${ctx.R.year} papers are free for anyone to read`;
+  const tail = bTotal >= 5 && pct(now.open, now.total) > pct(bOpen, bTotal)
+    ? `, up from ${pct(bOpen, bTotal)}% across ${before[0].year}–${before[before.length - 1].year}.` : '.';
+  return h('p', { class: 'arch-oa' }, h('span', { class: 'arch-oa-n' }, `${pct(now.open, now.total)}%`), h('span', {}, head + tail));
+}
+
+const PATENT_OFFICES: Record<string, string> = { EP: 'European', WO: 'International (PCT)' };
+function officeName(code: string): string {
+  if (PATENT_OFFICES[code]) return PATENT_OFFICES[code];
+  try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(code) ?? code; } catch { return code; }
+}
+
+/** Lab papers cited in patents. Null when there are none. */
+export function patentBlock(ctx: PageCtx, fig: string): HTMLElement | null {
+  const ps = ctx.R.reach?.patents ?? [];
+  if (!ps.length) return null;
+  return h('div', { class: 'arch-patents' },
+    h('h3', { class: 'fig-title mono' }, `${fig} · ${ps.length === 1 ? 'In a patent' : `In ${ps.length} patents`}`),
+    h('div', { class: 'cross-list' }, ps.map((p) => {
+      const gloss = ctx.H.patentGloss?.[p.id];
+      return h('div', { class: 'card cross patent' },
+        h('span', { class: 'tag' }, `Patent · ${officeName(p.jurisdiction)} · ${p.year}`),
+        h('div', { class: 'cross-t' }, gloss ?? p.title),
+        gloss && p.lang && p.lang !== 'en' ? h('div', { class: 'muted cross-orig', lang: p.lang }, p.title) : null,
+        h('div', { class: 'muted cross-o' }, `cites “${p.labPaperTitle}” (${p.labPaperYear})`));
+    })));
 }
 
 export default page;

@@ -1184,6 +1184,9 @@
   "vocabularyTemplates": {
     "summary": "Our 2026 papers said {t1}, {t2} and {t3} far more often than the field did: {t1} alone came up {r1}× more."
   },
+  "patentGloss": {
+    "103-020-725-479-665": "An interactive method for assessing and improving motor, cognitive and psychomotor skills through standardised games"
+  },
   "twinInstitutions": {
     "_comment": "Fills a twin-lab group's institution and country when the data leaves them blank. Keyed by the senior researcher's name exactly as shown. Filled from general knowledge: please check.",
     "K. Dautenhahn": {

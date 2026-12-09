@@ -30,6 +30,7 @@ export interface PipelineStats {
   citationsByPaper: { title: string; c2026: number }[];
   hStampsMissingCity: string[];
   membersWithoutPapers: string[];
+  countedEra: { id: string; year: number; title: string; doi: string | null }[];   // lab papers since founding that count as papers (for build-lens)
 }
 
 const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -158,6 +159,8 @@ export function computeResearch(input: PipelineInput, cfg: PipelineConfig): { re
     citationsByPaper: cited.map((p) => ({ title: p.title, c2026: p.byYear[String(year)] ?? 0 })).sort((a, b) => b.c2026 - a.c2026),
     hStampsMissingCity: cfg.H.passport.stamps.filter((s) => !s.city && !['THRI', 'IJHCS', 'IJSR', 'TOCHI'].includes(s.short)).map((s) => s.short),
     membersWithoutPapers: cfg.members.filter((m) => !papersBy.has(m.id)).map((m) => m.name),
+    countedEra: era.filter((p) => !notCounted.has(p.paperId) && !cfg.H.papers?.workshops?.[p.paperId])
+      .map((p) => ({ id: p.paperId, year: p.year!, title: p.title, doi: typeof p.externalIds?.DOI === 'string' ? p.externalIds.DOI : null })),
   };
   return { research, stats };
 }

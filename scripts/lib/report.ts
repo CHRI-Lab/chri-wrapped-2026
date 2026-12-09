@@ -93,6 +93,11 @@ export function reviewReport(R: Research, stats: PipelineStats | null, members: 
 
   h('Chat layer');
   if (R.chat) L.push(...chatReport(R.chat, name));
+  if (R.reach) {
+    L.push('', 'REACH');
+    for (const y of R.reach.openAccess) L.push(`  open access ${y.year}: ${y.open}/${y.total}`);
+    for (const p of R.reach.patents) L.push(`  patent ${p.jurisdiction} ${p.year} "${p.title}" cites "${p.labPaperTitle}"${p.lang && p.lang !== 'en' && !H.patentGloss?.[p.id] ? '  ← needs an English gloss (2026.json patentGloss)' : ''}`);
+  }
   else L.push('  no chat data (run `npm run chat`); "In conversation", emoji podium and newsroom fall back.');
 
   h('Fallbacks triggered');

@@ -27,3 +27,8 @@
 .arch-grid { display: grid; gap: 10px 40px; }
 @media (min-width: 1200px) { .arch-grid { grid-template-columns: 1fr 1.1fr; align-items: start; } .arch-grid .arch-map { margin-top: 0; } }
 .arch-legend .lg { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; margin-right: 14px; }
+
+.arch-oa { display: flex; align-items: baseline; gap: 12px; margin: 18px 0 4px; max-width: 62ch; }
+.arch-oa-n { font-weight: 800; font-size: 2.2em; line-height: 1; background: var(--party-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; flex: none; }
+.arch-patents { margin-top: 18px; }
+.cross-orig { font-style: italic; font-size: .85em; }

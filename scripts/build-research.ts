@@ -43,6 +43,7 @@ async function main() {
     const prev = rd<Research>(outFile);
     if (prev.chat) research.chat = prev.chat;
     if (prev.crossword) research.crossword = prev.crossword;
+    if (prev.reach) research.reach = prev.reach;
   } catch { /* first run */ }
   if (fixture) research.sample = true;
   fs.writeFileSync(path.join(ROOT, outFile), JSON.stringify(research, null, 2) + '\n');
@@ -50,6 +51,7 @@ async function main() {
   const report = reviewReport(research, stats, active, H);
   fs.mkdirSync(path.join(ROOT, '.cache'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, '.cache/review-report.txt'), report + '\n');
+  if (!fixture) fs.writeFileSync(path.join(ROOT, '.cache/lab-papers.json'), JSON.stringify(stats.countedEra, null, 2) + '\n');   // read by npm run lens
   console.log(report);
   console.log(`\nWrote ${outFile}. Report saved to .cache/review-report.txt.`);
 }

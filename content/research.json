@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:20:17.574Z",
+  "generatedAt": "2026-12-08T23:11:00.740Z",
   "reviewed": true,
   "year": 2026,
   "totals": {
@@ -2578,6 +2578,52 @@
   },
   "fallbacks": [
     "Twin lab: fewer than 4 groups qualified in 2026; widened to 2024–2026 (page says \"over the last three years\").",
-    "Twin lab: only 1 group(s) qualified; the guess is filled with 3 runner(s)-up that cite us less."
-  ]
+    "Twin lab: only 1 group(s) qualified; the guess is filled with 3 runner(s)-up that cite us less.",
+    "Reach: open-access status unknown for 5 paper(s) (no DOI or no match); left out of the share."
+  ],
+  "reach": {
+    "openAccess": [
+      {
+        "year": 2021,
+        "open": 4,
+        "total": 7
+      },
+      {
+        "year": 2022,
+        "open": 4,
+        "total": 10
+      },
+      {
+        "year": 2023,
+        "open": 2,
+        "total": 4
+      },
+      {
+        "year": 2024,
+        "open": 6,
+        "total": 14
+      },
+      {
+        "year": 2025,
+        "open": 14,
+        "total": 20
+      },
+      {
+        "year": 2026,
+        "open": 8,
+        "total": 10
+      }
+    ],
+    "patents": [
+      {
+        "id": "103-020-725-479-665",
+        "title": "Método interactivo de evaluación y mejora de habilidades motrices, cognitivas y psicomotrices a través de juegos normalizados",
+        "lang": "es",
+        "jurisdiction": "ES",
+        "year": 2025,
+        "labPaperTitle": "Automatic Assessment of Motor Impairments in Autism Spectrum Disorders: A Systematic Review",
+        "labPaperYear": 2022
+      }
+    ]
+  }
 }

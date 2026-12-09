@@ -10,5 +10,5 @@ export function loadEnv(file = '.env'): Record<string, string> {
       out[m[1]] = m[2].replace(/^(['"])(.*)\1$/, '$2');
     }
   } catch { /* no .env */ }
-  return { ...out, ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k in out || /^(S2_API_KEY|SLACK_USER_TOKEN)$/.test(k)).map(([k, v]) => [k, v ?? ''])) };
+  return { ...out, ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k in out || /^(S2_API_KEY|SLACK_USER_TOKEN|LENS_API_TOKEN|ALTMETRIC_API_KEY)$/.test(k)).map(([k, v]) => [k, v ?? ''])) };
 }

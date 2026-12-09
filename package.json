@@ -13,6 +13,7 @@
     "research:sample": "tsx scripts/build-research.ts --fixture",
     "chat": "tsx scripts/build-chat.ts",
     "crossword": "tsx scripts/build-crossword.ts",
+    "lens": "tsx scripts/build-lens.ts",
     "shots": "playwright test"
   },
   "keywords": [],

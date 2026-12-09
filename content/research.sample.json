@@ -1596,5 +1596,35 @@
   },
   "fallbacks": [
     "(sample fixture)"
-  ]
+  ],
+  "reach": {
+    "openAccess": [
+      {
+        "year": 2024,
+        "open": 3,
+        "total": 6
+      },
+      {
+        "year": 2025,
+        "open": 5,
+        "total": 8
+      },
+      {
+        "year": 2026,
+        "open": 7,
+        "total": 9
+      }
+    ],
+    "patents": [
+      {
+        "id": "sample-patent-1",
+        "title": "[Sample] Método interactivo de evaluación con juegos normalizados",
+        "lang": "es",
+        "jurisdiction": "ES",
+        "year": 2025,
+        "labPaperTitle": "[Sample] Motor assessment review",
+        "labPaperYear": 2022
+      }
+    ]
+  }
 }

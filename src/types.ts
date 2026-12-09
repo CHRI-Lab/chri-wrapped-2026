@@ -61,6 +61,7 @@ export interface Handwritten {
   newsroom: { question: string; templates: string[]; sharers?: { memberId: string; topic?: string; line?: string }[] };   // hand-written ranking, used when there is no chat data
   crossword: { bank: { answer: string; clue: string }[]; theme: string; themedOnly?: boolean };
   moments: { title: string; dek: string; headlines: Record<string, string>; fallback: { headline: string; month: string; total: number; emoji: string[] }[] };
+  patentGloss?: Record<string, string>;   // patent id → English gloss of a non-English patent title
   closing: { doctors: string[]; coming: string[]; headline: string };
   vocabularyTemplates: { summary: string };
 }
@@ -145,6 +146,10 @@ export interface Research {
     emoji: { name: string; char: string | null; count: number }[];   // top 10; UI never shows counts
     sharers: { memberId: string; topic: string }[];                   // top 5, ranked, Wafa excluded
     moments?: { ts: string; channel: string; month: string; total: number; top: { name: string; char: string | null }[] }[];  // top 10 most-reacted lab posts (no text)
+  } | null;
+  reach?: {                 // written by scripts/build-lens.ts
+    openAccess: { year: number; open: number; total: number }[];   // counted lab papers per year, founding year on
+    patents: { id: string; title: string; lang: string | null; jurisdiction: string; year: number; labPaperTitle: string; labPaperYear: number }[];
   } | null;
   crossword: Crossword | null;
   fallbacks: string[];      // human-readable list of triggered fallbacks
