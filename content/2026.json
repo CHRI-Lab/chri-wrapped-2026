@@ -1202,7 +1202,10 @@
     { "year": 2026, "members": ["tharaka", "sarah"] },
     { "year": 2026, "members": ["yan", "tharaka"] },
     { "year": 2026, "members": ["tejas", "sarah"] },
-    { "year": 2026, "members": ["jian", "ulan"] }
+    { "year": 2026, "members": ["jian", "ulan"] },
+    { "year": 2026, "members": ["farshad"] },
+    { "year": 2026, "members": ["melanie"] },
+    { "year": 2026, "members": ["jahzeiah"] }
   ],
   "twinInstitutions": {
     "_comment": "Fills a twin-lab group's institution and country when the data leaves them blank. Keyed by the senior researcher's name exactly as shown. Filled from general knowledge: please check.",

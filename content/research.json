@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:35:26.944Z",
+  "generatedAt": "2026-12-09T08:41:38.106Z",
   "reviewed": true,
   "year": 2026,
   "totals": {
@@ -897,8 +897,8 @@
         "id": "ramtin",
         "name": "Ramtin Tabatabaei",
         "papers": 1,
-        "x": -0.823,
-        "y": -0.568,
+        "x": -0.951,
+        "y": -0.309,
         "ring": true
       },
       {
@@ -942,19 +942,11 @@
         "ring": false
       },
       {
-        "id": "enjie",
-        "name": "Enjie Cao",
-        "papers": 0,
-        "x": 0.823,
-        "y": -0.568,
-        "ring": true
-      },
-      {
         "id": "farshad",
         "name": "Farshad Haque Daryakenari",
         "papers": 0,
-        "x": 0.935,
-        "y": 0.355,
+        "x": 0,
+        "y": -1,
         "ring": true
       },
       {
@@ -977,8 +969,8 @@
         "id": "melanie",
         "name": "Melanie Baumgartner",
         "papers": 0,
-        "x": -0.663,
-        "y": 0.749,
+        "x": 0.588,
+        "y": 0.809,
         "ring": true
       },
       {
@@ -990,22 +982,6 @@
         "ring": false
       },
       {
-        "id": "hugo",
-        "name": "Hugo Durieux",
-        "papers": 0,
-        "x": 0.239,
-        "y": 0.971,
-        "ring": true
-      },
-      {
-        "id": "cyrus",
-        "name": "Cyrus Yau",
-        "papers": 0,
-        "x": 0.465,
-        "y": -0.885,
-        "ring": true
-      },
-      {
         "id": "grace",
         "name": "Grace Yang",
         "papers": 0,
@@ -1014,35 +990,11 @@
         "ring": false
       },
       {
-        "id": "hao",
-        "name": "Hao Zhen",
-        "papers": 0,
-        "x": 0.663,
-        "y": 0.749,
-        "ring": true
-      },
-      {
-        "id": "minhe",
-        "name": "Minhe Chen",
-        "papers": 0,
-        "x": -0.993,
-        "y": -0.121,
-        "ring": true
-      },
-      {
-        "id": "shaun",
-        "name": "Shaun Murray",
-        "papers": 0,
-        "x": -0.465,
-        "y": -0.885,
-        "ring": true
-      },
-      {
         "id": "jahzeiah",
         "name": "Jahzeiah Paskah Tjandra",
         "papers": 0,
-        "x": -0.239,
-        "y": 0.971,
+        "x": 0.951,
+        "y": -0.309,
         "ring": true
       },
       {
@@ -1054,27 +1006,11 @@
         "ring": false
       },
       {
-        "id": "aseel",
-        "name": "Aseel Albeshri",
-        "papers": 0,
-        "x": 0,
-        "y": -1,
-        "ring": true
-      },
-      {
-        "id": "fajri",
-        "name": "Fajri",
-        "papers": 0,
-        "x": 0.993,
-        "y": -0.121,
-        "ring": true
-      },
-      {
         "id": "michael",
         "name": "Jiahe (Michael) Pan",
         "papers": 1,
-        "x": -0.935,
-        "y": 0.355,
+        "x": -0.588,
+        "y": 0.809,
         "ring": true
       },
       {

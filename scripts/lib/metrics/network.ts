@@ -106,9 +106,10 @@ export function buildNetwork(papers: S2Paper[], roster: Roster, year: number, aw
   }
   const papersBy = new Map<string, number>();
   for (const p of papers) if (p.year === year) for (const id of memberIdsOf(p, roster)) papersBy.set(id, (papersBy.get(id) ?? 0) + 1);
-  // Alumni only appear when they co-wrote in the window: the outer ring is "next year's links", not people who left.
+  // Only people who wrote something this year appear: a published paper or a submitted manuscript (even a solo one).
   const linked = new Set(edges.flatMap((e) => [e.a, e.b]));
-  const shown = roster.members.filter((m) => !m.alumni || linked.has(m.id) || (papersBy.get(m.id) ?? 0) > 0);
+  const wrote = new Set(manuscripts.filter((m) => m.year >= window[0] && m.year <= window[1]).flatMap((m) => m.members));
+  const shown = roster.members.filter((m) => linked.has(m.id) || (papersBy.get(m.id) ?? 0) > 0 || wrote.has(m.id));
   const pos = layout(shown, edges);
   const nodes: NetNode[] = shown.map((m) => ({ id: m.id, name: m.name, papers: papersBy.get(m.id) ?? 0, ...pos.get(m.id)! }));
   const mc = mostConnected(edges, papersBy);

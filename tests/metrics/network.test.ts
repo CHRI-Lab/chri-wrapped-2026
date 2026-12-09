@@ -34,7 +34,8 @@ describe('first-time pairs', () => {
     expect(fb.length).toBe(1);
   });
   it('puts members without a joint paper on the outer ring and builds an award takeaway', () => {
-    const net = buildNetwork(papers.concat(paper('p3', 2026, ['2', '4'])), roster, 2026, new Map([['p2', 'Best Paper']]), []);
+    // dee wrote a solo manuscript this year, so dee is shown, on the ring
+    const net = buildNetwork(papers.concat(paper('p3', 2026, ['2', '4'])), roster, 2026, new Map([['p2', 'Best Paper']]), [], [{ year: 2026, members: ['dee'] }]);
     const dee = net.nodes.find((n) => n.id === 'dee')!;
     expect(dee.ring).toBe(true);
     expect(Math.hypot(dee.x, dee.y)).toBeCloseTo(1, 2);
@@ -77,11 +78,12 @@ describe('collaborator badges (streaks and reunions)', () => {
 });
 
 describe('alumni on the network', () => {
-  it('drops alumni with no paper in the window but keeps current members on the ring', () => {
+  it('shows only people who published or submitted this year, alumni included', () => {
     const r = makeRoster([member('a', '1', { lead: true }), member('b', '2'), member('c', '3', { joined: 2026 }), member('old', '4', { alumni: true }), member('alum', '5', { alumni: true })]);
     const papers = [paper('p1', 2026, ['1', '2']), paper('p2', 2026, ['1', '2', '5']), paper('p3', 2026, ['2', '1']), paper('p0', 2020, ['1', '4'])];
     const ids = buildNetwork(papers, r, 2026, new Map(), []).nodes.map((n) => n.id);
-    expect(ids).toContain('c');       // current member, no paper: outer ring
+    expect(ids).not.toContain('c');   // current member who wrote nothing this year is dropped
+    expect(buildNetwork(papers, r, 2026, new Map(), [], [{ year: 2026, members: ['c'] }]).nodes.map((n) => n.id)).toContain('c');   // a submission keeps them
     expect(ids).toContain('alum');    // alumni who co-wrote in 2026 stays
     expect(ids).not.toContain('old'); // alumni with no 2026 paper is dropped
   });
