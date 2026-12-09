@@ -1196,6 +1196,14 @@
   "patentGloss": {
     "103-020-725-479-665": "An interactive method for assessing and improving motor, cognitive and psychomotor skills through standardised games"
   },
+  "manuscripts": [
+    { "year": 2026, "members": ["sarah", "grace"] },
+    { "year": 2026, "members": ["xuji", "bilal"] },
+    { "year": 2026, "members": ["tharaka", "sarah"] },
+    { "year": 2026, "members": ["yan", "tharaka"] },
+    { "year": 2026, "members": ["tejas", "sarah"] },
+    { "year": 2026, "members": ["jian", "ulan"] }
+  ],
   "twinInstitutions": {
     "_comment": "Fills a twin-lab group's institution and country when the data leaves them blank. Keyed by the senior researcher's name exactly as shown. Filled from general knowledge: please check.",
     "K. Dautenhahn": {

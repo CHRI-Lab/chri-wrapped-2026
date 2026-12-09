@@ -73,7 +73,7 @@ export function computeResearch(input: PipelineInput, cfg: PipelineConfig): { re
     if (hit) awardByPaper.set(hit.paperId, h.award.replace(/\s*\(.*\)$/, ''));
   }
   // members marked excludeFromNetwork (Wafa) are left out of the paper network entirely, like the chat layer
-  const network = buildNetwork(all, makeRoster(cfg.members.filter((m) => !m.excludeFromNetwork)), year, awardByPaper, fallbacks);
+  const network = buildNetwork(all, makeRoster(cfg.members.filter((m) => !m.excludeFromNetwork)), year, awardByPaper, fallbacks, cfg.H.manuscripts ?? []);
   const collaborators = outsideCollaborators(all, roster, year);
 
   // ---- participants

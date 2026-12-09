@@ -61,7 +61,8 @@ export interface Handwritten {
   newsroom: { question: string; templates: string[]; sharers?: { memberId: string; topic?: string; line?: string }[] };   // hand-written ranking, used when there is no chat data
   crossword: { bank: { answer: string; clue: string }[]; theme: string; themedOnly?: boolean };
   moments: { title: string; dek: string; headlines: Record<string, string>; fallback: { headline: string; month: string; total: number; emoji: string[] }[] };
-  patentGloss?: Record<string, string>;   // patent id → English gloss of a non-English patent title
+  patentGloss?: Record<string, string>;
+  manuscripts?: { year: number; members: string[] }[];   // unpublished co-written manuscripts (member ids only); feeds the network, stripped from the bundle   // patent id → English gloss of a non-English patent title
   closing: { doctors: string[]; coming: string[]; headline: string };
   vocabularyTemplates: { summary: string };
 }
@@ -86,7 +87,7 @@ export interface VocabTerm { term: string; labPapers: number; labRate: number; p
 export interface StampR { short: string; full: string; year: number; paperIds: string[] }
 
 export interface NetNode { id: string; name: string; papers: number; x: number; y: number; ring: boolean }
-export interface NetEdge { a: string; b: string; papers: string[]; firstTime: boolean }
+export interface NetEdge { a: string; b: string; papers: string[]; firstTime: boolean; drafts?: number }   // drafts: unpublished manuscripts together (never named)
 
 export type Badge = 'reunion' | 'comeback' | 'streak' | 'new' | null;
 export interface Collaborator { id: string; name: string; years: number[]; badge: Badge; streak?: number; gap?: number; papers2026: string[] }

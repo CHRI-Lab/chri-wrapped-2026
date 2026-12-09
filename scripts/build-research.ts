@@ -43,7 +43,7 @@ async function main() {
     const prev = rd<Research>(outFile);
     if (prev.chat) research.chat = prev.chat;
     if (prev.crossword) research.crossword = prev.crossword;
-    if (prev.reach) research.reach = prev.reach;
+    if (prev.reach) { research.reach = prev.reach; research.fallbacks.push(...prev.fallbacks.filter((f) => f.startsWith('Reach:'))); }
   } catch { /* first run */ }
   if (fixture) research.sample = true;
   fs.writeFileSync(path.join(ROOT, outFile), JSON.stringify(research, null, 2) + '\n');

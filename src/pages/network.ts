@@ -10,7 +10,7 @@ const INNER_R = 0.68;     // inner nodes fit inside this fraction of the half-wi
 const RING_R = 0.9;       // "Next year's links" ring
 
 interface Pos { id: string; x: number; y: number; ring: boolean; papers: number }
-interface Edge { a: string; b: string; w: number; isNew: boolean; papers: string[] }
+interface Edge { a: string; b: string; w: number; isNew: boolean; papers: string[]; drafts: number }
 
 const firstOf = (ctx: PageCtx, id: string) => ctx.shortName(id);
 
@@ -60,9 +60,9 @@ const page: PageModule = (ctx) => {
   }
 
   const chatExclude = new Set(ctx.members.filter((m) => m.excludeFromChat).map((m) => m.id));
-  const paperEdges: Edge[] = net.edges.map((e: NetEdge) => ({ a: e.a, b: e.b, w: e.papers.length, isNew: e.firstTime, papers: e.papers }));
+  const paperEdges: Edge[] = net.edges.map((e: NetEdge) => ({ a: e.a, b: e.b, w: e.papers.length + (e.drafts ?? 0), isNew: e.firstTime, papers: e.papers, drafts: e.drafts ?? 0 }));
   const chatNodes = R.chat ? R.chat.nodes.filter((id) => !chatExclude.has(id)) : [];
-  const chatEdges: Edge[] = R.chat ? R.chat.edges.filter((e) => !chatExclude.has(e.a) && !chatExclude.has(e.b) && e.a !== e.b).map((e) => ({ a: e.a, b: e.b, w: e.count, isNew: false, papers: [] })) : [];
+  const chatEdges: Edge[] = R.chat ? R.chat.edges.filter((e) => !chatExclude.has(e.a) && !chatExclude.has(e.b) && e.a !== e.b).map((e) => ({ a: e.a, b: e.b, w: e.count, isNew: false, papers: [], drafts: 0 })) : [];
   const pos = layout(net.nodes, chatNodes);
 
   const newMembers = new Set<string>();
@@ -72,7 +72,8 @@ const page: PageModule = (ctx) => {
   const headline = N > 0
     ? `This year, ${N} lab members wrote together for the first time.`
     : `This year, ${net.edges.length} pairs of lab members shared a byline.`;
-  const definition = `A link joins two lab members who co-authored a paper in ${windowText}. Thicker means more papers together; “first-time” means they had never written together before ${R.year}.`;
+  const hasDrafts = net.edges.some((e) => (e.drafts ?? 0) > 0);
+  const definition = `A link joins two lab members who co-authored a paper${hasDrafts ? ' or a manuscript' : ''} in ${windowText}. Thicker means more written together; “first-time” means they had never published together before ${R.year}.`;
 
   const paperTitle = (id: string) => R.papers.find((p) => p.id === id)?.title ?? id;
 
@@ -101,7 +102,7 @@ const page: PageModule = (ctx) => {
             { v: net.firstTimePairs, l: 'first-time pairs', count: true },
             { v: mc ? firstOf(ctx, mc) : '—', l: 'most connected', small: true },
           ]));
-          const ft = net.edges.filter((e) => e.firstTime).sort((x, y) => y.papers.length - x.papers.length)[0];
+          const ft = net.edges.filter((e) => e.firstTime && e.papers.length).sort((x, y) => y.papers.length - x.papers.length)[0];
           takeHost.replaceChildren(takeaway(net.highlight
             ?? (ft ? `${firstOf(ctx, ft.a)} and ${firstOf(ctx, ft.b)}: a first-time pair, ${ft.papers.length} paper${ft.papers.length > 1 ? 's' : ''} together already.` : `${net.edges.length} pairs of lab members wrote together in ${windowText}.`)));
         } else {
@@ -191,9 +192,11 @@ function graph(ctx: PageCtx, nodes: Pos[], edges: Edge[], mode: 'paper' | 'chat'
     }
     if (mode === 'paper') {
       const papers = [...new Set(mine.flatMap((e) => e.papers))];
-      panel.replaceChildren(h('strong', {}, name),
+      const drafts = mine.reduce((s0, e) => s0 + e.drafts, 0);
+      panel.replaceChildren(...[h('strong', {}, name),
         h('p', { class: 'muted' }, `Wrote with ${mine.map((e) => firstOf(ctx, e.a === id ? e.b : e.a)).join(', ')}`),
-        h('ul', { class: 'net-papers' }, papers.map((p) => h('li', {}, paperTitle(p)))));
+        papers.length ? h('ul', { class: 'net-papers' }, papers.map((p) => h('li', {}, paperTitle(p)))) : null,
+        drafts ? h('p', { class: 'muted net-drafts' }, `+ ${drafts} manuscript${drafts > 1 ? 's' : ''} in the works`) : null].filter((x): x is HTMLElement => x !== null));
     } else {
       panel.replaceChildren(h('strong', {}, name),
         h('p', { class: 'muted' }, `Most often in conversation with ${mine.slice(0, 5).map((e) => firstOf(ctx, e.a === id ? e.b : e.a)).join(', ')}.`));

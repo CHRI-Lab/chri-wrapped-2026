@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:11:00.740Z",
+  "generatedAt": "2026-12-09T08:35:26.944Z",
   "reviewed": true,
   "year": 2026,
   "totals": {
@@ -897,161 +897,161 @@
         "id": "ramtin",
         "name": "Ramtin Tabatabaei",
         "papers": 1,
-        "x": -0.996,
-        "y": -0.092,
+        "x": -0.823,
+        "y": -0.568,
         "ring": true
       },
       {
         "id": "bilal",
         "name": "Muhammad Bilal",
         "papers": 2,
-        "x": -0.391,
-        "y": -0.572,
+        "x": 0.177,
+        "y": -0.243,
         "ring": false
       },
       {
         "id": "yan",
         "name": "Yan Zhang",
         "papers": 3,
-        "x": -0.627,
-        "y": 0.354,
+        "x": 0.364,
+        "y": 0.534,
         "ring": false
       },
       {
         "id": "sarah",
         "name": "Sarah Schömbs",
         "papers": 9,
-        "x": -0.21,
-        "y": -0.112,
+        "x": -0.008,
+        "y": 0.398,
         "ring": false
       },
       {
         "id": "tharaka",
         "name": "Tharaka Ratnayake",
         "papers": 2,
-        "x": 0.265,
-        "y": -0.563,
+        "x": 0.296,
+        "y": 0.144,
         "ring": false
       },
       {
         "id": "jian",
         "name": "Jian Zhang",
         "papers": 1,
-        "x": -0.184,
-        "y": 0.983,
-        "ring": true
+        "x": -0.396,
+        "y": -0.447,
+        "ring": false
       },
       {
         "id": "enjie",
         "name": "Enjie Cao",
         "papers": 0,
-        "x": 0.674,
-        "y": -0.739,
+        "x": 0.823,
+        "y": -0.568,
         "ring": true
       },
       {
         "id": "farshad",
         "name": "Farshad Haque Daryakenari",
         "papers": 0,
-        "x": 0.996,
-        "y": -0.092,
+        "x": 0.935,
+        "y": 0.355,
         "ring": true
       },
       {
         "id": "andrew",
         "name": "Andrew Razjigaev",
         "papers": 1,
-        "x": 0.554,
-        "y": -0.12,
+        "x": 0.603,
+        "y": -0.106,
         "ring": false
       },
       {
         "id": "nguyen",
         "name": "Nguyen Le",
         "papers": 1,
-        "x": 0.468,
-        "y": 0.502,
+        "x": 0.483,
+        "y": -0.495,
         "ring": false
       },
       {
         "id": "melanie",
         "name": "Melanie Baumgartner",
         "papers": 0,
-        "x": -0.526,
-        "y": 0.85,
+        "x": -0.663,
+        "y": 0.749,
         "ring": true
       },
       {
         "id": "tejas",
         "name": "Tejas Umesh",
         "papers": 0,
-        "x": -0.674,
-        "y": -0.739,
-        "ring": true
+        "x": -0.429,
+        "y": 0.267,
+        "ring": false
       },
       {
         "id": "hugo",
         "name": "Hugo Durieux",
         "papers": 0,
-        "x": 0.526,
-        "y": 0.85,
+        "x": 0.239,
+        "y": 0.971,
         "ring": true
       },
       {
         "id": "cyrus",
         "name": "Cyrus Yau",
         "papers": 0,
-        "x": 0.361,
-        "y": -0.932,
+        "x": 0.465,
+        "y": -0.885,
         "ring": true
       },
       {
         "id": "grace",
         "name": "Grace Yang",
         "papers": 0,
-        "x": 0.962,
-        "y": 0.274,
-        "ring": true
+        "x": -0.127,
+        "y": 0.01,
+        "ring": false
       },
       {
         "id": "hao",
         "name": "Hao Zhen",
         "papers": 0,
-        "x": 0.798,
-        "y": 0.603,
+        "x": 0.663,
+        "y": 0.749,
         "ring": true
       },
       {
         "id": "minhe",
         "name": "Minhe Chen",
         "papers": 0,
-        "x": -0.962,
-        "y": 0.274,
+        "x": -0.993,
+        "y": -0.121,
         "ring": true
       },
       {
         "id": "shaun",
         "name": "Shaun Murray",
         "papers": 0,
-        "x": -0.895,
-        "y": -0.446,
+        "x": -0.465,
+        "y": -0.885,
         "ring": true
       },
       {
         "id": "jahzeiah",
         "name": "Jahzeiah Paskah Tjandra",
         "papers": 0,
-        "x": 0.184,
-        "y": 0.983,
+        "x": -0.239,
+        "y": 0.971,
         "ring": true
       },
       {
         "id": "xuji",
         "name": "Xu Ji",
         "papers": 0,
-        "x": -0.361,
-        "y": -0.932,
-        "ring": true
+        "x": -0.02,
+        "y": -0.586,
+        "ring": false
       },
       {
         "id": "aseel",
@@ -1065,28 +1065,45 @@
         "id": "fajri",
         "name": "Fajri",
         "papers": 0,
-        "x": 0.895,
-        "y": -0.446,
+        "x": 0.993,
+        "y": -0.121,
         "ring": true
       },
       {
         "id": "michael",
         "name": "Jiahe (Michael) Pan",
         "papers": 1,
-        "x": -0.798,
-        "y": 0.603,
+        "x": -0.935,
+        "y": 0.355,
         "ring": true
+      },
+      {
+        "id": "ulan",
+        "name": "Ulan Kelesbekov",
+        "papers": 0,
+        "x": -0.624,
+        "y": -0.123,
+        "ring": false
       },
       {
         "id": "audrey",
         "name": "Audrey Balaska",
         "papers": 1,
-        "x": -0.058,
-        "y": 0.511,
+        "x": -0.317,
+        "y": 0.647,
         "ring": false
       }
     ],
     "edges": [
+      {
+        "a": "sarah",
+        "b": "tharaka",
+        "papers": [
+          "20f835f840603b2a08958318aa88b70fd8f82423"
+        ],
+        "firstTime": true,
+        "drafts": 1
+      },
       {
         "a": "sarah",
         "b": "yan",
@@ -1121,16 +1138,43 @@
         "firstTime": true
       },
       {
+        "a": "bilal",
+        "b": "xuji",
+        "papers": [],
+        "firstTime": true,
+        "drafts": 1
+      },
+      {
+        "a": "grace",
+        "b": "sarah",
+        "papers": [],
+        "firstTime": true,
+        "drafts": 1
+      },
+      {
+        "a": "jian",
+        "b": "ulan",
+        "papers": [],
+        "firstTime": true,
+        "drafts": 1
+      },
+      {
         "a": "sarah",
-        "b": "tharaka",
-        "papers": [
-          "20f835f840603b2a08958318aa88b70fd8f82423"
-        ],
-        "firstTime": true
+        "b": "tejas",
+        "papers": [],
+        "firstTime": true,
+        "drafts": 1
+      },
+      {
+        "a": "tharaka",
+        "b": "yan",
+        "papers": [],
+        "firstTime": false,
+        "drafts": 1
       }
     ],
     "mostConnected": "sarah",
-    "firstTimePairs": 4,
+    "firstTimePairs": 8,
     "highlight": "Andrew and Nguyen: a first-time pair, straight to a Best Paper."
   },
   "collaborators": [

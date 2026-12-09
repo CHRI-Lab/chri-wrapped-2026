@@ -24,7 +24,8 @@ const stripContent = {
     if (!/content[\\/](2026|authors|research(\.sample)?)\.json$/.test(id)) return null;
     const out = stripInternal(JSON.parse(code)) as Record<string, unknown>;
     // 2026.json's top-level `papers` is research-script config (include/exclude lists with reasons)
-    if (/2026\.json$/.test(id)) delete out.papers;
+    // `manuscripts` lists unpublished co-written work; only the network links built from it ship
+    if (/2026\.json$/.test(id)) { delete out.papers; delete out.manuscripts; }
     return { code: JSON.stringify(out), map: null };
   },
 };

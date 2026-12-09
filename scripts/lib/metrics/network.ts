@@ -8,8 +8,10 @@ export const pairKey = (a: string, b: string): string => (a < b ? `${a}|${b}` : 
 
 export interface NetworkResult { window: [number, number]; widened: boolean; nodes: NetNode[]; edges: NetEdge[]; mostConnected: string | null; firstTimePairs: number; highlight?: string }
 
-/** Edges for papers within [from, to]. firstTime = the pair had no joint paper before `year`. */
-export function internalEdges(papers: S2Paper[], roster: Roster, from: number, to: number, year = 2026): NetEdge[] {
+export interface Manuscript { year: number; members: string[] }
+
+/** Edges for papers (and unpublished manuscripts) within [from, to]. firstTime = the pair had no joint paper before `year`. */
+export function internalEdges(papers: S2Paper[], roster: Roster, from: number, to: number, year = 2026, manuscripts: Manuscript[] = []): NetEdge[] {
   const before = new Set<string>();
   const edges = new Map<string, NetEdge>();
   for (const p of papers) {
@@ -25,8 +27,21 @@ export function internalEdges(papers: S2Paper[], roster: Roster, from: number, t
       }
     }
   }
+  // manuscripts: written together but not (yet) published. They add weight to a link, never a title.
+  const known = new Set(roster.members.map((m) => m.id));
+  for (const m of manuscripts) {
+    if (m.year < from || m.year > to) continue;
+    const ids = [...new Set(m.members.filter((id) => known.has(id)))].sort();
+    for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) {
+      const k = pairKey(ids[i], ids[j]);
+      const e = edges.get(k) ?? { a: ids[i], b: ids[j], papers: [], firstTime: false };
+      e.drafts = (e.drafts ?? 0) + 1;
+      edges.set(k, e);
+    }
+  }
   for (const [k, e] of edges) e.firstTime = !before.has(k);
-  return [...edges.values()].sort((x, y) => y.papers.length - x.papers.length || pairKey(x.a, x.b).localeCompare(pairKey(y.a, y.b)));
+  const w = (e: NetEdge) => e.papers.length + (e.drafts ?? 0);
+  return [...edges.values()].sort((x, y) => w(y) - w(x) || pairKey(x.a, x.b).localeCompare(pairKey(y.a, y.b)));
 }
 
 export function mostConnected(edges: { a: string; b: string }[], papersBy: Map<string, number> = new Map()): string | null {
@@ -50,18 +65,18 @@ export function layout(members: Member[], edges: NetEdge[]): Map<string, { x: nu
   const outer = members.filter((m) => !linked.has(m.id)).map((m) => m.id).sort();
   type N = SimulationNodeDatum & { id: string };
   const nodes: N[] = inner.map((id) => ({ id }));
-  const links = edges.map((e) => ({ source: e.a, target: e.b, w: e.papers.length }));
+  const links = edges.map((e) => ({ source: e.a, target: e.b, w: e.papers.length + (e.drafts ?? 0) }));
   let seed = 42;
   const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
   const sim = forceSimulation(nodes)
     .randomSource(rnd)
     .force('link', forceLink<N, { source: string; target: string; w: number }>(links).id((d) => d.id).distance(90).strength(0.5))
-    .force('charge', forceManyBody().strength(-260))
+    .force('charge', forceManyBody().strength(-340))
     .force('center', forceCenter(0, 0))
     // gentle gravity keeps separate groups (e.g. a lone pair) near the middle instead of drifting off
     .force('x', forceX(0).strength(0.12))
     .force('y', forceY(0).strength(0.12))
-    .force('collide', forceCollide(34))
+    .force('collide', forceCollide(46))
     .stop();
   for (let i = 0; i < 400; i++) sim.tick();
   const out = new Map<string, { x: number; y: number; ring: boolean }>();
@@ -79,13 +94,13 @@ export function layout(members: Member[], edges: NetEdge[]): Map<string, { x: nu
 }
 const r3 = (x: number) => Math.round(x * 1000) / 1000;
 
-export function buildNetwork(papers: S2Paper[], roster: Roster, year: number, awardByPaper: Map<string, string>, fallbacks: string[]): NetworkResult {
+export function buildNetwork(papers: S2Paper[], roster: Roster, year: number, awardByPaper: Map<string, string>, fallbacks: string[], manuscripts: Manuscript[] = []): NetworkResult {
   let window: [number, number] = [year, year];
-  let edges = internalEdges(papers, roster, year, year, year);
+  let edges = internalEdges(papers, roster, year, year, year, manuscripts);
   let widened = false;
   if (edges.length < 3) {
     window = [year - 2, year];
-    edges = internalEdges(papers, roster, year - 2, year, year);
+    edges = internalEdges(papers, roster, year - 2, year, year, manuscripts);
     widened = true;
     fallbacks.push(`Inside network: fewer than 3 internal pairs in ${year}; widened to ${year - 2}–${year} ("first-time" still means ${year}).`);
   }

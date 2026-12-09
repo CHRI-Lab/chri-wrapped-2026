@@ -86,3 +86,20 @@ describe('alumni on the network', () => {
     expect(ids).not.toContain('old'); // alumni with no 2026 paper is dropped
   });
 });
+
+describe('manuscripts in the network', () => {
+  const roster = makeRoster([
+    { id: 'a', name: 'A A', s2Ids: ['1'], role: 'PhD', joined: 2024 },
+    { id: 'b', name: 'B B', s2Ids: ['2'], role: 'PhD', joined: 2024 },
+    { id: 'c', name: 'C C', s2Ids: ['3'], role: 'PhD', joined: 2024 },
+  ]);
+  const p = (id: string, year: number, authorIds: string[]) => ({ paperId: id, title: id, year, authors: authorIds.map((x) => ({ authorId: x, name: x })) });
+  it('adds draft weight to existing links and creates draft-only links, ignoring unknown ids and other years', () => {
+    const edges = internalEdges([p('p1', 2026, ['1', '2']), p('old', 2024, ['2', '3'])] as never, roster, 2026, 2026, 2026,
+      [{ year: 2026, members: ['a', 'b'] }, { year: 2026, members: ['b', 'c', 'zz'] }, { year: 2025, members: ['a', 'c'] }]);
+    const byKey = Object.fromEntries(edges.map((e) => [`${e.a}|${e.b}`, e]));
+    expect(byKey['a|b']).toMatchObject({ papers: ['p1'], drafts: 1, firstTime: true });
+    expect(byKey['b|c']).toMatchObject({ papers: [], drafts: 1, firstTime: false });   // published together in 2024
+    expect(byKey['a|c']).toBeUndefined();
+  });
+});
